@@ -1,0 +1,587 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>O Jogo das Emoções · Fase 1 (preview)</title>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;500;600;700;800&display=swap" rel="stylesheet" />
+<style>
+:root{
+  --ink-900:#0A1120; --ink-800:#0E1A2E;
+  --bone-100:#F4EEE3;
+  --gold-400:#FFD666; --gold-500:#F2B84B; --gold-600:#C7912F;
+  --text-on-dark:#FFFFFF; --text-on-dark-muted:rgba(244,238,227,.72);
+  --line-dark:rgba(199,162,80,.14);
+  --danger-soft:#B4553F;
+  --font-voice:'Inter',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;
+  --font-ui:'Inter',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;
+  --font-display:'Inter',-apple-system,BlinkMacSystemFont,'Helvetica Neue',Arial,sans-serif;
+  --grad:linear-gradient(112deg,#F5DFA0 0%,#D8B968 48%,#B8860B 100%);
+  --ease-reveal:cubic-bezier(.22,1,.36,1);
+}
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ background:var(--ink-900); color-scheme:dark; scroll-behavior:smooth; }
+body{ font-family:var(--font-ui); line-height:1.7; color:var(--text-on-dark-muted); background:var(--ink-900); min-height:100dvh; overflow-x:hidden; }
+:focus-visible{ outline:2px solid var(--gold-500); outline-offset:3px; }
+img{ max-width:100%; display:block; }
+.wrap{ max-width:760px; margin:0 auto; padding:0 32px; }
+
+/* topo: discreto, apenas orientação */
+.top{ padding:32px; display:flex; align-items:center; justify-content:space-between; max-width:1200px; margin:0 auto; }
+.top__brand{ font-family:var(--font-display); font-weight:600; font-size:.92rem; color:rgba(244,238,227,.55); text-decoration:none; letter-spacing:.02em; }
+.top__brand span{ color:var(--gold-500); }
+
+/* botão: um único, sem variantes a mais */
+.btn{ display:inline-flex; align-items:center; justify-content:center; gap:10px; text-decoration:none; font-family:var(--font-display); font-size:.98rem; font-weight:700;
+  padding:18px 34px; border-radius:100px; border:1px solid transparent; cursor:pointer; background:var(--grad); color:#1a1206;
+  box-shadow:0 16px 40px -14px rgba(216,185,104,.5); transition:transform .3s var(--ease-reveal), box-shadow .3s var(--ease-reveal); }
+.btn:hover{ transform:translateY(-2px); box-shadow:0 22px 50px -14px rgba(216,185,104,.68); }
+.btn:disabled{ opacity:.6; cursor:default; transform:none; }
+.btn--block{ width:100%; }
+.btn--ghost{ background:transparent; color:var(--text-on-dark-muted); border-color:var(--line-dark); box-shadow:none; }
+.btn--ghost:hover{ color:#fff; border-color:var(--gold-500); transform:none; box-shadow:none; }
+
+/* ================= HERO ================= */
+.hero{ position:relative; padding:120px 0 100px; text-align:center; overflow:hidden; }
+.hero::before{ content:""; position:absolute; top:-20%; left:50%; width:900px; height:900px; transform:translateX(-50%);
+  background:radial-gradient(circle,rgba(242,184,75,.10) 0%,transparent 62%); pointer-events:none; }
+.eyebrow{ position:relative; display:inline-block; font-family:var(--font-display); font-size:.78rem; letter-spacing:.28em; text-transform:uppercase; color:var(--gold-500); font-weight:700; margin-bottom:28px; }
+.hero h1{ position:relative; font-family:var(--font-voice); font-weight:300; font-size:clamp(2.6rem,7vw,5.2rem); line-height:1.05; color:#fff; letter-spacing:-.03em; margin:0 0 32px; }
+.hero__lead{ position:relative; max-width:46ch; margin:0 auto 48px; color:var(--text-on-dark-muted); font-size:1.15rem; line-height:1.65; }
+
+/* palco do vídeo: formato vertical, à medida do vídeo enviado */
+.stage{ position:relative; max-width:420px; margin:64px auto 0; aspect-ratio:9/16; border-radius:24px; overflow:hidden;
+  background:linear-gradient(160deg,#131c30 0%,#0a1120 100%); box-shadow:0 30px 80px -30px rgba(0,0,0,.6); }
+.stage::after{ content:""; position:absolute; inset:0; border:1px solid rgba(242,184,75,.16); border-radius:24px; pointer-events:none; }
+.stage__play{ position:absolute; inset:0; display:flex; align-items:center; justify-content:center; width:100%; background:rgba(10,17,32,.18); cursor:pointer; border:none; padding:0; }
+.stage__play[hidden]{ display:none; }
+.stage__btn{ width:76px; height:76px; border-radius:50%; background:rgba(244,238,227,.08); backdrop-filter:blur(6px);
+  border:1px solid rgba(244,238,227,.2); display:flex; align-items:center; justify-content:center; color:#fff; font-size:22px; }
+.stage__video{ position:absolute; inset:0; width:100%; height:100%; object-fit:cover; background:#000; }
+
+/* ================= O QUE É ================= */
+.what{ padding:140px 0 130px; }
+.what__eyebrow{ text-align:center; }
+.what__statement{ font-family:var(--font-voice); font-weight:400; font-size:clamp(1.7rem,3.6vw,2.5rem); line-height:1.4; letter-spacing:-.01em; color:#fff; text-align:center; max-width:20ch; margin:0 auto 44px; }
+.what__body{ max-width:56ch; margin:0 auto; text-align:center; font-size:1.08rem; color:var(--text-on-dark-muted); }
+.what__body p + p{ margin-top:20px; }
+
+/* cabeçalho de secção partilhado */
+.sec-head{ text-align:center; margin-bottom:80px; }
+.sec-head .eyebrow{ display:block; margin-bottom:20px; }
+.sec-head h2{ font-family:var(--font-voice); font-weight:300; font-size:clamp(1.9rem,4vw,2.8rem); line-height:1.15; letter-spacing:-.02em; color:#fff; max-width:22ch; margin:0 auto; }
+
+/* ================= COMO FUNCIONA ================= */
+.flow{ padding:20px 0 130px; border-top:1px solid var(--line-dark); }
+.flow__list{ display:flex; flex-direction:column; }
+.flow__item{ display:flex; gap:32px; align-items:baseline; padding:44px 0; border-top:1px solid var(--line-dark); }
+.flow__item:first-child{ border-top:none; padding-top:0; }
+.flow__num{ flex:none; width:56px; font-family:var(--font-voice); font-weight:300; font-size:2.1rem; color:var(--gold-500); }
+.flow__content h3{ font-family:var(--font-display); font-weight:700; font-size:1.15rem; color:#fff; margin-bottom:10px; }
+.flow__content p{ color:var(--text-on-dark-muted); font-size:1rem; max-width:52ch; }
+@media (max-width:480px){ .flow__item{ flex-direction:column; gap:10px; } }
+
+/* ================= O QUE VAI ENCONTRAR ================= */
+.benef{ padding:20px 0 130px; border-top:1px solid var(--line-dark); }
+.benef__grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:56px 64px; }
+.benef__item{ padding-top:26px; border-top:1px solid var(--line-dark); }
+.benef__item h3{ font-family:var(--font-display); font-weight:700; font-size:1.05rem; color:#fff; margin-bottom:10px; }
+.benef__item p{ color:var(--text-on-dark-muted); font-size:.98rem; max-width:38ch; }
+@media (max-width:640px){ .benef__grid{ grid-template-columns:1fr; gap:36px; } }
+
+/* ================= PARA QUEM É ================= */
+.who{ padding:20px 0 130px; border-top:1px solid var(--line-dark); }
+.who__list{ display:flex; flex-direction:column; }
+.who__item{ display:flex; gap:32px; padding:36px 0; border-top:1px solid var(--line-dark); }
+.who__item:first-child{ border-top:none; padding-top:0; }
+.who__label{ flex:none; width:150px; font-family:var(--font-display); font-weight:700; font-size:1.05rem; color:#fff; }
+.who__item p{ color:var(--text-on-dark-muted); font-size:.98rem; max-width:48ch; }
+@media (max-width:600px){ .who__item{ flex-direction:column; gap:8px; } .who__label{ width:auto; } }
+
+/* ================= PROVAS SOCIAIS (fotos) ================= */
+.social{ padding:20px 0 130px; border-top:1px solid var(--line-dark); }
+.pgrid{ display:grid; grid-template-columns:repeat(4,1fr); gap:14px; }
+.pcard{ aspect-ratio:4/5; border-radius:10px; overflow:hidden; background:rgba(255,255,255,.02); border:1px solid var(--line-dark); display:flex; align-items:center; justify-content:center; }
+.pcard img{ width:100%; height:100%; object-fit:cover; display:block; }
+@media (max-width:640px){ .pgrid{ grid-template-columns:repeat(2,1fr); } }
+
+/* ================= FAQ ================= */
+.faq{ padding:20px 0 130px; border-top:1px solid var(--line-dark); }
+.faq__list{ max-width:640px; margin:0 auto; display:flex; flex-direction:column; }
+.faq__item{ border-bottom:1px solid var(--line-dark); padding:28px 0; }
+.faq__item summary{ list-style:none; cursor:pointer; display:flex; align-items:center; justify-content:space-between; gap:24px; font-family:var(--font-display); font-weight:600; font-size:1rem; color:#fff; }
+.faq__item summary::-webkit-details-marker{ display:none; }
+.faq__item summary::after{ content:"+"; flex:none; font-size:1.3rem; font-weight:300; color:var(--gold-500); transition:transform .25s var(--ease-reveal); }
+.faq__item[open] summary::after{ transform:rotate(45deg); }
+.faq__a{ padding-top:16px; color:var(--text-on-dark-muted); font-size:.98rem; max-width:60ch; }
+
+/* ================= FORMULÁRIO ================= */
+.formwrap{ padding:20px 0 140px; border-top:1px solid var(--line-dark); }
+.trust{ display:flex; justify-content:center; flex-wrap:wrap; gap:8px 24px; margin-top:22px; font-size:.86rem; color:var(--text-on-dark-muted); }
+.formsec{ max-width:480px; margin:64px auto 0; }
+.progress{ display:flex; align-items:center; justify-content:center; gap:10px; margin-bottom:44px; }
+.progress__dot{ width:6px; height:6px; border-radius:50%; background:var(--line-dark); }
+.progress__dot.on{ background:var(--gold-500); }
+.progress__txt{ font-size:.76rem; color:var(--text-on-dark-muted); letter-spacing:.1em; text-transform:uppercase; }
+.lform{ display:flex; flex-direction:column; gap:32px; }
+.fstep{ display:flex; flex-direction:column; gap:32px; }
+.lfield{ text-align:left; }
+.lfield label{ display:block; font-size:.85rem; color:var(--text-on-dark-muted); margin-bottom:10px; }
+.lfield input,.lfield select{ width:100%; padding:12px 0; border:none; border-bottom:1px solid var(--line-dark); border-radius:0; background:transparent; color:#fff; font-family:var(--font-ui); font-size:1.02rem; }
+.lfield select{ appearance:none; background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='14' height='9'%3E%3Cpath d='M1 1l6 6 6-6' stroke='%23F2B84B' stroke-width='2' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E"); background-repeat:no-repeat; background-position:right 2px center; }
+.lfield select option{ background:#0E1A2E; }
+.lfield input:focus,.lfield select:focus{ outline:none; border-color:var(--gold-500); }
+.lfield--err input,.lfield--err select{ border-color:var(--danger-soft); }
+.lfield__err{ display:none; color:var(--danger-soft); font-size:.8rem; margin-top:6px; }
+.lfield--err .lfield__err{ display:block; }
+.fstep__nav{ display:flex; gap:16px; align-items:center; }
+.fstep__nav .btn{ flex:1; }
+.lnote{ text-align:center; font-size:.8rem; color:rgba(244,238,227,.4); margin-top:4px; }
+.lok{ text-align:center; }
+.lok__k{ color:var(--gold-500); font-size:.8rem; font-weight:700; text-transform:uppercase; letter-spacing:.12em; margin-bottom:12px; }
+.lok__t{ font-family:var(--font-display); font-weight:300; font-size:1.6rem; color:#fff; margin-bottom:12px; }
+.lok__s{ color:var(--text-on-dark-muted); margin-bottom:36px; }
+
+/* whatsapp flutuante */
+.wafab{ position:fixed; right:20px; bottom:20px; z-index:440; display:flex; align-items:center; gap:9px;
+  padding:13px 20px; border-radius:100px; text-decoration:none; font-family:var(--font-display); font-weight:600; font-size:.9rem; color:#0c1a10;
+  background:#3FCB6A; box-shadow:0 12px 28px -12px rgba(0,0,0,.5); }
+.wafab svg{ width:17px; height:17px; flex:none; }
+@media (max-width:560px){ .wafab span{ display:none; } .wafab{ padding:14px; } }
+
+/* rodapé */
+.foot{ text-align:center; padding:60px 32px 80px; color:rgba(244,238,227,.4); font-size:.82rem; }
+.foot__links{ display:flex; justify-content:center; gap:20px; margin-bottom:12px; flex-wrap:wrap; }
+.foot__links a{ color:rgba(244,238,227,.5); text-decoration:none; }
+.foot__links a:hover{ color:var(--gold-400); }
+
+/* reveal */
+[data-rise]{ opacity:0; transform:translateY(16px); transition:opacity .8s var(--ease-reveal), transform .8s var(--ease-reveal); }
+[data-rise].in{ opacity:1; transform:none; }
+@media (prefers-reduced-motion: reduce){ [data-rise]{ opacity:1; transform:none; transition:none; } html{ scroll-behavior:auto; } }
+
+@media (max-width:640px){
+  .hero{ padding:90px 0 70px; }
+  .what{ padding:90px 0 90px; }
+}
+</style>
+</head>
+<body>
+
+<header class="top">
+  <a class="top__brand" href="index.html">Mário Solundo <span>· Método Destravar</span></a>
+</header>
+
+<main>
+
+  <section class="hero">
+    <div class="wrap">
+      <span class="eyebrow" data-rise>Evento · Grupo</span>
+      <h1 data-rise>O Jogo das Emoções</h1>
+      <p class="hero__lead" data-rise>Um dia intensivo e de forte impacto emocional, em grupo. Não vai para aprender teoria: sai com as ferramentas práticas e a decisão de ruptura tomada.</p>
+      <a class="btn" href="#formulario" data-rise>Quero garantir o meu lugar →</a>
+    </div>
+    <div class="stage" data-rise>
+      <video id="jogoVideo" class="stage__video" poster="assets/video/jogo-emocoes-poster.jpg" playsinline preload="none">
+        <source data-src="assets/video/jogo-emocoes.mp4" type="video/mp4">
+      </video>
+      <button class="stage__play" id="stagePlay" type="button" aria-label="Reproduzir vídeo de apresentação">
+        <span class="stage__btn">▶</span>
+      </button>
+    </div>
+  </section>
+
+  <section class="what">
+    <div class="wrap">
+      <span class="eyebrow what__eyebrow" data-rise>O que é</span>
+      <p class="what__statement" data-rise>Não é uma palestra. É o dia em que a sala inteira decide, ao mesmo tempo, parar de fugir do que sente.</p>
+      <div class="what__body" data-rise>
+        <p>O Jogo das Emoções é uma imersão de um dia, guiada pelo Mário Solundo, onde cada pessoa enxerga o bloqueio que a trava, acede à origem dele e vive, ao vivo, o momento de ruptura.</p>
+        <p>Sai a governar a própria resposta: com ferramentas concretas, não apenas com inspiração.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="flow" id="como-funciona">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-rise>Como funciona</span>
+        <h2 data-rise>As quatro etapas, vividas ao vivo</h2>
+      </div>
+      <div class="flow__list">
+        <div class="flow__item" data-rise>
+          <span class="flow__num">01</span>
+          <div class="flow__content">
+            <h3>Enxergar</h3>
+            <p>Em grupo, começa por enxergar, sem filtros, o bloqueio que hoje o trava, muitas vezes pela primeira vez em voz alta.</p>
+          </div>
+        </div>
+        <div class="flow__item" data-rise>
+          <span class="flow__num">02</span>
+          <div class="flow__content">
+            <h3>Acessar</h3>
+            <p>Entra na sala das máquinas: o momento e o contexto onde esse padrão foi escrito, guiado passo a passo pelo Mário.</p>
+          </div>
+        </div>
+        <div class="flow__item" data-rise>
+          <span class="flow__num">03</span>
+          <div class="flow__content">
+            <h3>Romper</h3>
+            <p>Vive, ao vivo, o momento de ruptura: a decisão de queimar as pontes com a versão que já não quer ser.</p>
+          </div>
+        </div>
+        <div class="flow__item" data-rise>
+          <span class="flow__num">04</span>
+          <div class="flow__content">
+            <h3>Governar</h3>
+            <p>Sai com as ferramentas para governar, já no dia seguinte, a pausa entre o estímulo e a resposta.</p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="benef" id="o-que-vai-encontrar">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-rise>O que vai encontrar</span>
+        <h2 data-rise>Porque vale a pena viver este dia</h2>
+      </div>
+      <div class="benef__grid">
+        <div class="benef__item" data-rise>
+          <h3>Clareza</h3>
+          <p>Sai com nome para aquilo que o trava, não apenas com teoria.</p>
+        </div>
+        <div class="benef__item" data-rise>
+          <h3>Comunidade</h3>
+          <p>Não faz este caminho sozinho: vive-o ao lado de outras pessoas na mesma decisão.</p>
+        </div>
+        <div class="benef__item" data-rise>
+          <h3>Ferramentas</h3>
+          <p>Leva práticas concretas para aplicar já no dia seguinte, não apenas inspiração.</p>
+        </div>
+        <div class="benef__item" data-rise>
+          <h3>Decisão</h3>
+          <p>Sai com a decisão de ruptura tomada, não apenas com boas intenções.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="who" id="para-quem">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-rise>Para quem é</span>
+        <h2 data-rise>Para quem já não quer continuar a fugir</h2>
+      </div>
+      <div class="who__list">
+        <div class="who__item" data-rise>
+          <span class="who__label">Líderes</span>
+          <p>Para quem decide todos os dias sob pressão e precisa de clareza emocional para liderar bem.</p>
+        </div>
+        <div class="who__item" data-rise>
+          <span class="who__label">Casais</span>
+          <p>Para relações que pararam de comunicar e querem recomeçar com verdade.</p>
+        </div>
+        <div class="who__item" data-rise>
+          <span class="who__label">Famílias</span>
+          <p>Para romper padrões emocionais que passam de geração em geração.</p>
+        </div>
+        <div class="who__item" data-rise>
+          <span class="who__label">Empresas</span>
+          <p>Para equipas que precisam de comunicação e inteligência emocional real, não apenas teoria.</p>
+        </div>
+        <div class="who__item" data-rise>
+          <span class="who__label">Jovens</span>
+          <p>Para quem está a formar, agora, os padrões que vai levar para a vida adulta.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="social" id="provas-sociais">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-rise>Do último evento</span>
+        <h2 data-rise>Ainda quente da última turma</h2>
+      </div>
+
+      <div class="pgrid" data-rise>
+        <div class="pcard"><img src="assets/img/prova-1.webp" width="1066" height="1600" loading="lazy" alt="Mário Solundo a apresentar o Jogo das Emoções"></div>
+        <div class="pcard"><img src="assets/img/prova-2.webp" width="1066" height="1600" loading="lazy" alt="Abraço entre participantes em frente ao painel do Jogo das Emoções"></div>
+        <div class="pcard"><img src="assets/img/prova-3.webp" width="1100" height="733" loading="lazy" alt="Participantes atentos durante uma dinâmica do Jogo das Emoções"></div>
+        <div class="pcard"><img src="assets/img/prova-4.webp" width="1066" height="1600" loading="lazy" alt="Participante num momento de ruptura emocional durante o Jogo das Emoções"></div>
+        <div class="pcard"><img src="assets/img/prova-5.webp" width="1100" height="733" loading="lazy" alt="Participante num momento de ruptura emocional, de mão no peito"></div>
+        <div class="pcard"><img src="assets/img/prova-6.webp" width="1066" height="1600" loading="lazy" alt="Abraço entre participantes no Jogo das Emoções"></div>
+        <div class="pcard"><img src="assets/img/prova-7.webp" width="1100" height="733" loading="lazy" alt="Grupo de participantes sorridentes no final do Jogo das Emoções"></div>
+        <div class="pcard"><img src="assets/img/prova-8.webp" width="1100" height="733" loading="lazy" alt="Equipa organizadora a celebrar o encerramento do Jogo das Emoções"></div>
+      </div>
+    </div>
+  </section>
+
+  <section class="faq" id="faq">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-rise>Perguntas frequentes</span>
+        <h2 data-rise>Antes de garantir o seu lugar</h2>
+      </div>
+      <div class="faq__list" data-rise>
+        <details class="faq__item">
+          <summary>Quando é o próximo Jogo das Emoções?</summary>
+          <div class="faq__a"><p>As datas saem por aqui e no WhatsApp da equipa. Ao preencher o formulário, a equipa confirma consigo a próxima turma disponível.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>É preciso alguma preparação antes?</summary>
+          <div class="faq__a"><p>Não. Basta chegar disposto a participar. O processo é guiado do início ao fim.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>É em grupo ou individual?</summary>
+          <div class="faq__a"><p>É em grupo. Parte da força do dia vem de o viver ao lado de outras pessoas na mesma decisão.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Onde acontece?</summary>
+          <div class="faq__a"><p>O local é confirmado pela equipa consigo, junto com a data, depois da inscrição.</p></div>
+        </details>
+        <details class="faq__item">
+          <summary>Quanto custa?</summary>
+          <div class="faq__a"><p>O investimento é partilhado pela equipa comercial depois da inscrição, consoante a turma.</p></div>
+        </details>
+      </div>
+    </div>
+  </section>
+
+  <section class="formwrap" id="formulario">
+    <div class="wrap">
+      <div class="sec-head">
+        <span class="eyebrow" data-rise>Último passo</span>
+        <h2 data-rise>Garanta o seu lugar na próxima turma</h2>
+        <p data-rise>Deixe os seus dados. A equipa confirma consigo a próxima data e continua a conversa no WhatsApp.</p>
+        <div class="trust" data-rise>
+          <span>Sem spam</span><span>Vagas limitadas</span><span>A equipa confirma a data consigo</span>
+        </div>
+      </div>
+
+      <div class="formsec" data-rise>
+        <div class="progress" id="progress">
+          <span class="progress__dot on" id="dot1"></span>
+          <span class="progress__dot" id="dot2"></span>
+          <span class="progress__txt" id="progressTxt">Passo 1 de 2</span>
+        </div>
+
+        <form class="lform" id="leadForm" novalidate>
+          <div class="fstep" id="step1">
+            <div class="lfield" data-k="nome">
+              <label for="f-nome">Nome completo</label>
+              <input id="f-nome" name="nome" type="text" maxlength="160" required>
+              <span class="lfield__err">Preencha este campo para continuar.</span>
+            </div>
+            <button class="btn btn--block" type="button" id="toStep2">Seguinte →</button>
+          </div>
+
+          <div class="fstep" id="step2" hidden>
+            <div class="lfield" data-k="whatsapp">
+              <label for="f-wa">WhatsApp (com indicativo)</label>
+              <input id="f-wa" name="whatsapp" type="tel" placeholder="ex.: 244 9xx xxx xxx" maxlength="160" required>
+              <span class="lfield__err">Preencha este campo para continuar.</span>
+            </div>
+            <div class="lfield" data-k="email">
+              <label for="f-mail">E-mail</label>
+              <input id="f-mail" name="email" type="email" maxlength="160" required>
+              <span class="lfield__err">Preencha este campo para continuar.</span>
+            </div>
+            <div class="lfield" data-k="ocupacao">
+              <label for="f-ocup">Qual é a sua ocupação actual?</label>
+              <select id="f-ocup" name="ocupacao" required>
+                <option value="" disabled selected>Escolha…</option>
+                <option>Empresário / dono de negócio</option>
+                <option>Líder ou gestor</option>
+                <option>Funcionário / profissional</option>
+                <option>Freelancer / independente</option>
+                <option>Estudante</option>
+                <option>Outro</option>
+              </select>
+              <span class="lfield__err">Preencha este campo para continuar.</span>
+            </div>
+            <div class="lfield" data-k="area_dor">
+              <label for="f-area">Em que área da vida se sente mais travado hoje?</label>
+              <select id="f-area" name="area_dor" required>
+                <option value="" disabled selected>Escolha…</option>
+                <option>Vida profissional & carreira</option>
+                <option>Finanças</option>
+                <option>Relacionamento conjugal</option>
+                <option>Relacionamento consigo mesmo</option>
+                <option>Relacionamento com familiares</option>
+                <option>Saúde & energia</option>
+                <option>Outra</option>
+              </select>
+              <span class="lfield__err">Preencha este campo para continuar.</span>
+            </div>
+            <div class="lfield" data-k="tempo_bloqueio">
+              <label for="f-tempo">Há quanto tempo sente este bloqueio?</label>
+              <select id="f-tempo" name="tempo_bloqueio" required>
+                <option value="" disabled selected>Escolha…</option>
+                <option>Menos de 1 ano</option>
+                <option>1–3 anos</option>
+                <option>3–5 anos</option>
+                <option>5–10 anos</option>
+                <option>Mais de 10 anos</option>
+              </select>
+              <span class="lfield__err">Preencha este campo para continuar.</span>
+            </div>
+            <div class="lfield" data-k="ja_tentou">
+              <label for="f-tentou">O que já tentou para resolver?</label>
+              <select id="f-tentou" name="ja_tentou" required>
+                <option value="" disabled selected>Escolha…</option>
+                <option>Livros e cursos</option>
+                <option>Terapia</option>
+                <option>Coaching ou mentoria</option>
+                <option>Fé / acompanhamento espiritual</option>
+                <option>Ainda nada</option>
+                <option>Outro</option>
+              </select>
+              <span class="lfield__err">Preencha este campo para continuar.</span>
+            </div>
+            <div class="fstep__nav">
+              <button class="btn btn--ghost" type="button" id="toStep1">← Voltar</button>
+              <button class="btn" type="submit" id="leadSend">Garantir o meu lugar</button>
+            </div>
+          </div>
+
+          <p class="lnote">Os seus dados ficam com a equipa do Mário; servem apenas para o acompanhar. Nada é publicado.</p>
+        </form>
+
+        <div class="lok" id="leadOk" hidden>
+          <p class="lok__k">Recebido</p>
+          <h3 class="lok__t" id="lokTitle">Falta um passo.</h3>
+          <p class="lok__s">A abrir o WhatsApp da equipa para confirmar a data…</p>
+          <a class="btn" id="lokWa" href="#" target="_blank" rel="noopener">Continuar no WhatsApp →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+</main>
+
+<footer class="foot">
+  <div class="foot__links">
+    <a href="#">Política de Privacidade</a>
+    <a href="#">Termos</a>
+    <a href="index.html">Contacto</a>
+  </div>
+  <p>Mário Solundo · Método Destravar · <a href="index.html">mariosolundo.com</a></p>
+</footer>
+
+<a class="wafab" id="waFab" target="_blank" rel="noopener">
+  <svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l1.8.9c.3.1.5.2.5.3.1.1.1.7-.2 1.4z"/></svg>
+  <span>Falar com o Mário</span>
+</a>
+
+<script>
+(() => {
+  "use strict";
+  if ('IntersectionObserver' in window && !matchMedia('(prefers-reduced-motion: reduce)').matches){
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ e.target.classList.add('in'); io.unobserve(e.target); } }), { threshold:.15 });
+    document.querySelectorAll('[data-rise]').forEach(el => io.observe(el));
+  } else {
+    document.querySelectorAll('[data-rise]').forEach(el => el.classList.add('in'));
+  }
+})();
+</script>
+<script>
+/* ================= VÍDEO DE APRESENTAÇÃO (carrega só ao clicar) ================= */
+(() => {
+  "use strict";
+  const video = document.getElementById('jogoVideo');
+  const playBtn = document.getElementById('stagePlay');
+  if (!video || !playBtn) return;
+  playBtn.addEventListener('click', () => {
+    const source = video.querySelector('source');
+    if (source && !source.src) source.src = source.dataset.src;
+    video.setAttribute('controls', '');
+    video.load();
+    video.play().catch(() => {});
+    playBtn.hidden = true;
+  });
+})();
+</script>
+<script>
+/* ================= WHATSAPP + FORMULÁRIO EM 2 PASSOS ================= */
+(() => {
+  "use strict";
+  /* ↓↓↓ SUBSTITUIR pelo número de WhatsApp real do Mário (formato internacional, sem +) ↓↓↓ */
+  const WA = window.MARIO_WA || "244925207579";
+
+  const waFab = document.getElementById('waFab');
+  if (waFab){
+    waFab.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Olá Mário! Estive na página do Jogo das Emoções e quero saber mais.');
+  }
+
+  const form = document.getElementById('leadForm');
+  if (!form) return;
+
+  const step1 = document.getElementById('step1');
+  const step2 = document.getElementById('step2');
+  const dot1 = document.getElementById('dot1');
+  const dot2 = document.getElementById('dot2');
+  const progress = document.getElementById('progress');
+  const progressTxt = document.getElementById('progressTxt');
+  const leadOk = document.getElementById('leadOk');
+  const lokTitle = document.getElementById('lokTitle');
+  const lokWa = document.getElementById('lokWa');
+
+  function validateStep(stepEl){
+    let ok = true;
+    stepEl.querySelectorAll('.lfield').forEach(w => {
+      const el = w.querySelector('input,select');
+      const bad = el && el.hasAttribute('required') && !el.value.trim();
+      w.classList.toggle('lfield--err', !!bad);
+      if (bad && ok){ ok = false; el.focus(); }
+    });
+    return ok;
+  }
+
+  document.getElementById('toStep2').addEventListener('click', () => {
+    if (!validateStep(step1)) return;
+    step1.hidden = true; step2.hidden = false;
+    dot1.classList.remove('on'); dot2.classList.add('on');
+    progressTxt.textContent = 'Passo 2 de 2';
+  });
+
+  document.getElementById('toStep1').addEventListener('click', () => {
+    step2.hidden = true; step1.hidden = false;
+    dot2.classList.remove('on'); dot1.classList.add('on');
+    progressTxt.textContent = 'Passo 1 de 2';
+  });
+
+  form.addEventListener('submit', e => {
+    e.preventDefault();
+    if (!validateStep(step2)) return;
+
+    const v = {};
+    form.querySelectorAll('[name]').forEach(el => { v[el.name] = el.value.trim(); });
+
+    const msg = 'Olá! Inscrevi-me no site para a próxima turma de "O Jogo das Emoções". ' +
+      'Sou ' + v.nome + ' (' + v.ocupacao + '). ' +
+      'A área em que me sinto mais travado é: ' + v.area_dor + '. ' +
+      'Sinto este bloqueio há: ' + v.tempo_bloqueio + '.';
+
+    const wa = 'https://wa.me/' + WA + '?text=' + encodeURIComponent(msg);
+    if (lokWa) lokWa.href = wa;
+    if (lokTitle){
+      const primeiroNome = v.nome ? v.nome.split(' ')[0] : '';
+      lokTitle.textContent = primeiroNome ? primeiroNome + ', falta um passo.' : 'Falta um passo.';
+    }
+
+    form.hidden = true;
+    if (progress) progress.hidden = true;
+    leadOk.hidden = false;
+
+    window.open(wa, '_blank', 'noopener');
+  });
+})();
+</script>
+
+</body>
+</html>

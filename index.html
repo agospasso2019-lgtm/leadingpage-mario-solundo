@@ -1,0 +1,2974 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="UTF-8" />
+<meta name="viewport" content="width=device-width, initial-scale=1.0" />
+<title>Mário Solundo: A prisão invisível</title>
+<meta name="description" content="Existe uma prisão invisível dentro da tua mente. Uma jornada de libertação emocional: enxergar, acessar, romper, governar." />
+<meta name="theme-color" content="#0A1120" />
+<meta name="author" content="Mário Solundo" />
+<meta name="robots" content="index, follow" />
+<!-- ↓ substituir pelos URLs e imagem reais quando o site tiver domínio ↓ -->
+<link rel="canonical" href="https://mariosolundo.com/" />
+<meta property="og:type" content="website" />
+<meta property="og:locale" content="pt_AO" />
+<meta property="og:title" content="Mário Solundo: A prisão invisível" />
+<meta property="og:description" content="Existe uma prisão invisível dentro da tua mente. Uma jornada de libertação: enxergar, acessar, romper, governar." />
+<meta property="og:url" content="https://mariosolundo.com/" />
+<meta property="og:image" content="https://mariosolundo.com/og-image.jpg" />
+<meta name="twitter:card" content="summary_large_image" />
+<meta name="twitter:title" content="Mário Solundo: A prisão invisível" />
+<meta name="twitter:description" content="Uma jornada de libertação emocional: enxergar, acessar, romper, governar." />
+<meta name="twitter:image" content="https://mariosolundo.com/og-image.jpg" />
+<script type="application/ld+json">
+{"@context":"https://schema.org","@type":"Person","name":"Mário Hora Solundo","jobTitle":"Master Coach e Mentor","worksFor":{"@type":"Organization","name":"Grainc"},"description":"Mentoria de reprogramação mental e alta performance.","areaServed":"Angola"}
+</script>
+<link rel="preconnect" href="https://fonts.googleapis.com" />
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+<link href="https://fonts.googleapis.com/css2?family=Sora:wght@300;400;600;700;800&family=Manrope:wght@300;400;500;600;700&family=Fraunces:ital,opsz,wght@0,9..144,300;0,9..144,400;1,9..144,400&display=swap" rel="stylesheet" />
+<style>
+/* ============================================================
+   DLS · TOKENS  (Design Language System — Fase 1)
+   ============================================================ */
+:root{
+  /* cor · tinta / prisão */
+  --ink-900:#0A1120; --ink-800:#0E1A2E; --ink-700:#16263F;
+  --navy-600:#1B2A4A; --navy-500:#24365C;
+  /* cor · luz / governo */
+  --bone-100:#F4EEE3; --bone-200:#E8E1D5; --sand-300:#D8CDB8;
+  /* cor · dourado matte */
+  --gold-400:#FFD666; --gold-500:#F2B84B; --gold-600:#C7912F;
+  /* cor · olivo */
+  --olive-500:#3B5B47;
+  /* cor · texto */
+  --text-on-dark:#FFFFFF; --text-on-dark-muted:rgba(244,238,227,.8);
+  --text-on-light:#16263F; --text-on-light-muted:rgba(22,38,63,.62);
+  --line-dark:rgba(199,162,80,.18); --line-light:rgba(22,38,63,.12);
+  /* estados */
+  --danger-soft:#B4553F; --success-soft:#5C7B57;
+
+  /* tipografia */
+  --font-voice:"Fraunces",Georgia,serif;
+  --font-ui:'Manrope',-apple-system,BlinkMacSystemFont,sans-serif;
+  --font-display:'Sora',-apple-system,BlinkMacSystemFont,sans-serif;
+  --grad:linear-gradient(112deg,#F5DFA0 0%,#D8B968 48%,#B8860B 100%);
+  --grad-wide:linear-gradient(112deg,#FFE9B0 0%,#E3C06A 26%,#C7912F 58%,#A5843B 84%,#E3C06A 100%);
+  --fs-display:clamp(3.4rem,10vw,8rem);
+  --fs-h1:clamp(2.6rem,6.5vw,5rem);
+  --fs-h2:clamp(1.9rem,4vw,3rem);
+  --fs-h3:clamp(1.3rem,2.2vw,1.7rem);
+  --fs-body:clamp(1.1rem,1.35vw,1.3rem);
+  --fs-small:.95rem; --fs-eyebrow:.8rem;
+  --lh-display:1.05; --lh-body:1.7;
+  --track-eyebrow:.28em; --track-display:-.01em;
+  --measure:68ch;
+
+  /* curvas */
+  --ease-reveal:cubic-bezier(.22,1,.36,1);
+  --ease-authority:cubic-bezier(.4,0,.2,1);
+  --ease-transition:cubic-bezier(.45,0,.15,1);
+  --ease-break:cubic-bezier(.32,.72,0,1);
+  --ease-breath:cubic-bezier(.37,0,.63,1);
+
+  /* tempos */
+  --dur-micro:140ms; --dur-reveal:560ms; --dur-transition:900ms;
+  --dur-breath:4200ms; --dur-drift:32s; --stagger:80ms;
+
+  /* espaço / ritmo */
+  --space-xs:8px; --space-sm:16px; --space-md:24px;
+  --space-lg:40px; --space-xl:64px; --space-2xl:96px; --space-3xl:160px;
+  --container:1200px;
+
+  /* sombra */
+  --shadow-heavy:0 18px 44px -18px rgba(5,10,20,.45);
+  --shadow-soft:0 20px 50px -24px rgba(22,38,63,.18);
+
+  /* mestre · consciência (0→1, movida pelo scroll) */
+  --consciousness:0;
+
+  /* diais por omissão (o ato define) */
+  --bg:var(--ink-900); --surface:var(--ink-800);
+  --text:var(--text-on-dark); --text-muted:var(--text-on-dark-muted);
+  --accent:var(--gold-500); --line:var(--line-dark);
+  --radius:2px; --section-pad:var(--space-xl); --shadow:var(--shadow-heavy);
+}
+/* sobreposições por ato — movem os cinco diais */
+[data-act="prisao"]{ --bg:var(--ink-900); --text:var(--text-on-dark-muted); --accent:var(--gold-600); --radius:2px; --section-pad:var(--space-xl); --shadow:var(--shadow-heavy); }
+[data-act="acessar"]{ --bg:var(--ink-800); --text:var(--text-on-dark); --accent:var(--gold-500); --radius:6px; --section-pad:var(--space-2xl); }
+[data-act="romper"]{ --bg:var(--ink-700); --accent:var(--gold-400); --radius:10px; }
+[data-act="governar"]{ --bg:var(--bone-100); --surface:#FFFFFF; --text:var(--text-on-light); --text-muted:var(--text-on-light-muted); --accent:var(--gold-600); --line:var(--line-light); --radius:20px; --section-pad:var(--space-3xl); --shadow:var(--shadow-soft); }
+
+/* ============================================================
+   BASE
+   ============================================================ */
+*,*::before,*::after{ box-sizing:border-box; margin:0; padding:0; }
+html{ background:var(--ink-900); color-scheme:dark; -webkit-text-size-adjust:100%; }
+body{
+  font-family:var(--font-ui); font-size:var(--fs-body); line-height:var(--lh-body);
+  color:var(--text); background:var(--bg);
+  transition:background var(--dur-transition) var(--ease-transition), color var(--dur-transition) var(--ease-transition);
+  min-height:100dvh; overflow-x:hidden;
+}
+body.is-loading{ overflow:hidden; height:100dvh; }
+:focus-visible{ outline:2px solid var(--accent); outline-offset:3px; border-radius:2px; }
+.eyebrow{
+  font-size:var(--fs-eyebrow); letter-spacing:var(--track-eyebrow);
+  text-transform:uppercase; color:var(--accent); font-weight:600;
+}
+
+/* ============================================================
+   OVERLAY BASE  (preloader + abertura)
+   ============================================================ */
+.overlay{
+  position:fixed; inset:0; z-index:200;
+  display:grid; place-items:center;
+  background:var(--ink-900);
+  transition:opacity .7s var(--ease-transition);
+}
+/* o único ember de luz — consciência ~0.08 */
+.overlay::before{
+  content:""; position:absolute; inset:0; pointer-events:none;
+  background:radial-gradient(60% 50% at 50% 55%, rgba(199,162,80,.07), transparent 70%);
+}
+.overlay.is-hidden{ opacity:0; pointer-events:none; }
+
+/* ---------- PRELOADER ---------- */
+#preloader{ z-index:300; }
+.pre-inner{ position:relative; z-index:1; display:flex; flex-direction:column; align-items:center; gap:var(--space-md); padding:0 var(--space-lg); text-align:center; }
+.pre-word{
+  font-family:var(--font-ui); font-weight:600; font-size:var(--fs-eyebrow);
+  letter-spacing:.4em; text-transform:uppercase; color:var(--text-on-dark);
+}
+.pre-word::after{ content:"_"; margin-left:.15em; color:var(--gold-500); animation:blink 1s steps(1) infinite; }
+.pre-bar{ width:min(220px,60vw); height:2px; background:var(--line-dark); border-radius:2px; overflow:hidden; }
+.pre-fill{
+  display:block; height:100%; width:100%; transform:scaleX(0); transform-origin:left;
+  background:linear-gradient(90deg,var(--gold-600),var(--gold-400)); will-change:transform;
+}
+.pre-meta{ font-size:11px; letter-spacing:.06em; color:var(--text-on-dark-muted); }
+.pre-meta span{ color:var(--gold-500); font-variant-numeric:tabular-nums; }
+@keyframes blink{ 50%{ opacity:0; } }
+
+/* ---------- ABERTURA ---------- */
+#abertura{ z-index:200; }
+.stage{ position:relative; z-index:1; display:grid; place-items:center; width:min(880px,90vw); min-height:40vh; text-align:center; }
+.line{ grid-area:1/1; opacity:0; will-change:opacity,transform,filter; }
+.line--voice{
+  font-family:var(--font-voice); font-weight:300; font-optical-sizing:auto;
+  font-size:clamp(1.5rem,3.6vw,2.7rem); line-height:1.22; color:var(--text-on-dark);
+  max-width:20ch; margin-inline:auto; letter-spacing:-.005em;
+}
+.line--name{
+  font-family:var(--font-ui); font-weight:300; text-transform:uppercase;
+  font-size:clamp(1rem,2.6vw,1.7rem); letter-spacing:.42em; color:var(--gold-500);
+  text-indent:.42em;
+}
+.line.is-on{ opacity:1; }
+.skip{
+  position:fixed; right:var(--space-lg); bottom:var(--space-lg); z-index:2;
+  background:none; border:0; cursor:pointer;
+  font-family:var(--font-ui); font-size:11px; letter-spacing:.18em; text-transform:uppercase;
+  color:var(--text-on-dark-muted); transition:color var(--dur-micro) var(--ease-authority);
+}
+.skip::after{ content:" ↵"; opacity:.6; }
+.skip:hover{ color:var(--gold-400); }
+
+/* ---------- BOTÃO DE SOM ---------- */
+  position:fixed; top:var(--space-md); right:var(--space-md); z-index:400;
+  width:42px; height:42px; display:grid; place-items:center;
+  background:rgba(10,17,32,.5); backdrop-filter:blur(6px);
+  border:1px solid var(--line-dark); border-radius:50%; cursor:pointer;
+  color:var(--text-on-dark); transition:border-color var(--dur-micro), transform var(--dur-micro) var(--ease-authority);
+}
+@keyframes hint{ 0%,100%{ box-shadow:0 0 0 0 rgba(199,162,80,0);} 50%{ box-shadow:0 0 0 4px rgba(199,162,80,.06);} }
+
+/* ============================================================
+   APP  (revelado após a abertura)
+   ============================================================ */
+.app{ opacity:0; transform:translateY(12px); transition:opacity 1s var(--ease-reveal), transform 1s var(--ease-reveal); }
+.app.is-on{ opacity:1; transform:none; }
+
+/* ---------- HERO · placeholder (FASE 3 substitui) ---------- */
+.scrollcue{ width:22px; height:34px; border:1px solid var(--line-dark); border-radius:12px; display:grid; justify-items:center; padding-top:6px; }
+.scrollcue span{ width:3px; height:7px; border-radius:2px; background:var(--gold-500); animation:cue 1.8s var(--ease-breath) infinite; }
+@keyframes cue{ 0%{ transform:translateY(0); opacity:0;} 30%{opacity:1;} 100%{ transform:translateY(10px); opacity:0;} }
+
+/* ============================================================
+   FASE 3 · HERO — camadas globais · cursor · hero · próxima etapa
+   ============================================================ */
+.app{ position:relative; z-index:1; }
+
+/* luz ambiente (ligada à consciência) */
+.ambient{ position:fixed; inset:0; z-index:0; pointer-events:none; mix-blend-mode:screen;
+  background:radial-gradient(60% 50% at 50% 42%, var(--gold-500), transparent 66%);
+  opacity:calc(.05 + var(--consciousness) * .28); transition:opacity .3s linear; }
+/* partículas */
+.fx{ position:fixed; inset:0; z-index:0; pointer-events:none; }
+/* espinha da ascensão (desktop) */
+.spine{ position:fixed; right:26px; top:50%; transform:translateY(-50%); z-index:60; width:2px; height:min(46vh,420px); display:none; pointer-events:none; }
+@media (min-width:900px){ .spine{ display:block; } }
+.spine__track{ position:absolute; inset:0; background:var(--line-dark); }
+.spine__fill{ position:absolute; inset:0; transform:scaleY(0); transform-origin:top; background:linear-gradient(180deg,var(--gold-400),var(--gold-600)); }
+.spine__mark{ position:absolute; left:50%; top:0; width:7px; height:7px; border-radius:50%; transform:translate(-50%,-50%); background:var(--gold-400); box-shadow:0 0 8px 1px rgba(216,185,104,.5); }
+/* barra de progresso (mobile) */
+.rail{ position:fixed; top:0; left:0; z-index:60; width:100%; height:2px; background:var(--line-dark); }
+@media (min-width:900px){ .rail{ display:none; } }
+.rail__fill{ display:block; height:100%; transform:scaleX(0); transform-origin:left; background:linear-gradient(90deg,var(--gold-600),var(--gold-400)); }
+
+/* cursor dourado */
+.cursor{ position:fixed; inset:0; z-index:9999; pointer-events:none; display:none; }
+body.cursor-on{ cursor:none; }
+body.cursor-on a, body.cursor-on button, body.cursor-on [data-cursor]{ cursor:none; }
+body.cursor-on .cursor{ display:block; }
+.cursor__dot,.cursor__ring,.cursor__play{ position:absolute; left:0; top:0; will-change:transform; }
+.cursor__dot{ width:6px; height:6px; border-radius:50%; background:var(--gold-400); transition:opacity .2s; }
+.cursor__ring{ width:26px; height:26px; border:1px solid var(--gold-500); border-radius:50%; opacity:.35;
+  transition:width .18s var(--ease-authority), height .18s var(--ease-authority), opacity .18s, background .18s, border-color .18s; }
+.cursor__play{ width:16px; height:16px; opacity:0; transition:opacity .2s; }
+.cursor__play path{ fill:var(--gold-400); }
+:root[data-cursor="hover"] .cursor__ring{ width:40px; height:40px; opacity:.75; background:rgba(199,162,80,.06); }
+:root[data-cursor="glow"]  .cursor__dot{ box-shadow:0 0 10px 2px rgba(216,185,104,.5); }
+:root[data-cursor="play"]  .cursor__ring{ width:60px; height:60px; opacity:1; background:rgba(10,17,32,.35); border-color:var(--gold-400); }
+:root[data-cursor="play"]  .cursor__dot{ opacity:0; }
+:root[data-cursor="play"]  .cursor__play{ opacity:1; }
+:root[data-cursor="lens"]  .cursor__ring{ width:48px; height:48px; opacity:.9; border-color:var(--gold-400); background:rgba(199,162,80,.05); }
+
+/* HERO */
+.hero{ position:relative; min-height:100dvh; display:grid; align-items:center; padding:var(--space-3xl) var(--space-lg) var(--space-2xl); }
+.hero__grid{ width:100%; max-width:var(--container); margin-inline:auto; display:grid; grid-template-columns:1.1fr .9fr; gap:var(--space-2xl); align-items:center; }
+.hero__title{ font-family:var(--font-voice); font-weight:300; font-optical-sizing:auto; font-size:var(--fs-display); line-height:var(--lh-display); letter-spacing:var(--track-display); color:var(--text-on-dark); margin:var(--space-md) 0; }
+.hero__title em{ font-style:italic; color:var(--gold-400); }
+.hero__lead{ max-width:46ch; color:var(--text-on-dark-muted); }
+.hero__cta{ display:flex; flex-wrap:wrap; gap:var(--space-sm); margin-top:var(--space-lg); }
+.btn{ display:inline-flex; align-items:center; justify-content:center; text-decoration:none; font-family:var(--font-ui); font-size:var(--fs-small); font-weight:600; padding:14px 26px; border-radius:var(--radius); border:1px solid transparent; cursor:pointer;
+  transition:transform var(--dur-micro) var(--ease-authority), background var(--dur-micro), border-color var(--dur-micro), color var(--dur-micro), box-shadow var(--dur-micro); }
+.btn:hover{ transform:scale(1.03); } .btn:active{ transform:scale(.98); }
+.btn--gold{ background:var(--gold-500); color:var(--ink-900); } .btn--gold:hover{ background:var(--gold-400); }
+.btn--ghost{ background:transparent; color:var(--text-on-dark); border-color:var(--line-dark); } .btn--ghost:hover{ border-color:var(--gold-500); color:var(--gold-400); }
+.hero__meta{ margin-top:var(--space-xl); font-size:var(--fs-eyebrow); letter-spacing:.18em; text-transform:uppercase; color:var(--text-on-dark-muted); }
+.hero__meta span{ color:var(--gold-500); }
+.hero__media{ position:relative; }
+.hero__video{ position:relative; aspect-ratio:4/5; border-radius:calc(var(--radius) + 8px); overflow:hidden; border:1px solid var(--line-dark); box-shadow:var(--shadow-heavy); }
+.hero__poster{ position:absolute; inset:0; background:radial-gradient(70% 60% at 50% 32%, rgba(199,162,80,.10), transparent 70%), linear-gradient(160deg,#12203a,#0a1120); }
+.hero__poster::after{ content:"MÁRIO"; position:absolute; inset:0; display:grid; place-items:center; font-family:var(--font-ui); font-weight:300; letter-spacing:.5em; text-indent:.5em; font-size:clamp(1.4rem,3vw,2.2rem); color:rgba(233,228,216,.13); }
+.hero__play{ position:absolute; left:50%; top:50%; transform:translate(-50%,-50%); width:64px; height:64px; display:grid; place-items:center; border-radius:50%; border:1px solid var(--gold-500); background:rgba(10,17,32,.4); backdrop-filter:blur(4px); transition:border-color var(--dur-micro), transform var(--dur-micro) var(--ease-authority); }
+.hero__play svg{ width:22px; height:22px; margin-left:3px; } .hero__play path{ fill:var(--gold-400); }
+.hero__media:hover .hero__play{ border-color:var(--gold-400); transform:translate(-50%,-50%) scale(1.05); }
+.hero__badge{ position:absolute; left:14px; bottom:14px; font-size:11px; letter-spacing:.14em; text-transform:uppercase; color:var(--text-on-dark-muted); background:rgba(10,17,32,.5); padding:5px 10px; border-radius:20px; border:1px solid var(--line-dark); }
+.hero .scrollcue{ position:absolute; left:50%; bottom:var(--space-lg); transform:translateX(-50%); }
+@media (max-width:860px){
+  .hero__grid{ grid-template-columns:1fr; gap:var(--space-xl); }
+  .hero__media{ max-width:340px; margin-inline:auto; }
+}
+
+/* ============================================================
+   FASE 4 · ATO I — ENXERGAR
+   ============================================================ */
+/* sombra do passado — escurece o ambiente ao longo do ato (some no Romper, Fase 6) */
+.past{ position:fixed; inset:0; z-index:0; pointer-events:none; opacity:var(--enx,0); transition:opacity .2s linear;
+  background:radial-gradient(circle at 50% 42%, rgba(3,7,14,0) 22%, rgba(3,7,14,.5) 60%, rgba(3,7,14,.92) 100%); }
+/* partículas diminuem à medida que Enxergar aprofunda */
+.fx{ opacity:calc(1 - var(--enx,0) * .6); }
+
+.act{ position:relative; padding:var(--space-3xl) var(--space-lg); }
+.act__intro{ max-width:var(--measure); margin:0 auto var(--space-3xl); text-align:center; }
+.act__title{ font-family:var(--font-voice); font-weight:300; font-size:var(--fs-h1); line-height:1.1; color:var(--text-on-dark); margin:var(--space-sm) 0 var(--space-md); }
+.act__lead{ max-width:52ch; margin-inline:auto; color:var(--text-on-dark-muted); }
+
+/* documentário (scroll-storytelling) */
+.doc{ max-width:760px; margin:0 auto var(--space-3xl); display:flex; flex-direction:column; gap:var(--space-xl); text-align:center; }
+.doc__line{ font-family:var(--font-voice); font-weight:300; font-size:clamp(1.5rem,3.4vw,2.4rem); line-height:1.2; color:var(--text-on-dark); }
+.doc__line--now{ color:var(--gold-400); font-style:italic; }
+
+/* bloqueios — a parede que aparece um a um */
+.blocks{ max-width:820px; margin:0 auto; text-align:center; }
+.blocks__kicker{ font-size:var(--fs-eyebrow); letter-spacing:.22em; text-transform:uppercase; color:var(--accent); margin-bottom:var(--space-lg); }
+.blocks__wall{ list-style:none; display:flex; flex-wrap:wrap; justify-content:center; gap:var(--space-sm); margin-bottom:var(--space-2xl); }
+.blocks__wall li{ font-family:var(--font-ui); font-weight:300; font-size:var(--fs-h3); color:var(--text-on-dark);
+  padding:14px 22px; border:1px solid var(--line-dark); border-radius:4px; background:rgba(255,255,255,.02); }
+.blocks__close{ max-width:56ch; margin-inline:auto; color:var(--text-on-dark-muted); line-height:var(--lh-body); }
+
+/* ============================================================
+   FASE 5 · ATO II — ACESSAR
+   ============================================================ */
+/* cadeia de memória */
+.chain{ text-align:center; margin:0 auto var(--space-3xl); }
+.chain__kicker{ font-size:var(--fs-eyebrow); letter-spacing:.22em; text-transform:uppercase; color:var(--accent); margin-bottom:var(--space-lg); }
+.chain__flow{ display:inline-flex; flex-direction:column; align-items:center; gap:var(--space-xs); }
+.chain__item{ font-family:var(--font-voice); font-weight:300; font-size:clamp(1.3rem,3vw,2rem); color:var(--text-on-dark); }
+.chain__item--end{ color:var(--gold-400); font-style:italic; }
+.chain__arrow{ color:var(--text-on-dark-muted); line-height:1; }
+
+/* fecho do ato */
+.act__punch{ max-width:24ch; margin:var(--space-3xl) auto 0; text-align:center; font-family:var(--font-voice); font-weight:300; font-style:italic; font-size:clamp(1.6rem,4vw,2.8rem); line-height:1.2; color:var(--gold-400); }
+
+/* ============================================================
+   FASE 6 · ATO III — ROMPER
+   ============================================================ */
+.rmp{ position:relative; min-height:100dvh; display:grid; place-items:center; overflow:hidden; padding:var(--space-2xl) var(--space-lg); }
+.rmp__bound{ position:relative; max-width:640px; text-align:center; padding:var(--space-2xl) var(--space-xl); transition:opacity .5s var(--ease-transition), transform .6s var(--ease-break); }
+.rmp.is-broken .rmp__bound{ opacity:0; transform:scale(.96); pointer-events:none; }
+.rmp__cage{ position:absolute; inset:0; pointer-events:none; border:1px solid var(--line-dark); border-radius:2px;
+  background:
+    repeating-linear-gradient(0deg, transparent 0 38px, rgba(199,162,80,.05) 38px 39px),
+    repeating-linear-gradient(90deg, transparent 0 38px, rgba(199,162,80,.05) 38px 39px);
+  transition:opacity .5s var(--ease-break), transform .6s var(--ease-break); }
+.rmp.is-broken .rmp__cage{ opacity:0; transform:scale(1.15); }
+.rmp__prompt{ font-family:var(--font-voice); font-weight:300; font-size:clamp(1.3rem,3vw,1.9rem); color:var(--text-on-dark); max-width:34ch; margin:var(--space-lg) auto 0; }
+.rmp__basta{ font-family:var(--font-voice); font-weight:400; font-size:clamp(2rem,6vw,3.5rem); color:var(--gold-400); background:none; border:0; cursor:pointer; margin:var(--space-md) 0; padding:var(--space-xs) var(--space-lg);
+  transition:transform var(--dur-micro) var(--ease-break), text-shadow var(--dur-micro); animation:tremor 2.8s var(--ease-breath) infinite; }
+.rmp__basta:hover{ transform:scale(1.06); text-shadow:0 0 26px rgba(216,185,104,.55); }
+@keyframes tremor{ 0%,100%{ transform:translateY(0); } 50%{ transform:translateY(-1.5px); } }
+.rmp__hint{ font-size:var(--fs-small); color:var(--text-on-dark-muted); margin-top:var(--space-xs); }
+
+.rmp__crack{ position:absolute; top:0; left:50%; transform:translateX(-50%); width:120px; height:100%; opacity:0; pointer-events:none; }
+.rmp__crack path{ stroke:var(--gold-400); stroke-width:2; fill:none; stroke-dasharray:640; stroke-dashoffset:640; filter:drop-shadow(0 0 6px rgba(216,185,104,.85)); }
+.rmp.is-broken .rmp__crack{ animation:crackShow 1.1s var(--ease-break) forwards; }
+.rmp.is-broken .rmp__crack path{ animation:crackDraw .5s var(--ease-break) forwards; }
+@keyframes crackDraw{ to{ stroke-dashoffset:0; } }
+@keyframes crackShow{ 0%{ opacity:0; } 14%{ opacity:1; } 70%{ opacity:1; } 100%{ opacity:0; } }
+
+.rmp__free{ position:absolute; inset:0; display:grid; place-items:center; align-content:center; text-align:center; padding:var(--space-2xl) var(--space-lg); opacity:0; pointer-events:none; transition:opacity .8s var(--ease-reveal) .35s; }
+.rmp.is-broken .rmp__free{ opacity:1; pointer-events:auto; }
+.rmp__free-title{ font-family:var(--font-voice); font-weight:300; font-size:var(--fs-display); line-height:1.05; color:var(--text-on-dark); }
+.rmp__free-lead{ max-width:46ch; margin:var(--space-md) auto 0; color:var(--text-on-dark-muted); line-height:var(--lh-body); }
+.rmp__free-cue{ margin-top:var(--space-xl); font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.28em; text-transform:uppercase; color:var(--gold-400); }
+
+/* flash da rutura (a onda de luz do P4 define o visual) */
+.flash{ position:fixed; inset:0; z-index:500; pointer-events:none; opacity:0; }
+
+/* ============================================================
+   FASE 7 · ATO IV — GOVERNAR (a chegada · luz plena)
+   ============================================================ */
+/* calma: as partículas quase silenciam no governo */
+body[data-act="governar"] .fx{ opacity:.12; }
+
+.gov{ position:relative; padding:var(--space-3xl) var(--space-lg); }
+.gov__intro{ max-width:var(--measure); margin:0 auto var(--space-3xl); text-align:center; }
+.gov__title{ font-family:var(--font-voice); font-weight:300; font-size:var(--fs-display); line-height:var(--lh-display); color:var(--text); margin:var(--space-sm) 0 var(--space-lg); }
+.gov__lead{ max-width:54ch; margin-inline:auto; color:var(--text-muted); font-size:var(--fs-body); line-height:var(--lh-body); }
+
+.guards{ max-width:var(--container); margin:0 auto; display:grid; grid-template-columns:repeat(2,1fr); gap:var(--space-lg); }
+@media (max-width:760px){ .guards{ grid-template-columns:1fr; } }
+.guard{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:var(--space-xl); }
+.guard__n{ font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.24em; color:var(--accent); }
+.guard__name{ font-family:var(--font-voice); font-weight:400; font-size:var(--fs-h2); color:var(--text); margin:var(--space-sm) 0 var(--space-md); }
+.guard__concept{ color:var(--text); line-height:var(--lh-body); margin-bottom:var(--space-md); }
+.guard__do{ color:var(--text-muted); font-size:var(--fs-small); font-style:italic; line-height:1.6; padding-top:var(--space-md); border-top:1px solid var(--line); }
+
+.gov__throne{ max-width:34ch; margin:var(--space-3xl) auto 0; text-align:center; font-family:var(--font-voice); font-weight:300; font-style:italic; font-size:clamp(1.5rem,3.6vw,2.4rem); line-height:1.25; color:var(--text); }
+
+/* ============================================================
+   FASE 8 · PROVA — Antes/Depois + Números
+   ============================================================ */
+.ba__intro{ max-width:var(--measure); margin:0 auto var(--space-2xl); text-align:center; }
+.ba{ max-width:820px; margin:0 auto var(--space-3xl); }
+.ba__head{ display:grid; grid-template-columns:1fr 40px 1fr; align-items:center; margin-bottom:var(--space-lg); }
+.ba__label{ font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.24em; text-transform:uppercase; }
+.ba__label--before{ text-align:right; color:var(--text-muted); }
+.ba__label--after{ text-align:left; color:var(--accent); }
+.ba__rows{ position:relative; }
+.ba__line{ position:absolute; left:50%; top:0; bottom:0; width:2px; transform:translateX(-50%); background:var(--line); }
+.ba__line-fill{ position:absolute; inset:0; transform:scaleY(0); transform-origin:top; background:linear-gradient(180deg,var(--gold-500),var(--gold-600)); }
+.ba__row{ display:grid; grid-template-columns:1fr 40px 1fr; align-items:center; gap:var(--space-md); padding:var(--space-md) 0; }
+.ba__before{ text-align:right; font-family:var(--font-voice); font-weight:300; font-size:clamp(1.2rem,2.6vw,1.7rem); color:var(--text-muted); text-decoration:line-through; text-decoration-color:var(--line); }
+.ba__after{ justify-self:start; text-align:left; font-family:var(--font-voice); font-weight:400; font-size:clamp(1.2rem,2.6vw,1.7rem); color:var(--text-muted); opacity:.45; transition:color .45s var(--ease-authority), opacity .45s; }
+.ba__row.is-crossed .ba__after{ color:var(--accent); opacity:1; }
+.ba__node{ justify-self:center; width:11px; height:11px; border-radius:50%; background:var(--line); border:2px solid var(--bone-100); transition:background .45s, box-shadow .45s; }
+.ba__row.is-crossed .ba__node{ background:var(--accent); box-shadow:0 0 10px rgba(199,162,80,.5); }
+
+.stats{ max-width:var(--container); margin:0 auto; display:grid; grid-template-columns:repeat(4,1fr); gap:var(--space-lg); text-align:center; }
+@media (max-width:680px){ .stats{ grid-template-columns:repeat(2,1fr); gap:var(--space-xl); } }
+.stat__num{ display:block; font-family:var(--font-voice); font-weight:300; font-size:clamp(2.4rem,6vw,3.6rem); color:var(--accent); line-height:1; font-variant-numeric:tabular-nums; }
+.stat__label{ display:block; margin-top:var(--space-sm); font-family:var(--font-ui); font-size:var(--fs-small); letter-spacing:.06em; color:var(--text-muted); }
+
+/* ============================================================
+   FASE 9 · HISTÓRIA + MUSEU
+   ============================================================ */
+/* timeline */
+.tl{ max-width:760px; margin:0 auto var(--space-3xl); }
+.tl > .eyebrow, .tl > .gov__title{ text-align:center; }
+.tl__track{ position:relative; margin-top:var(--space-2xl); }
+.tl__track::before{ content:""; position:absolute; left:6px; top:8px; bottom:8px; width:2px; background:var(--line); }
+.tl__item{ position:relative; padding:0 0 var(--space-xl) 40px; }
+.tl__item:last-child{ padding-bottom:0; }
+.tl__dot{ position:absolute; left:1px; top:6px; width:12px; height:12px; border-radius:50%; background:var(--bone-100); border:2px solid var(--accent); }
+.tl__body h4{ font-family:var(--font-voice); font-weight:400; font-size:var(--fs-h3); color:var(--text); margin-bottom:6px; }
+.tl__body p{ color:var(--text-muted); line-height:var(--lh-body); }
+
+/* museu */
+.museu{ max-width:var(--container); margin:0 auto; }
+.museu > .eyebrow, .museu > .gov__title{ text-align:center; }
+.museu__pieces{ display:flex; flex-wrap:wrap; justify-content:center; gap:var(--space-sm); margin:var(--space-2xl) 0 var(--space-xl); }
+.piece{ text-align:left; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:var(--space-md) var(--space-lg); cursor:pointer;
+  transition:border-color var(--dur-micro), transform var(--dur-micro) var(--ease-authority), box-shadow var(--dur-micro); }
+.piece:hover{ transform:translateY(-2px); border-color:var(--accent); }
+.piece.is-active{ border-color:var(--accent); box-shadow:var(--shadow); }
+.piece__name{ display:block; font-family:var(--font-voice); font-weight:400; font-size:var(--fs-h3); color:var(--text); }
+.piece__sub{ display:block; font-family:var(--font-ui); font-size:var(--fs-small); color:var(--text-muted); margin-top:2px; }
+.museu__detail{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:var(--space-2xl); max-width:820px; margin:0 auto; }
+.museu__name{ font-family:var(--font-voice); font-weight:300; font-size:var(--fs-h1); color:var(--text); margin-bottom:var(--space-lg); }
+.museu__name span{ font-size:var(--fs-body); color:var(--text-muted); font-style:italic; }
+.museu__stages{ display:grid; gap:var(--space-lg); }
+.museu__stage-l{ display:block; font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.22em; text-transform:uppercase; color:var(--accent); margin-bottom:6px; }
+.museu__stage p{ color:var(--text); line-height:var(--lh-body); }
+
+/* ============================================================
+   FASE 10 · DIAGNÓSTICO interativo
+   ============================================================ */
+.diag__intro{ max-width:var(--measure); margin:0 auto var(--space-2xl); text-align:center; }
+.quiz{ max-width:640px; margin:0 auto; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:var(--space-2xl); min-height:360px; display:flex; flex-direction:column; justify-content:center; }
+.quiz__prog{ display:flex; align-items:center; gap:var(--space-md); margin-bottom:var(--space-lg); font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.14em; color:var(--text-muted); }
+.quiz__bar{ flex:1; height:2px; background:var(--line); border-radius:2px; overflow:hidden; }
+.quiz__bar i{ display:block; height:100%; transform-origin:left; background:var(--accent); transition:transform .4s var(--ease-authority); }
+.quiz__q{ font-family:var(--font-voice); font-weight:300; font-size:var(--fs-h2); color:var(--text); margin-bottom:var(--space-lg); text-align:center; }
+.quiz__opts{ display:grid; gap:var(--space-sm); }
+.quiz__opt{ font-family:var(--font-ui); font-size:var(--fs-body); text-align:left; color:var(--text); background:transparent; border:1px solid var(--line); border-radius:12px; padding:14px 20px; cursor:pointer; transition:border-color var(--dur-micro), background var(--dur-micro), transform var(--dur-micro) var(--ease-authority); }
+.quiz__opt:hover{ border-color:var(--accent); background:rgba(199,162,80,.06); transform:translateX(4px); }
+.quiz__result{ text-align:center; }
+.quiz__result-k{ font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.24em; text-transform:uppercase; color:var(--accent); }
+.quiz__result-t{ font-family:var(--font-voice); font-weight:300; font-size:var(--fs-display); color:var(--text); margin:var(--space-sm) 0 var(--space-md); }
+.quiz__result-d{ max-width:48ch; margin:0 auto var(--space-md); color:var(--text); line-height:var(--lh-body); }
+.quiz__result-note{ color:var(--text-muted); font-style:italic; margin-bottom:var(--space-xl); }
+.quiz__result-cta{ display:flex; flex-wrap:wrap; gap:var(--space-md); justify-content:center; align-items:center; }
+.quiz__redo{ font-family:var(--font-ui); font-size:var(--fs-small); color:var(--text-muted); background:none; border:0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
+.quiz__redo:hover{ color:var(--accent); }
+.quiz__sub{ text-align:center; color:var(--text-muted); font-size:var(--fs-small); margin:-8px 0 var(--space-lg); }
+.quiz__opt strong{ display:block; font-weight:600; }
+.quiz__opt span{ display:block; margin-top:2px; font-size:var(--fs-small); color:var(--text-muted); }
+.quiz__opt--on{ border-color:var(--accent); background:rgba(199,162,80,.10); }
+.quiz__nav{ margin-top:var(--space-lg); display:flex; justify-content:center; }
+.quiz__back{ font-family:var(--font-ui); font-size:var(--fs-small); color:var(--text-muted); background:none; border:0; cursor:pointer; text-decoration:underline; text-underline-offset:3px; }
+.quiz__back:hover{ color:var(--accent); }
+.quiz__hint{ font-family:var(--font-ui); font-size:var(--fs-small); color:var(--text-muted); opacity:.7; }
+.quiz__other{ display:flex; flex-wrap:wrap; gap:var(--space-sm); margin-top:var(--space-md); }
+.quiz__other input{ flex:1; min-width:200px; font-family:var(--font-ui); font-size:var(--fs-body); color:var(--text); background:transparent; border:1px solid var(--line); border-radius:12px; padding:12px 16px; }
+.quiz__other input:focus{ outline:none; border-color:var(--accent); }
+.calc__diag-k{ font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.24em; text-transform:uppercase; color:var(--accent); margin-bottom:var(--space-lg); }
+.calc__diag{ display:grid; gap:var(--space-lg); text-align:left; margin-bottom:var(--space-xl); }
+.calc__diag-item h4{ font-family:var(--font-ui); font-size:var(--fs-small); letter-spacing:.14em; text-transform:uppercase; color:var(--text); margin-bottom:var(--space-xs); }
+.calc__diag-item p{ color:var(--text-muted); line-height:var(--lh-body); }
+.calc__diag-item b{ color:var(--accent); font-weight:600; }
+/* formulário de captação */
+.lead{ position:fixed; inset:0; z-index:350; display:grid; place-items:center; padding:20px; }
+.lead[hidden]{ display:none; }
+.lead__bg{ position:absolute; inset:0; background:rgba(8,6,4,.74); backdrop-filter:blur(6px); }
+.lead__card{ position:relative; width:min(560px,100%); max-height:88vh; overflow:auto; background:var(--surface); border:1px solid var(--line); border-radius:20px; box-shadow:var(--shadow); padding:var(--space-2xl) var(--space-xl); }
+.lead__x{ position:absolute; top:10px; right:14px; background:none; border:0; color:var(--text-muted); font-size:1.5rem; line-height:1; cursor:pointer; }
+.lead__x:hover{ color:var(--accent); }
+.lead__k{ font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.24em; text-transform:uppercase; color:var(--accent); margin-bottom:var(--space-xs); }
+.lead__t{ font-family:var(--font-voice); font-weight:300; font-size:var(--fs-h3); color:var(--text); margin-bottom:var(--space-xs); }
+.lead__s{ color:var(--text-muted); font-size:var(--fs-small); margin-bottom:var(--space-lg); }
+.lead__field{ margin-bottom:var(--space-md); }
+.lead__field label{ display:block; font-family:var(--font-ui); font-size:var(--fs-small); color:var(--text); margin-bottom:6px; }
+.lead__field input, .lead__field select, .lead__field textarea{ width:100%; font-family:var(--font-ui); font-size:var(--fs-body); color:var(--text); background:transparent; border:1px solid var(--line); border-radius:12px; padding:12px 14px; }
+.lead__field select option{ background:#141110; color:var(--text); }
+.lead__field textarea{ min-height:92px; resize:vertical; }
+.lead__field input:focus, .lead__field select:focus, .lead__field textarea:focus{ outline:none; border-color:var(--accent); }
+.lead__field output{ font-family:var(--font-voice); color:var(--accent); margin-left:8px; }
+.lead__field--err input, .lead__field--err select, .lead__field--err textarea{ border-color:#c0524a; }
+.lead__err{ display:none; color:#d97a72; font-size:var(--fs-small); margin-top:4px; }
+.lead__field--err .lead__err{ display:block; }
+.lead__send{ width:100%; margin-top:var(--space-sm); }
+.lead__note{ text-align:center; color:var(--text-muted); font-size:var(--fs-small); opacity:.8; margin-top:var(--space-md); }
+.lead__ok{ text-align:center; padding:var(--space-lg) 0; }
+.lead__ok .btn{ margin-top:var(--space-lg); }
+body.lead-open{ overflow:hidden; }
+/* fase A · formulário sempre em tema claro, independente da secção onde é aberto */
+.lead__card{ background:#FFFFFF; color-scheme:light; }
+.lead__k{ color:#C7912F; }
+.lead__t{ color:#16263F; }
+.lead__s, .lead__note, .lead__field label{ color:rgba(22,38,63,.62); }
+.lead__field input, .lead__field select, .lead__field textarea{ color:#16263F; background:#FFFFFF; border-color:rgba(22,38,63,.12); caret-color:#C7912F; }
+.lead__field select option{ background:#FFFFFF; color:#16263F; }
+.lead__field input::placeholder, .lead__field textarea::placeholder{ color:rgba(22,38,63,.4); }
+/* etapa 3 · copys */
+.blocks__lead{ max-width:560px; margin:0 auto var(--space-lg); text-align:center; color:var(--text-muted); font-size:var(--fs-small); }
+.blocks__wall li b{ display:block; font-weight:600; }
+.blocks__wall li span{ display:block; margin-top:6px; font-size:var(--fs-small); color:var(--text-muted); line-height:1.5; letter-spacing:0; text-transform:none; font-weight:400; }
+.blocks__bridge{ max-width:560px; margin:var(--space-lg) auto 0; text-align:center; color:var(--text-muted); }
+.chain__close{ max-width:600px; margin:var(--space-xl) auto 0; text-align:center; color:var(--text-muted); line-height:var(--lh-body); }
+.rmp__free-cta{ margin-top:var(--space-xl); }
+.proc__step small{ display:block; margin-top:6px; font-size:var(--fs-small); color:var(--text-muted); letter-spacing:0; text-transform:none; font-weight:400; }
+/* fase 4-A */
+.pre-phrase{ min-height:1.5em; margin-top:var(--space-sm); font-family:var(--font-voice); font-weight:300; font-size:1.05rem; color:var(--text-on-dark-muted); opacity:0; transition:opacity .28s ease; }
+.mdash{ max-width:880px; margin:0 auto var(--space-2xl); }
+.mdash__kicker{ text-align:center; font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.24em; text-transform:uppercase; color:var(--accent); margin-bottom:var(--space-lg); }
+.mdash__grid{ display:grid; grid-template-columns:minmax(220px,320px) 1fr; gap:var(--space-xl); align-items:center; }
+@media (max-width:720px){ .mdash__grid{ grid-template-columns:1fr; justify-items:center; } }
+.mdash__donut svg{ width:100%; max-width:320px; display:block; margin:0 auto; }
+.mdash__ring{ fill:none; stroke:rgba(244,238,227,.10); stroke-width:26; }
+.mdash__seg{ fill:none; stroke-width:26; transform:rotate(-90deg); transform-origin:100px 100px; transition:stroke-dasharray 1.1s cubic-bezier(.2,.6,.2,1); }
+.mdash__seg--1{ stroke:#C4574D; }
+.mdash__seg--2{ stroke:#D8813B; }
+.mdash__seg--3{ stroke:#5F7FA3; }
+.mdash__seg--4{ stroke:var(--gold-500); }
+.mdash__num{ font-family:var(--font-voice); font-size:34px; fill:var(--gold-400); }
+.mdash__cap{ font-family:var(--font-ui); font-size:11px; letter-spacing:.14em; text-transform:uppercase; fill:var(--text-on-dark-muted); }
+.mdash__q{ text-align:center; margin-top:var(--space-md); color:var(--text-muted); font-size:var(--fs-small); }
+.mdash__legend{ list-style:none; display:grid; gap:var(--space-md); padding:0; margin:0; }
+.mdash__legend li{ display:flex; align-items:flex-start; gap:12px; color:var(--text-muted); line-height:1.55; opacity:0; transform:translateY(10px); transition:opacity .6s ease, transform .6s ease; }
+.mdash.is-in .mdash__legend li{ opacity:1; transform:none; }
+.mdash.is-in .mdash__legend li:nth-child(1){ transition-delay:.25s } .mdash.is-in .mdash__legend li:nth-child(2){ transition-delay:.5s } .mdash.is-in .mdash__legend li:nth-child(3){ transition-delay:.75s } .mdash.is-in .mdash__legend li:nth-child(4){ transition-delay:1s }
+.mdash__legend b{ color:var(--text); }
+.mdash__dot{ flex:0 0 12px; width:12px; height:12px; border-radius:50%; margin-top:6px; }
+.mdash__dot--1{ background:#C4574D; } .mdash__dot--2{ background:#D8813B; } .mdash__dot--3{ background:#5F7FA3; } .mdash__dot--4{ background:var(--gold-500); }
+.mdash__note{ text-align:center; margin-top:var(--space-lg); color:var(--text-muted); font-size:var(--fs-small); max-width:560px; margin-left:auto; margin-right:auto; }
+/* fase 4-B · cartões da oferta sem transbordo */
+.tier__name{ font-size:clamp(1.05rem, 1.4vw + .55rem, 1.4rem); line-height:1.25; overflow-wrap:anywhere; }
+.tier__desc{ overflow-wrap:anywhere; }
+.tier .btn{ white-space:normal; text-align:center; }
+@media (max-width:480px){ .lead__card{ padding:var(--space-xl) var(--space-lg); } }
+/* reveals estilo apple */
+@media (prefers-reduced-motion: no-preference){
+  .rv{ opacity:0; transform:translateY(26px); filter:blur(6px); transition:opacity .8s cubic-bezier(.2,.6,.2,1), transform .8s cubic-bezier(.2,.6,.2,1), filter .8s ease; transition-delay:var(--rvd, 0s); will-change:opacity, transform; }
+  .rv.rv-in{ opacity:1; transform:none; filter:none; }
+}
+
+/* ============================================================
+   FASE 11 · CALCULADORA — o custo de ficar igual
+   ============================================================ */
+.calc__intro{ max-width:var(--measure); margin:0 auto var(--space-2xl); text-align:center; }
+.calc__card{ max-width:640px; margin:0 auto; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); box-shadow:var(--shadow); padding:var(--space-2xl); }
+.calc__field{ margin-bottom:var(--space-xl); }
+.calc__field label{ display:block; font-family:var(--font-ui); font-size:var(--fs-body); color:var(--text); margin-bottom:var(--space-md); }
+.calc__field input[type=range]{ width:100%; accent-color:var(--gold-500); cursor:pointer; }
+.calc__field output{ display:block; margin-top:var(--space-sm); font-family:var(--font-voice); font-size:var(--fs-h3); color:var(--accent); text-align:right; }
+#cCalc{ width:100%; margin-top:var(--space-sm); }
+.calc__result{ margin-top:var(--space-xl); padding-top:var(--space-xl); border-top:1px solid var(--line); text-align:center; }
+
+/* ============================================================
+   FASE 12 · OFERTA + FECHO humano
+   ============================================================ */
+.oferta__intro{ max-width:var(--measure); margin:0 auto var(--space-2xl); text-align:center; }
+.ladder{ max-width:var(--container); margin:0 auto var(--space-3xl); display:grid; grid-template-columns:repeat(4,1fr); gap:var(--space-lg); }
+@media (max-width:900px){ .ladder{ grid-template-columns:repeat(2,1fr); } }
+@media (max-width:520px){ .ladder{ grid-template-columns:1fr; } }
+.tier{ display:flex; flex-direction:column; background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:var(--space-lg); }
+.tier--feat{ border-color:var(--accent); box-shadow:var(--shadow); }
+.tier__tag{ font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.16em; text-transform:uppercase; color:var(--accent); }
+/* fase 4 · font-size fica só na regra "sem transbordo" (linha ~519) — aqui já não repetimos --fs-h2, que estava a sobrepor-se e a gerar títulos gigantes com 1 palavra por linha */
+.tier__name{ font-family:var(--font-voice); font-weight:400; color:var(--text); margin:var(--space-sm) 0 var(--space-md); }
+.tier__desc{ color:var(--text-muted); line-height:var(--lh-body); font-size:var(--fs-small); flex:1; margin-bottom:var(--space-lg); }
+.tier .btn{ width:100%; }
+
+.ttl{ max-width:var(--container); margin:0 auto var(--space-3xl); }
+.ttl > .eyebrow, .ttl > .gov__title{ text-align:center; }
+.ttl__flow{ display:grid; grid-template-columns:repeat(5,1fr); gap:var(--space-lg); margin-top:var(--space-2xl); }
+@media (max-width:820px){ .ttl__flow{ grid-template-columns:1fr; gap:var(--space-lg); max-width:520px; margin-inline:auto; } }
+.ttl__step{ position:relative; padding-top:var(--space-lg); border-top:2px solid var(--line); }
+.ttl__step::before{ content:""; position:absolute; top:-6px; left:0; width:10px; height:10px; border-radius:50%; background:var(--accent); }
+.ttl__when{ display:block; font-family:var(--font-ui); font-size:var(--fs-small); font-weight:600; letter-spacing:.06em; color:var(--accent); margin-bottom:var(--space-sm); }
+.ttl__step p{ color:var(--text-muted); font-size:var(--fs-small); line-height:1.6; }
+
+.fecho{ max-width:var(--measure); margin:0 auto; text-align:center; }
+.fecho__line{ font-family:var(--font-voice); font-weight:300; font-size:clamp(1.8rem,5vw,3rem); line-height:1.2; color:var(--text); }
+.fecho__sub{ max-width:44ch; margin:var(--space-lg) auto var(--space-xl); color:var(--text-muted); line-height:var(--lh-body); }
+.fecho__cta{ font-size:var(--fs-body); padding:16px 32px; }
+
+/* ============================================================
+   FASE 13 · MANIFESTO + VALORES
+   ============================================================ */
+.mani__intro{ max-width:var(--measure); margin:0 auto var(--space-2xl); text-align:center; }
+.creed{ max-width:820px; margin:0 auto var(--space-3xl); }
+.creed__no{ text-align:center; margin-bottom:var(--space-3xl); }
+.creed__line{ font-family:var(--font-voice); font-weight:300; line-height:1.3; }
+.creed__line--no{ font-size:clamp(1.15rem,2.6vw,1.6rem); color:var(--text-muted); margin-bottom:var(--space-sm); }
+.creed__yes{ display:grid; gap:var(--space-md); max-width:720px; margin-inline:auto; }
+.creed__line--yes{ font-size:clamp(1.4rem,3.2vw,2rem); color:var(--text); padding-left:var(--space-lg); border-left:2px solid var(--accent); }
+
+.values{ max-width:var(--container); margin:0 auto; }
+.values > .eyebrow{ text-align:center; margin-bottom:var(--space-2xl); }
+.values__grid{ display:grid; grid-template-columns:repeat(2,1fr); gap:var(--space-xl) var(--space-2xl); max-width:900px; margin:0 auto; }
+@media (max-width:680px){ .values__grid{ grid-template-columns:1fr; } }
+.value h3{ font-family:var(--font-voice); font-weight:400; font-size:var(--fs-h2); color:var(--text); margin-bottom:var(--space-sm); }
+.value p{ color:var(--text-muted); line-height:var(--lh-body); }
+
+/* ============================================================
+   FASE 14A · CONHECIMENTO — biblioteca + processo
+   ============================================================ */
+.biblio__intro{ max-width:var(--measure); margin:0 auto var(--space-lg); text-align:center; }
+.lib__filters{ display:flex; flex-wrap:wrap; justify-content:center; gap:var(--space-sm); margin:0 auto var(--space-xl); }
+.lib__filter{ font-family:var(--font-ui); font-size:var(--fs-small); color:var(--text-muted); background:transparent; border:1px solid var(--line); border-radius:40px; padding:8px 18px; cursor:pointer; transition:border-color var(--dur-micro), color var(--dur-micro), background var(--dur-micro); }
+.lib__filter:hover{ border-color:var(--accent); color:var(--text); }
+.lib__filter.is-active{ background:var(--accent); color:var(--ink-900); border-color:var(--accent); }
+.lib__grid{ max-width:var(--container); margin:0 auto; display:grid; grid-template-columns:repeat(auto-fill,minmax(260px,1fr)); gap:var(--space-lg); }
+.libcard{ background:var(--surface); border:1px solid var(--line); border-radius:var(--radius); padding:var(--space-lg); transition:transform .2s var(--ease-authority), border-color .2s; }
+.libcard:hover{ transform:translateY(-3px); border-color:var(--accent); }
+.libcard[hidden]{ display:none; }
+.libcard__badge{ font-family:var(--font-ui); font-size:var(--fs-eyebrow); letter-spacing:.16em; text-transform:uppercase; color:var(--accent); }
+.libcard h3{ font-family:var(--font-voice); font-weight:400; font-size:var(--fs-h3); color:var(--text); margin:var(--space-sm) 0; }
+.libcard p{ color:var(--text-muted); font-size:var(--fs-small); line-height:1.6; }
+.lib__note{ max-width:52ch; margin:var(--space-2xl) auto 0; text-align:center; color:var(--text-muted); font-size:var(--fs-small); font-style:italic; }
+
+.proc{ max-width:var(--container); margin:var(--space-3xl) auto 0; }
+.proc > .eyebrow, .proc > .gov__title{ text-align:center; }
+.proc__flow{ list-style:none; display:flex; flex-wrap:wrap; justify-content:center; gap:var(--space-md); margin-top:var(--space-2xl); }
+.proc__step{ display:flex; align-items:center; gap:10px; font-family:var(--font-ui); font-size:var(--fs-body); color:var(--text); background:var(--surface); border:1px solid var(--line); border-radius:40px; padding:10px 20px; }
+.proc__step span{ font-family:var(--font-voice); color:var(--accent); font-size:var(--fs-small); }
+
+/* ============================================================
+   FASE 14B · PERGUNTAS + CONVITE FINAL + RODAPÉ
+   ============================================================ */
+.faq__intro{ max-width:var(--measure); margin:0 auto var(--space-2xl); text-align:center; }
+.acc{ max-width:760px; margin:0 auto; }
+.acc__item{ border-bottom:1px solid var(--line); }
+.acc__q{ width:100%; display:flex; align-items:center; justify-content:space-between; gap:var(--space-md); text-align:left; background:none; border:0; cursor:pointer; padding:var(--space-lg) 0; font-family:var(--font-voice); font-weight:400; font-size:var(--fs-h3); color:var(--text); transition:color var(--dur-micro); }
+.acc__q:hover{ color:var(--accent); }
+.acc__ic{ position:relative; width:14px; height:14px; flex:none; }
+.acc__ic::before, .acc__ic::after{ content:""; position:absolute; left:50%; top:50%; background:var(--accent); }
+.acc__ic::before{ width:14px; height:2px; transform:translate(-50%,-50%); }
+.acc__ic::after{ width:2px; height:14px; transform:translate(-50%,-50%); transition:transform .3s var(--ease-authority); }
+.acc__item.is-open .acc__ic::after{ transform:translate(-50%,-50%) scaleY(0); }
+.acc__a{ display:grid; grid-template-rows:0fr; transition:grid-template-rows .4s var(--ease-authority); }
+.acc__a-in{ overflow:hidden; }
+.acc__a p{ padding-bottom:var(--space-lg); color:var(--text-muted); line-height:var(--lh-body); max-width:62ch; }
+.acc__item.is-open .acc__a{ grid-template-rows:1fr; }
+
+.final{ text-align:center; }
+.final__inner{ max-width:var(--measure); margin:0 auto; }
+.final__title{ font-family:var(--font-voice); font-weight:300; font-size:var(--fs-display); line-height:var(--lh-display); color:var(--text); margin:var(--space-sm) 0 var(--space-md); }
+.final__sub{ max-width:44ch; margin:0 auto var(--space-xl); color:var(--text-muted); line-height:var(--lh-body); }
+.final__cta{ font-size:var(--fs-body); padding:16px 34px; }
+
+.foot{ padding:var(--space-2xl) var(--space-lg) var(--space-xl); border-top:1px solid var(--line); }
+.foot__inner{ max-width:var(--container); margin:0 auto; display:flex; flex-wrap:wrap; justify-content:space-between; gap:var(--space-xl); align-items:flex-start; }
+.foot__name{ font-family:var(--font-voice); font-weight:400; font-size:var(--fs-h2); color:var(--text); }
+.foot__tag{ font-family:var(--font-ui); font-size:var(--fs-small); color:var(--text-muted); margin-top:6px; letter-spacing:.04em; }
+.foot__line{ font-family:var(--font-voice); font-style:italic; color:var(--accent); margin-top:var(--space-md); }
+.foot__links{ display:flex; flex-wrap:wrap; gap:var(--space-lg); }
+.foot__links a{ font-family:var(--font-ui); font-size:var(--fs-small); color:var(--text-muted); text-decoration:none; transition:color var(--dur-micro); }
+.foot__links a:hover{ color:var(--accent); }
+.foot__copy{ max-width:var(--container); margin:var(--space-2xl) auto 0; font-size:var(--fs-small); color:var(--text-muted); text-align:center; opacity:.7; }
+
+/* ============================================================
+   FASE 15 · luz que segue o cursor
+   ============================================================ */
+.glow{ position:fixed; left:0; top:0; width:520px; height:520px; margin:-260px 0 0 -260px; z-index:0; pointer-events:none; border-radius:50%; background:radial-gradient(circle, rgba(199,162,80,.10), transparent 70%); mix-blend-mode:screen; opacity:0; transition:opacity .6s linear; will-change:transform; }
+@media (pointer:fine){ .glow{ opacity:calc(.25 + var(--consciousness) * .35); } }
+
+/* ============================================================
+   FASE 16 · acessibilidade — link de salto
+   ============================================================ */
+.skip-link{ position:fixed; top:-100px; left:16px; z-index:10000; background:var(--gold-500); color:var(--ink-900); padding:10px 18px; border-radius:6px; font-family:var(--font-ui); font-size:var(--fs-small); font-weight:600; text-decoration:none; transition:top .2s var(--ease-authority); }
+.skip-link:focus{ top:16px; }
+
+/* ============================================================
+   SISTEMA BANANA · restyle (referência: portfolio Eurico)
+   ============================================================ */
+/* textura + orbs */
+.grain{ position:fixed; inset:0; z-index:1; pointer-events:none; opacity:.045; mix-blend-mode:overlay;
+  background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='160' height='160'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='0.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)'/%3E%3C/svg%3E"); }
+.orb{ position:absolute; border-radius:50%; pointer-events:none; z-index:0; filter:blur(70px); }
+.hero .orb-a{ width:520px; height:520px; top:-120px; right:-100px; background:radial-gradient(circle,rgba(216,185,104,.22),transparent 62%); }
+.hero .orb-b{ width:580px; height:580px; bottom:-240px; left:-190px; background:radial-gradient(circle,rgba(165,132,59,.16),transparent 62%); }
+
+/* tipografia display */
+.hero__title,.act__title,.gov__title,.final__title,.rmp__free-title{
+  font-family:var(--font-display); font-weight:700; letter-spacing:-.03em; font-style:normal; }
+.guard__name,.tier__name,.museu__name,.quiz__q,.quiz__result-t,.libcard h3,.tl__body h4,.value h3,.acc__q{
+  font-family:var(--font-display); font-weight:600; letter-spacing:-.015em; font-style:normal; }
+.hero__title em{ font-style:normal; background:var(--grad-wide); background-size:220% auto;
+  -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent;
+  animation:shimmer 9s linear 1.2s infinite; }
+@keyframes shimmer{ to{ background-position:220% center; } }
+
+/* eyebrow com traço gradiente */
+.eyebrow{ background:var(--grad); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent;
+  display:inline-flex; align-items:center; gap:.9em; font-family:var(--font-display); font-weight:600; }
+.eyebrow::before{ content:""; width:26px; height:2px; border-radius:2px; background:var(--grad); flex:none; }
+
+/* botões-pílula */
+.btn{ border-radius:100px; font-family:var(--font-display); }
+.btn--gold{ background:var(--grad); color:#1a1206; box-shadow:0 12px 32px -8px rgba(216,185,104,.65); }
+.btn--gold:hover{ background:var(--grad); transform:translateY(-3px); box-shadow:0 20px 44px -10px rgba(216,185,104,.85); }
+/* fase 4 · ghost com mais presença: borda mais espessa + sombra própria, em vez de plano/sem peso */
+.btn--ghost{ border-width:1.5px; box-shadow:0 6px 20px -14px rgba(5,10,20,.4); }
+.btn--ghost:hover{ transform:translateY(-3px); background:rgba(216,185,104,.08); box-shadow:0 14px 30px -14px rgba(216,185,104,.4); }
+/* fase 4 · botões ghost dentro dos cartões claros (oferta) — o texto branco fixo ficava invisível sobre fundo branco */
+.tier .btn--ghost{ color:var(--text); border-color:var(--line); box-shadow:0 6px 20px -14px rgba(22,38,63,.18); }
+.tier .btn--ghost:hover{ color:var(--accent); border-color:var(--accent); background:rgba(199,145,47,.08); }
+.lib__filter,.proc__step,.piece{ border-radius:100px; }
+.piece{ border-radius:18px; }
+
+/* cartões premium (lift + linha gradiente no destaque) */
+.guard,.tier,.libcard,.quiz,.calc__card,.museu__detail{ border-radius:20px; position:relative; overflow:hidden;
+  transition:transform .4s var(--ease-reveal), border-color .4s, box-shadow .4s; }
+body[data-act="prisao"] .guard, body[data-act="acessar"] .guard{ background:linear-gradient(180deg,rgba(255,255,255,.035),rgba(255,255,255,.008)); }
+.guard:hover,.tier:hover,.libcard:hover{ transform:translateY(-6px); border-color:rgba(216,185,104,.4); }
+.tier--feat::before,.guard::before{ content:""; position:absolute; top:0; left:0; right:0; height:2px; background:var(--grad); opacity:.55; }
+.guard::before{ opacity:.3; }
+
+/* números em gradiente */
+.stat__num{ background:var(--grad); -webkit-background-clip:text; background-clip:text; -webkit-text-fill-color:transparent; color:transparent; font-family:var(--font-display); font-weight:800; }
+
+/* barras de progresso com brilho */
+.rail__fill,.spine__fill,.pre-fill,.quiz__bar i{ background:var(--grad); box-shadow:0 0 12px rgba(216,185,104,.5); }
+.spine__mark{ box-shadow:0 0 10px 2px rgba(245,223,160,.6); }
+
+/* seleção de texto */
+::selection{ background:rgba(216,185,104,.3); color:#fff; }
+
+/* ============================================================
+   SISTEMA VIVO · a página respira (v3)
+   ============================================================ */
+/* aurora em movimento perpétuo no fundo */
+body::before{ content:""; position:fixed; inset:-22%; z-index:0; pointer-events:none;
+  background:
+    radial-gradient(38% 32% at 18% 22%, rgba(242,184,75,.12), transparent 70%),
+    radial-gradient(30% 26% at 82% 68%, rgba(255,214,102,.08), transparent 70%),
+    radial-gradient(26% 24% at 60% 10%, rgba(199,145,47,.09), transparent 70%);
+  animation:aurora 24s ease-in-out infinite alternate; }
+@keyframes aurora{ 0%{ transform:translate(0,0) rotate(0deg) scale(1);} 100%{ transform:translate(4%,-3%) rotate(7deg) scale(1.1);} }
+body[data-act="governar"]::before{ opacity:.45; }
+
+/* tipo GIGANTE — o fim do jornal */
+.hero__title{ font-size:clamp(3.2rem,9.5vw,7.4rem); font-weight:800; line-height:.98; letter-spacing:-.04em; }
+.act__title,.gov__title{ font-size:clamp(2.6rem,7vw,5.2rem); font-weight:800; line-height:1; letter-spacing:-.035em; }
+.final__title{ font-size:clamp(3rem,9vw,6.8rem); font-weight:800; letter-spacing:-.04em; }
+.rmp__free-title{ font-size:clamp(2.8rem,8vw,6rem); font-weight:800; }
+.doc__line{ font-size:clamp(2rem,5vw,3.6rem); }
+.act__punch{ font-size:clamp(2rem,5.5vw,3.8rem); max-width:20ch; }
+.fecho__line{ font-size:clamp(2.2rem,6vw,4.2rem); }
+.rmp__basta{ font-size:clamp(2.6rem,8vw,4.6rem); font-family:var(--font-display); font-weight:800; font-style:normal; }
+.act__lead,.gov__lead,.hero__lead{ font-size:clamp(1.15rem,1.8vw,1.5rem); line-height:1.6; }
+
+/* botões com presença */
+.btn{ font-size:1.05rem; padding:17px 34px; font-weight:700; letter-spacing:.005em; }
+.fecho__cta,.final__cta{ font-size:1.12rem; padding:19px 42px; }
+
+/* a página flutua — nada fica parado */
+@keyframes floaty{ 0%,100%{ transform:translateY(0);} 50%{ transform:translateY(-8px);} }
+.hero__video{ animation:floaty 6s ease-in-out infinite; }
+.scrollcue{ animation:floaty 4s ease-in-out infinite; }
+.eyebrow::before{ animation:pulseline 3s ease-in-out infinite; }
+@keyframes pulseline{ 0%,100%{ opacity:.55; transform:scaleX(.65); transform-origin:left;} 50%{ opacity:1; transform:scaleX(1);} }
+.orb{ animation:orbbreath 9s ease-in-out infinite alternate; }
+@keyframes orbbreath{ from{ transform:scale(1); opacity:.85;} to{ transform:scale(1.18); opacity:1;} }
+.tl__dot{ box-shadow:0 0 0 0 rgba(242,184,75,.35); animation:dotpulse 3.4s ease-out infinite; }
+@keyframes dotpulse{ 0%{ box-shadow:0 0 0 0 rgba(242,184,75,.35);} 70%{ box-shadow:0 0 0 9px rgba(242,184,75,0);} 100%{ box-shadow:0 0 0 0 rgba(242,184,75,0);} }
+@media (prefers-reduced-motion: reduce){ body::before,.hero__video,.scrollcue,.eyebrow::before,.orb,.tl__dot{ animation:none !important; } }
+
+/* ============================================================
+   P1 · MARQUEE — frases vivas
+   ============================================================ */
+.strip{ position:relative; z-index:2; padding:26px 0; border-top:1px solid var(--line-dark); border-bottom:1px solid var(--line-dark); overflow:hidden;
+  -webkit-mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent); mask-image:linear-gradient(90deg,transparent,#000 12%,#000 88%,transparent); }
+.strip__track{ display:flex; align-items:center; gap:44px; width:max-content; animation:stripx 42s linear infinite; }
+.strip:hover .strip__track{ animation-play-state:paused; }
+.strip__track span{ font-family:var(--font-display); font-weight:600; font-size:clamp(1.05rem,1.8vw,1.4rem); letter-spacing:-.01em; color:var(--text-on-dark-muted); white-space:nowrap; transition:color .3s; }
+.strip__track span:hover{ color:var(--gold-400); }
+.strip__track i{ font-style:normal; color:var(--gold-500); opacity:.7; font-size:.8em; }
+@keyframes stripx{ to{ transform:translateX(-50%); } }
+@media (prefers-reduced-motion: reduce){ .strip__track{ animation:none; } }
+
+/* ============================================================
+   P2 · SISTEMA DE VÍDEO UNIVERSAL
+   ============================================================ */
+.vtab{ display:inline-flex; align-items:center; gap:9px; margin-top:18px; font-family:var(--font-display); font-weight:600; font-size:.92rem;
+  color:var(--gold-400); background:rgba(242,184,75,.07); border:1px solid rgba(242,184,75,.3); border-radius:100px; padding:10px 20px; cursor:pointer;
+  transition:transform .2s var(--ease-authority), background .2s, border-color .2s; }
+.vtab:hover{ transform:translateY(-2px); background:rgba(242,184,75,.14); border-color:var(--gold-400); }
+.vtab::before{ content:"▶"; font-size:.7em; }
+.vtab--mini{ margin:6px 0 0; padding:5px 12px; font-size:.72rem; gap:6px; }
+[data-act="governar"] .vtab{ color:var(--gold-600); border-color:rgba(199,145,47,.4); background:rgba(199,145,47,.06); }
+.vmodal{ position:fixed; inset:0; z-index:600; display:none; align-items:center; justify-content:center; padding:24px;
+  background:rgba(6,8,14,.75); backdrop-filter:blur(18px) saturate(140%); }
+.vmodal.open{ display:flex; animation:vmIn .35s var(--ease-reveal); }
+@keyframes vmIn{ from{ opacity:0; } to{ opacity:1; } }
+.vmodal__panel{ position:relative; width:min(920px,100%); background:linear-gradient(160deg,#131c30,#0a1120); border:1px solid rgba(242,184,75,.25); border-radius:24px; overflow:hidden; box-shadow:0 40px 90px -30px rgba(0,0,0,.8); }
+.vmodal__panel::before{ content:""; position:absolute; top:0; left:0; right:0; height:2px; background:var(--grad); }
+.vmodal__head{ display:flex; align-items:center; justify-content:space-between; gap:16px; padding:20px 26px; border-bottom:1px solid rgba(255,255,255,.07); }
+.vmodal__title{ font-family:var(--font-display); font-weight:600; font-size:1.05rem; color:#fff; }
+.vmodal__close{ width:40px; height:40px; flex:none; border-radius:50%; border:1px solid rgba(255,255,255,.15); background:rgba(255,255,255,.05); color:#fff; font-size:18px; line-height:1; cursor:pointer; transition:background .2s, border-color .2s; }
+.vmodal__close:hover{ background:rgba(242,184,75,.15); border-color:var(--gold-400); }
+.vmodal__body{ aspect-ratio:16/9; display:flex; align-items:center; justify-content:center; background:#05070d; }
+.vmodal__body iframe,.vmodal__body video{ width:100%; height:100%; border:0; }
+.vmodal__ph{ text-align:center; padding:32px; }
+.vmodal__ph .ic{ width:74px; height:74px; margin:0 auto 18px; border-radius:50%; display:flex; align-items:center; justify-content:center; background:var(--grad); color:#1a1206; font-size:26px; box-shadow:0 14px 34px -10px rgba(242,184,75,.6); animation:floaty 4s ease-in-out infinite; }
+.vmodal__ph p{ color:rgba(244,238,227,.7); font-size:1rem; max-width:40ch; margin:0 auto; }
+.vmodal__ph b{ color:#fff; display:block; font-family:var(--font-display); font-size:1.15rem; margin-bottom:8px; }
+
+/* ============================================================
+   P3 · A MENTE VIVA
+   ============================================================ */
+  background:radial-gradient(50% 50% at 50% 50%, rgba(242,184,75,.08), transparent 70%); animation:orbbreath 8s ease-in-out infinite alternate; }
+
+/* ============================================================
+   P4 · ROMPER 2.0 — a libertação suave
+   ============================================================ */
+.rmp__cage{ transition:opacity 1.5s var(--ease-transition), transform 1.5s var(--ease-transition), filter 1.5s var(--ease-transition); }
+.rmp.is-broken .rmp__cage{ opacity:0; transform:scale(1.12); filter:blur(16px); }
+.rmp__bound{ transition:opacity 1s var(--ease-transition) .15s, transform 1.3s var(--ease-transition), filter 1.1s var(--ease-transition); }
+.rmp.is-broken .rmp__bound{ opacity:0; transform:scale(1.03) translateY(-10px); filter:blur(10px); }
+.rmp__crack{ display:none; }
+.rmp.is-broken .rmp__free{ transition:opacity 1.1s var(--ease-reveal) .7s; }
+.rmp__basta{ animation:bastaGlow 3.6s ease-in-out infinite; }
+@keyframes bastaGlow{ 0%,100%{ text-shadow:0 0 0 rgba(242,184,75,0); } 50%{ text-shadow:0 0 36px rgba(242,184,75,.55); } }
+/* a onda de luz que percorre a página */
+.flash{ background:linear-gradient(180deg, transparent 0%, rgba(255,244,220,.5) 40%, rgba(242,184,75,.32) 56%, transparent 100%); transform:translateY(-130%); }
+.flash.fire{ animation:lightwave 1.7s var(--ease-transition) forwards; }
+@keyframes lightwave{ 0%{ opacity:0; transform:translateY(-130%); } 14%{ opacity:1; } 82%{ opacity:1; } 100%{ opacity:0; transform:translateY(130%); } }
+
+/* ============================================================
+   P5 · O COMPANHEIRO — notificações subtis
+   ============================================================ */
+.coach{ position:fixed; left:18px; bottom:18px; z-index:450; display:flex; gap:12px; align-items:flex-start;
+  max-width:340px; padding:14px 16px; border-radius:18px;
+  background:rgba(10,16,28,.62); backdrop-filter:blur(20px) saturate(150%); border:1px solid rgba(242,184,75,.28);
+  box-shadow:0 18px 44px -16px rgba(0,0,0,.6); opacity:0; transform:translateY(16px); pointer-events:none;
+  transition:opacity .5s var(--ease-reveal), transform .5s var(--ease-reveal); }
+.coach.on{ opacity:1; transform:none; pointer-events:auto; }
+.coach__m{ width:34px; height:34px; flex:none; border-radius:50%; display:flex; align-items:center; justify-content:center;
+  background:var(--grad); color:#1a1206; font-family:var(--font-display); font-weight:800; font-size:15px; box-shadow:0 6px 16px -6px rgba(242,184,75,.7); }
+.coach__t{ font-size:.92rem; line-height:1.5; color:#fff; }
+.coach__t b{ display:block; font-family:var(--font-display); font-size:.72rem; letter-spacing:.16em; text-transform:uppercase; color:var(--gold-400); margin-bottom:3px; }
+.coach__x{ flex:none; background:none; border:0; color:rgba(255,255,255,.5); font-size:16px; line-height:1; cursor:pointer; padding:2px; }
+.coach__x:hover{ color:var(--gold-400); }
+@media (max-width:560px){ .coach{ left:12px; right:12px; max-width:none; } }
+
+/* ============================================================
+   P6 · ESPELHO ABERTO + WHATSAPP flutuante
+   ============================================================ */
+.mirror{ max-width:640px; margin:0 auto var(--space-xl); }
+.mirror__label{ display:block; font-family:var(--font-voice); font-style:italic; font-size:clamp(1.1rem,2vw,1.35rem); color:var(--text); margin-bottom:14px; line-height:1.5; }
+.mirror__field{ width:100%; resize:vertical; min-height:110px; padding:18px 20px; border-radius:18px;
+  background:var(--surface); border:1px solid var(--line); color:var(--text); font-family:var(--font-ui); font-size:1.05rem; line-height:1.6;
+  transition:border-color .25s, box-shadow .25s; }
+.mirror__field:focus{ outline:none; border-color:var(--gold-500); box-shadow:0 0 0 4px rgba(242,184,75,.12); }
+.mirror__row{ display:flex; justify-content:space-between; align-items:center; gap:12px; margin-top:10px; flex-wrap:wrap; }
+.mirror__priv{ font-size:.85rem; color:var(--text-muted); font-style:italic; }
+.mirror__keep{ background:none; border:0; cursor:pointer; font-family:var(--font-display); font-weight:600; font-size:.88rem; color:var(--gold-600); text-decoration:underline; text-underline-offset:4px; }
+.mirror__keep:hover{ color:var(--gold-500); }
+.wafab{ position:fixed; right:18px; bottom:18px; z-index:440; display:flex; align-items:center; gap:10px;
+  padding:13px 20px; border-radius:100px; text-decoration:none; font-family:var(--font-display); font-weight:700; font-size:.95rem; color:#0c1a10;
+  background:linear-gradient(120deg,#4ADE80,#22C55E); box-shadow:0 14px 34px -12px rgba(34,197,94,.7);
+  opacity:0; transform:translateY(20px) scale(.9); pointer-events:none; transition:opacity .6s var(--ease-reveal), transform .6s var(--ease-reveal); }
+.wafab.on{ opacity:1; transform:none; pointer-events:auto; animation:floaty 5s ease-in-out infinite; }
+.wafab:hover{ box-shadow:0 20px 44px -12px rgba(34,197,94,.85); }
+.wafab svg{ width:19px; height:19px; }
+@media (max-width:560px){ .wafab span{ display:none; } .wafab{ padding:14px; } }
+
+/* ============================================================
+   N1 · O PULSO — o organismo respira
+   ============================================================ */
+/* o batimento: conflito rápido, paz lenta */
+body[data-act="prisao"]{ --pulse:.8; }
+body[data-act="acessar"]{ --pulse:.9; }
+body[data-act="romper"]{ --pulse:.55; }
+body[data-act="governar"]{ --pulse:1.5; }
+/* todas as animações vivas batem ao mesmo coração */
+.hero__video{ animation-duration:calc(6s * var(--pulse,1)); }
+.scrollcue{ animation-duration:calc(4s * var(--pulse,1)); }
+.wafab.on{ animation-duration:calc(5s * var(--pulse,1)); }
+.orb{ animation-duration:calc(9s * var(--pulse,1)); }
+.eyebrow::before{ animation-duration:calc(3s * var(--pulse,1)); }
+.rmp__basta{ animation-duration:calc(3.6s * var(--pulse,1)); }
+.tl__dot{ animation-duration:calc(3.4s * var(--pulse,1)); }
+body::before{ animation-duration:calc(24s * var(--pulse,1)); }
+/* a landing envelhece — mais luz, mais profundidade, mais confiança */
+body.age-1 .ambient{ filter:brightness(1.18); }
+body.age-2 .ambient{ filter:brightness(1.34); }
+body.age-2 .glow{ scale:1.15; }
+body.age-3 .ambient{ filter:brightness(1.5); }
+body.age-3 .grain{ opacity:.03; }
+.ambient,.grain{ transition:filter 3s linear, opacity 3s linear; }
+
+/* ============================================================
+   N2 · O SUBCONSCIENTE — pensamentos + ecos
+   ============================================================ */
+.thought{ position:fixed; z-index:2; pointer-events:none; font-family:var(--font-voice); font-style:italic;
+  font-size:clamp(1rem,1.6vw,1.35rem); color:var(--text); white-space:nowrap; opacity:0; will-change:opacity,transform,filter;
+  animation:thoughtLife 8s var(--ease-breath) forwards; }
+@keyframes thoughtLife{
+  0%{ opacity:0; transform:translateY(10px); filter:blur(6px); }
+  18%{ opacity:.16; filter:blur(0); }
+  70%{ opacity:.13; }
+  100%{ opacity:0; transform:translateY(-16px); filter:blur(8px); } }
+.echo{ position:fixed; z-index:2; pointer-events:none; font-family:var(--font-display); font-weight:600;
+  font-size:.85rem; letter-spacing:.3em; text-transform:uppercase; color:var(--gold-500); opacity:0;
+  animation:echoLife 5.5s var(--ease-breath) forwards; }
+@keyframes echoLife{ 0%{ opacity:0; } 25%{ opacity:.12; } 75%{ opacity:.1; } 100%{ opacity:0; } }
+@media (max-width:700px){ .thought{ font-size:.95rem; } }
+
+/* ============================================================
+   N3 · OS PADRÕES INVISÍVEIS + o Momento Impossível
+   ============================================================ */
+/* o motivo: idêntico, na mesma posição, em todas as secções — o padrão que ninguém vê */
+.motif{ position:absolute; top:26px; right:7%; width:13px; height:13px; z-index:3; pointer-events:none;
+  border:1.5px solid rgba(242,184,75,.30); transform:rotate(45deg);
+  transition:transform 2.4s var(--ease-transition), border-color 2.4s, border-radius 2.4s; }
+body.freed .motif{ border-color:rgba(255,214,102,.55); }
+/* o Momento Impossível — cada camada abaixo do limiar de perceção; juntas, o corpo sente */
+body.freed{ --lh-body:1.76; }
+body.freed .app{ letter-spacing:.0025em; }
+body.freed .strip__track{ animation-duration:58s; }
+
+/* ============================================================
+   N4 · O HUMOR — botão de caminho no Companheiro
+   ============================================================ */
+.coach__go{ display:block; margin-top:8px; background:none; border:0; cursor:pointer; padding:0;
+  font-family:var(--font-display); font-weight:700; font-size:.88rem; color:var(--gold-400);
+  text-decoration:underline; text-underline-offset:4px; text-align:left; }
+.coach__go:hover{ color:#fff; }
+
+/* ============================================================
+   N5 · A IA ESCREVE O FINAL
+   ============================================================ */
+.final__sub{ min-height:3.2em; }
+.final__ps{ margin-top:var(--space-xl); font-size:.9rem; font-style:italic; color:var(--text-muted); max-width:46ch; margin-inline:auto; }
+.final__ps b{ color:var(--gold-600); font-style:normal; }
+
+/* ============================================================
+   N6 · O CÉREBRO NO CANTO — o mapa vivo
+   ============================================================ */
+.brainmap{ position:fixed; right:16px; top:50%; transform:translateY(-50%); z-index:60; width:78px; display:none;
+  flex-direction:column; align-items:center; gap:6px; pointer-events:none; }
+@media (min-width:1100px){ .brainmap{ display:flex; } .spine{ display:none !important; } }
+.brainmap svg{ width:100%; height:auto; overflow:visible; }
+.bm__out{ fill:none; stroke:rgba(244,238,227,.18); stroke-width:1.6; transition:stroke 1.2s var(--ease-transition), filter 1.2s; }
+.bm__r{ fill:rgba(244,238,227,.08); stroke:rgba(244,238,227,.14); stroke-width:1; transition:fill .9s var(--ease-transition), filter .9s; }
+.bm__r.lit{ fill:var(--gold-400); stroke:var(--gold-500); filter:drop-shadow(0 0 6px rgba(242,184,75,.8)); }
+.brainmap.full .bm__out{ stroke:var(--gold-400); filter:drop-shadow(0 0 8px rgba(242,184,75,.7)); }
+.brainmap.full svg{ animation:orbbreath 4s ease-in-out infinite alternate; }
+.bm__label{ font-family:var(--font-display); font-weight:700; font-size:.62rem; letter-spacing:.26em; text-transform:uppercase; color:var(--gold-500); transition:opacity .4s; }
+[data-act="governar"] .bm__out{ stroke:rgba(22,38,63,.25); }
+[data-act="governar"] .bm__r{ fill:rgba(22,38,63,.08); stroke:rgba(22,38,63,.14); }
+[data-act="governar"] .bm__r.lit{ fill:var(--gold-500); stroke:var(--gold-600); }
+
+/* ============================================================
+   MOVIMENTO REDUZIDO
+   ============================================================ */
+@media (prefers-reduced-motion: reduce){
+  *{ animation:none !important; transition-duration:.01ms !important; }
+  .pre-word::after{ animation:none; }
+}
+</style>
+<noscript>
+  <style>
+    #preloader, #abertura, .cursor, .glow, #fx, .spine, .rail { display:none !important; }
+    #app[hidden] { display:block !important; }
+    body.is-loading { overflow:auto !important; height:auto !important; }
+    .app { opacity:1 !important; transform:none !important; }
+  </style>
+</noscript>
+</head>
+<body class="is-loading" data-act="prisao">
+  <a class="skip-link" href="#app">Saltar para o conteúdo</a>
+
+
+  <!-- Camadas globais (Fase 3): luz ambiente · partículas · espinha da ascensão · cursor -->
+  <div class="ambient" aria-hidden="true"></div>
+  <div class="grain" aria-hidden="true"></div>
+  <div class="glow" aria-hidden="true"></div>
+  <canvas id="fx" class="fx" aria-hidden="true"></canvas>
+  <div class="past" aria-hidden="true"></div>
+  <aside class="spine" aria-hidden="true">
+    <span class="spine__track"></span>
+    <span class="spine__fill" id="spineFill"></span>
+    <span class="spine__mark" id="spineMark"></span>
+  </aside>
+  <div class="rail" aria-hidden="true"><span class="rail__fill" id="railFill"></span></div>
+  <div class="cursor" id="cursor" aria-hidden="true">
+    <span class="cursor__ring"></span>
+    <span class="cursor__dot"></span>
+    <svg class="cursor__play" viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg>
+  </div>
+  <div class="flash" id="flash" aria-hidden="true"></div>
+
+
+  <!-- ============ PRELOADER (carregamento real) ============ -->
+  <div id="preloader" class="overlay" role="status" aria-label="A carregar a experiência">
+    <div class="pre-inner">
+      <p class="pre-word">Reprogramando</p>
+      <div class="pre-bar"><span id="preFill" class="pre-fill"></span></div>
+      <p class="pre-phrase" id="prePhrase" aria-hidden="true"></p>
+      <p class="pre-meta"><span id="prePct">00</span> · a preparar a experiência</p>
+    </div>
+  </div>
+
+  <!-- ============ ABERTURA CINEMATOGRÁFICA ============ -->
+  <div id="abertura" class="overlay" aria-hidden="true">
+    <div id="stage" class="stage"></div>
+    <button id="skip" class="skip" type="button">Saltar</button>
+  </div>
+
+  <!-- ============ BOTÃO DE SOM (off por omissão) ============ -->
+
+  <!-- ============ CONTEÚDO ============ -->
+  <main id="app" class="app" tabindex="-1" hidden>
+    <!-- ================= HERO (Fase 3) ================= -->
+    <section class="hero" data-act="prisao" id="hero">
+      <span class="orb orb-a" aria-hidden="true"></span>
+      <span class="orb orb-b" aria-hidden="true"></span>
+      <div class="hero__grid">
+        <div class="hero__copy">
+          <p class="eyebrow">Mário Solundo · Método Destravar</p>
+          <h1 class="hero__title">Você não está quebrado.<br>Você está <em>programado</em>.</h1>
+          <p class="hero__lead">Existe um programa antigo a decidir por você: na gestão do dinheiro, no silêncio da sua voz e nos limites que você não impõe. Hoje, você vai encarar essa programação de frente. E tudo o que se enxerga com clareza, destrava-se.</p>
+          <div class="hero__cta">
+            <button class="btn btn--gold" type="button" data-goto="#diagnostico" data-cursor="hover">Descobrir o que me trava</button>
+            <button class="btn btn--gold" type="button" data-video="hero" data-cursor="hover">Ver o Mário · 90s</button>
+          </div>
+          <p class="hero__meta" data-cursor="glow">Enxergar · Acessar · Romper · <span>Governar</span></p>
+        </div>
+
+        <!-- FASE futura: substituir por <video> real do Mário (poster + mp4). O manifesto de assets no JS já espera aqui. -->
+        <div class="hero__media" data-cursor="play">
+          <div class="hero__video">
+            <div class="hero__poster"></div>
+            <span class="hero__play"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M8 5v14l11-7z"/></svg></span>
+            <span class="hero__badge">A apresentação · 90s</span>
+          </div>
+        </div>
+      </div>
+      <div class="scrollcue" aria-hidden="true"><span></span></div>
+    </section>
+
+    <!-- ================= MARQUEE · frases vivas (P1) ================= -->
+    <div class="strip" data-act="prisao" aria-hidden="true">
+      <div class="strip__track">
+        <span>Não é destino, é programação</span><i>✦</i>
+        <span>A porta da cela está aberta</span><i>✦</i>
+        <span>Enxergar · Acessar · Romper · Governar</span><i>✦</i>
+        <span>A sua linhagem está à espera da sua decisão</span><i>✦</i>
+        <span>O trono estava sempre à tua espera</span><i>✦</i>
+        <span>Basta.</span><i>✦</i>
+        <span>Não é destino, é programação</span><i>✦</i>
+        <span>A porta da cela está aberta</span><i>✦</i>
+        <span>Enxergar · Acessar · Romper · Governar</span><i>✦</i>
+        <span>A sua linhagem está à espera da sua decisão</span><i>✦</i>
+        <span>O trono estava sempre à tua espera</span><i>✦</i>
+        <span>Basta.</span><i>✦</i>
+      </div>
+    </div>
+
+    <!-- ================= ATO I · ENXERGAR (Fase 4) ================= -->
+    <section class="act enx" data-act="prisao" id="enxergar">
+      <div class="act__intro">
+        <p class="eyebrow">Etapa 1 · Enxergar</p>
+        <h2 class="act__title" data-rise>Primeiro, você enxerga a realidade.</h2>
+        <p class="act__lead" data-rise>Você acorda cansado, mesmo depois de passar uma noite inteira na cama. Você diz «sim» com a boca, quando tudo no seu íntimo grita «não». Você se vê neste cenário? Isto não é fraqueza de carácter. É um bloqueio com nome. E é neste capítulo que você vai encarar essa verdade de frente.</p>
+      </div>
+
+      <div class="doc">
+        <p class="doc__line" data-doc>Você nasceu.</p>
+        <p class="doc__line" data-doc>Você aprendeu.</p>
+        <p class="doc__line" data-doc>Você criou crenças.</p>
+        <p class="doc__line" data-doc>Essas crenças moldam suas decisões.</p>
+        <p class="doc__line" data-doc>Suas decisões determinam seus resultados.</p>
+        <p class="doc__line doc__line--now" data-doc>E hoje… você está exactamente aqui.</p>
+      </div>
+
+      <div class="blocks">
+        <p class="blocks__kicker">Você pode estar governado por bloqueios invisíveis!</p>
+        <p class="blocks__lead">Muitas vezes, a falta de resultados na sua carreira, nos seus negócios ou na sua vida pessoal não é falta de capacidade técnica ou esforço. É o reflexo de bloqueios emocionais que actuam no seu subconsciente. Veja se se reconhece:</p>
+        <ul class="blocks__wall">
+          <li data-block><b>Medo</b><span>Tens grandes ideias, mas na hora de agir o «e se der errado?» fala mais alto. Preferes a segurança insatisfeita ao risco de crescer.</span></li>
+          <li data-block><b>Culpa</b><span>Sentes que não mereces o sucesso. Quando as coisas começam a dar certo, arranjas maneira de te sabotar, por um peso que já não é teu.</span></li>
+          <li data-block><b>Procrastinação</b><span>Planeias, compras cursos, fazes listas… e o dia termina com o mais importante adiado. A energia vai toda para fugir do desconforto de executar.</span></li>
+          <li data-block><b>Necessidade de aprovação</b><span>Custa-te dizer «não». Dizes «sim» aos outros e «não» aos teus sonhos, e escondes o que pensas com medo da rejeição.</span></li>
+          <li data-block><b>Perfeccionismo</b><span>Nada está «pronto o suficiente». Adias projectos e decisões à espera de um detalhe. É o medo do julgamento mascarado de excelência.</span></li>
+          <li data-block><b>Trauma</b><span>Reages de forma exagerada, explodes ou isolas-te. Situações de hoje activam dores antigas, e revives o mesmo ciclo.</span></li>
+        </ul>
+        <p class="blocks__kicker" data-rise>A Prisão Invisível</p>
+        <p class="blocks__close">A porta está aberta. E, mesmo assim, você não sai. Porque a prisão que você conhece parece mais segura do que a liberdade que você não conhece. Enquanto você não enxergar o que constrói essa prisão, tijolo a tijolo, continuará lá dentro.</p>
+        <p class="blocks__bridge">Enxergar as correntes é o primeiro passo. É exatamente para isso que serve o E-book «O Caminho para a Liberdade Emocional». No entanto, para quebrar essas correntes, você precisa de método, acompanhamento rigoroso e uma chave de activação. É aí que entra a Mentoria Destravar.</p>
+      </div>
+    </section>
+
+    <!-- ================= ATO II · ACESSAR (Fase 5) ================= -->
+    <section class="act acs" data-act="acessar" id="acessar">
+      <div class="act__intro">
+        <p class="eyebrow" data-rise>Etapa 2 · Acessar</p>
+        <h2 class="act__title" data-rise>Depois, você entra.</h2>
+        <p class="act__lead" data-rise>Aquilo a que você hoje chama «defeito» ou «limitação» não é quem você é. É apenas um programa. Um código escrito na sua mente antes dos seus 12 anos de idade, em momentos de dor, rejeição ou cobrança que ninguém o ensinou a processar. Ninguém lhe entregou o manual nessa altura. Hoje, você entra na sala das máquinas para reescrever esse código.</p>
+      </div>
+
+      <!-- o painel de bordo da mente bloqueada -->
+      <div class="mdash" id="mDash">
+        <p class="mdash__kicker">O painel de bordo de uma mente bloqueada</p>
+        <div class="mdash__grid">
+          <div class="mdash__donut">
+            <svg viewBox="0 0 200 200" role="img" aria-label="Para onde vai a sua energia num dia governado pelo bloqueio">
+              <circle class="mdash__ring" cx="100" cy="100" r="80"/>
+              <circle class="mdash__seg mdash__seg--1" cx="100" cy="100" r="80" data-seg="45"/>
+              <circle class="mdash__seg mdash__seg--2" cx="100" cy="100" r="80" data-seg="25"/>
+              <circle class="mdash__seg mdash__seg--3" cx="100" cy="100" r="80" data-seg="20"/>
+              <circle class="mdash__seg mdash__seg--4" cx="100" cy="100" r="80" data-seg="10"/>
+              <text x="100" y="94" class="mdash__num" text-anchor="middle">10%</text>
+              <text x="100" y="116" class="mdash__cap" text-anchor="middle">a construir</text>
+            </svg>
+            <p class="mdash__q">Para onde vai a sua energia, num dia governado pelo bloqueio?</p>
+          </div>
+          <ul class="mdash__legend">
+            <li><i class="mdash__dot mdash__dot--1"></i><span><b>45%</b>: a apagar fogos: reagir, aguentar, sobreviver ao dia</span></li>
+            <li><i class="mdash__dot mdash__dot--2"></i><span><b>25%</b>: a manter a máscara de que «está tudo bem»</span></li>
+            <li><i class="mdash__dot mdash__dot--3"></i><span><b>20%</b>: a ruminar o passado e a temer o futuro</span></li>
+            <li><i class="mdash__dot mdash__dot--4"></i><span><b>10%</b>: a criar, facturar e amar: a sua vida real</span></li>
+          </ul>
+        </div>
+        <p class="mdash__note">Números ilustrativos. Mas se somares o seu dia e der parecido, já sabe porquê. O governo existe para lhe devolver a fatia grande.</p>
+      </div>
+
+      <!-- cadeia de memória -->
+      <div class="chain">
+        <p class="chain__kicker">Como o passado programou o presente</p>
+        <p class="chain__intro">O comportamento que hoje limita os seus resultados não nasceu com você. Ele foi programado na sua infância através de um ciclo invisível. Se você quer mudar o seu momento actual, você precisa entender como essa engrenagem funciona:</p>
+        <div class="chain__flow">
+          <span class="chain__item" data-mem>Experiência</span>
+          <span class="chain__arrow" aria-hidden="true">↓</span>
+          <span class="chain__item" data-mem>Significado</span>
+          <span class="chain__arrow" aria-hidden="true">↓</span>
+          <span class="chain__item" data-mem>Programação</span>
+          <span class="chain__arrow" aria-hidden="true">↓</span>
+          <span class="chain__item" data-mem>Comportamento</span>
+          <span class="chain__arrow" aria-hidden="true">↓</span>
+          <span class="chain__item chain__item--end" data-mem>Resultado</span>
+        </div>
+        <p class="chain__close">A criança viveu a experiência, deu-lhe um significado, e esse significado virou a crença que hoje governa o teu comportamento e os teus resultados. Para mudares o resultado não basta forçar um comportamento novo: é preciso voltar à raiz e dar um novo significado à tua história. É isso que a Mentoria Destravar faz.</p>
+      </div>
+
+      <p class="act__punch" data-rise>Você não está quebrado. Está programado. E o que foi programado pode ser reescrito.</p>
+    </section>
+
+    <!-- ================= ATO III · ROMPER (Fase 6) ================= -->
+    <section class="act rmp" data-act="romper" id="romper">
+      <div class="rmp__bound" id="rmpBound">
+        <span class="rmp__cage" aria-hidden="true"></span>
+        <p class="eyebrow" data-rise>Etapa 3 · Romper</p>
+        <h2 class="act__title" data-rise>Agora você rompe.</h2>
+        <p class="act__lead" data-rise>Não existe paz onde não há limites. O que você chama de paz é, algumas tantas vezes, o silêncio de quem desistiu de se defender. A ruptura não é raiva. É uma decisão.</p>
+        <p class="rmp__prompt" data-rise>Você está pronto para queimar as pontes com a sua versão fracassada?</p>
+        <button class="rmp__basta" id="bastaBtn" type="button" data-cursor="hover">Basta.</button>
+        <p class="rmp__hint" data-rise>Carrega, ou continua a descer. A decisão chega de qualquer forma.</p>
+      </div>
+
+      <div class="rmp__free" id="rmpFree" aria-hidden="true">
+        <h2 class="rmp__free-title">As correntes partiram.</h2>
+        <p class="rmp__free-lead">A ferida ainda existe, mas já não te governa. A história que viveste já não é a história que estás a escrever. Isto termina aqui. Contigo. Agora.</p>
+        <p class="rmp__free-cue">Já começaste</p>
+        <button class="btn btn--gold rmp__free-cta" type="button" data-form="mentoria" data-cursor="hover">Quero destravar a minha mente agora</button>
+      </div>
+    </section>
+
+    <!-- ================= ATO IV · GOVERNAR (Fase 7) ================= -->
+    <section class="act gov" data-act="governar" id="governar">
+      <div class="gov__intro">
+        <p class="eyebrow" data-rise>Etapa 4 · Governar</p>
+        <h2 class="gov__title" data-rise>Por fim, você governa.</h2>
+        <p class="gov__lead" data-rise>Governar não é deixar de sentir. É sentir tudo e já não ser arrastado por aquilo que você sente. Há uma pausa entre o estímulo e a resposta. É nessa pausa que vive a sua liberdade.</p>
+      </div>
+
+      <div class="guards">
+        <article class="guard">
+          <span class="guard__n">01</span>
+          <h3 class="guard__name">Identidade</h3>
+          <p class="guard__concept">Sabes quem você é. E essa certeza é suficiente. A sua identidade alimenta-se de dentro, não da aprovação dos outros.</p>
+          <p class="guard__do">Antes de saíres de casa, diz em voz alta: “Eu sei quem sou. E hoje ajo a partir disso.”</p>
+        </article>
+        <article class="guard">
+          <span class="guard__n">02</span>
+          <h3 class="guard__name">Limites</h3>
+          <p class="guard__concept">Um limite não é uma rejeição. É uma declaração de quem você é. Honre o que te faz crescer; liberte o que te suga.</p>
+          <p class="guard__do">Antes de cada “sim”, pergunte-se: é vontade genuína, ou medo de dizer “não”?</p>
+        </article>
+        <article class="guard">
+          <span class="guard__n">03</span>
+          <h3 class="guard__name">Rituais</h3>
+          <p class="guard__concept">O governante não reage ao dia. Cria-o. Os primeiros minutos são seus: antes do telemóvel, antes do mundo.</p>
+          <p class="guard__do">De manhã: declara quem és, defina uma intenção, visualiza uma vitória.</p>
+        </article>
+        <article class="guard">
+          <span class="guard__n">04</span>
+          <h3 class="guard__name">Responsabilidade</h3>
+          <p class="guard__concept">As circunstâncias são o terreno. Você é o construtor. O poder sobre a sua vida reside em si, não nas circunstâncias.</p>
+          <p class="guard__do">Troca “porque é que isto me aconteceu?” por “o que vou construir com o que me aconteceu?”.</p>
+        </article>
+      </div>
+
+      <p class="gov__throne" data-rise>O trono está sempre à sua espera. Você tem coragem de se sentar nele?</p>
+    </section>
+
+    <!-- ================= PROVA · Antes/Depois + Números (Fase 8) ================= -->
+    <section class="act prova" data-act="governar" id="prova">
+      <div class="ba__intro">
+        <p class="eyebrow" data-rise>A travessia</p>
+        <h2 class="gov__title" data-rise>De onde você veio e para onde vai</h2>
+      </div>
+
+      <div class="ba">
+        <div class="ba__head" aria-hidden="true">
+          <span class="ba__label ba__label--before">Antes</span>
+          <span></span>
+          <span class="ba__label ba__label--after">Depois</span>
+        </div>
+        <div class="ba__rows" id="baRows">
+          <div class="ba__line" aria-hidden="true"><span class="ba__line-fill" id="baFill"></span></div>
+          <div class="ba__row"><span class="ba__before">Medo</span><span class="ba__node" aria-hidden="true"></span><span class="ba__after">Coragem</span></div>
+          <div class="ba__row"><span class="ba__before">Confusão</span><span class="ba__node" aria-hidden="true"></span><span class="ba__after">Clareza</span></div>
+          <div class="ba__row"><span class="ba__before">Autossabotagem</span><span class="ba__node" aria-hidden="true"></span><span class="ba__after">Execução</span></div>
+          <div class="ba__row"><span class="ba__before">Reactividade</span><span class="ba__node" aria-hidden="true"></span><span class="ba__after">Governo</span></div>
+          <div class="ba__row"><span class="ba__before">Submissão</span><span class="ba__node" aria-hidden="true"></span><span class="ba__after">Limites</span></div>
+        </div>
+      </div>
+
+      <div class="stats" id="stats">
+        <div class="stat"><span class="stat__num" data-count="5000" data-prefix="+">+0</span><span class="stat__label">Pessoas impactadas</span></div>
+        <div class="stat"><span class="stat__num" data-count="500" data-prefix="+" data-suffix="h">+0h</span><span class="stat__label">Mentoria</span></div>
+        <div class="stat"><span class="stat__num" data-count="10" data-prefix="+">+0</span><span class="stat__label">Empresas atendidas</span></div>
+        <div class="stat"><span class="stat__num" data-count="97" data-suffix="%">0%</span><span class="stat__label">Recomendam</span></div>
+      </div>
+    </section>
+
+    <!-- ================= HISTÓRIA + MUSEU (Fase 9) ================= -->
+    <section class="act museu-sec" data-act="governar" id="museu">
+      <!-- Timeline de Mário -->
+      <div class="tl">
+        <p class="eyebrow" data-rise>A história</p>
+        <h2 class="gov__title" data-rise>Do porão ao governo</h2>
+        <div class="tl__track">
+          <div class="tl__item" data-tl><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><h4>A aldeia</h4><p>Cresci com poucos recursos. Um prato de comida era o mundo inteiro.</p></div></div>
+          <div class="tl__item" data-tl><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><h4>O coro</h4><p>«Cantas desafinado.» Aos dez anos, comecei a cantar baixinho, até me calar de vez. Foi ali que a minha voz ficou trancada.</p></div></div>
+          <div class="tl__item" data-tl><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><h4>Força Aérea · União Soviética</h4><p>Oficial, formado longe de casa. Disciplina, mas as feridas vinham comigo.</p></div></div>
+          <div class="tl__item" data-tl><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><h4>Professor</h4><p>De volta a Angola. O salário mal chegava para a dignidade mínima.</p></div></div>
+          <div class="tl__item" data-tl><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><h4>Os bidões</h4><p>Em cima de um camião IFA, a vender kaporroto para pagar dívidas que só cresciam.</p></div></div>
+          <div class="tl__item" data-tl><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><h4>«Basta!» · 1994</h4><p>Naquela humilhação, uma decisão: a minha filha não herdaria esta história.</p></div></div>
+          <div class="tl__item" data-tl><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><h4>Chevron</h4><p>Rompi com a escassez. Entrei numa das maiores petrolíferas: o salário dos sonhos.</p></div></div>
+          <div class="tl__item" data-tl><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><h4>O burn-out · 2007</h4><p>14 dias internado. O corpo pagou a conta que a mente recusou assumir.</p></div></div>
+          <div class="tl__item" data-tl><span class="tl__dot" aria-hidden="true"></span><div class="tl__body"><h4>A viragem · Dez. 2022 → hoje</h4><p>Mais de 500 horas de trabalho interior. Fundei a Grainc. Hoje acompanho quem carrega o que eu carreguei.</p></div></div>
+        </div>
+      </div>
+
+      <!-- Museu da transformação -->
+      <div class="museu">
+        <p class="eyebrow" data-rise>O museu da transformação</p>
+        <h2 class="gov__title" data-rise>Não são depoimentos. São vidas.</h2>
+        <div class="museu__pieces" id="museuPieces" role="tablist" aria-label="Casos de transformação">
+          <button class="piece is-active" type="button" data-case="0" role="tab" aria-selected="true" data-cursor="hover"><span class="piece__name">Glória</span><span class="piece__sub">17 anos</span></button>
+          <button class="piece" type="button" data-case="1" role="tab" aria-selected="false" data-cursor="hover"><span class="piece__name">O líder</span><span class="piece__sub">Fato, gravata, e um vazio</span></button>
+          <button class="piece" type="button" data-case="2" role="tab" aria-selected="false" data-cursor="hover"><span class="piece__name">A empreendedora</span><span class="piece__sub">Trabalhava mais, construía menos</span></button>
+        </div>
+        <div class="museu__detail" id="museuDetail" role="tabpanel" aria-live="polite"></div>
+      </div>
+    </section>
+
+    <!-- ================= DIAGNÓSTICO interativo (Fase 10) ================= -->
+    <section class="act diag" data-act="governar" id="diagnostico">
+      <div class="diag__intro">
+        <p class="eyebrow" data-rise>O espelho</p>
+        <h2 class="gov__title" data-rise>Até aqui, você olhou para o Mário.<br>Agora olhe para si.</h2>
+        <p class="gov__lead" data-rise>Duas perguntas, uma verdade. Responda com o que sente às três da manhã (quando fica sem sono). Não com o que você finge para o mundo.</p>
+      </div>
+      <div class="mirror">
+        <label class="mirror__label" for="mirrorTxt">Antes de responder, escreve, sem filtro, o que lhe trava. Ninguém vai ler. Nem nós.</label>
+        <textarea id="mirrorTxt" class="mirror__field" rows="4" placeholder="Escreve livremente…"></textarea>
+        <div class="mirror__row">
+          <span class="mirror__priv">Isto fica só contigo, nada é enviado.</span>
+          <button class="mirror__keep" id="mirrorKeep" type="button" data-cursor="hover">Levar comigo ↓</button>
+        </div>
+      </div>
+      <div class="quiz" id="quiz"><!-- gerado pelo script --></div>
+    </section>
+
+    <!-- ================= CALCULADORA · o custo de ficar igual (Fase 11) ================= -->
+    <section class="act calc" data-act="governar" id="calculadora">
+      <div class="calc__intro">
+        <p class="eyebrow" data-rise>O custo de ficar igual</p>
+        <h2 class="gov__title" data-rise>Quanto lhe custa continuar neste estado?</h2>
+        <p class="gov__lead" data-rise>Não é para lhe assustar; é para ver a sua realidade com clareza. O tempo é o único recurso que não se recupera.</p>
+      </div>
+
+      <div class="calc__card">
+        <div class="calc__field">
+          <label for="cAnos">Há quantos anos sente que esta área da sua vida está bloqueada, sem evolução real?</label>
+          <input type="range" id="cAnos" min="1" max="25" value="5">
+          <output id="cAnosOut">5 anos</output>
+        </div>
+        <div class="calc__field">
+          <label for="cEnergia">De 0 a 10, quanto este bloqueio drena a sua paz de espírito e energia, todos os dias?</label>
+          <input type="range" id="cEnergia" min="0" max="10" value="8">
+          <output id="cEnergiaOut">8 de 10</output>
+        </div>
+        <div class="calc__field">
+          <label for="cAuto">Quantos dias por semana termina com a sensação de frustração; de que apenas «sobreviveste» a mais um dia?</label>
+          <input type="range" id="cAuto" min="0" max="7" value="4">
+          <output id="cAutoOut">4 de 7</output>
+        </div>
+        <button class="btn btn--gold" id="cCalc" type="button" data-cursor="hover">Ver o diagnóstico</button>
+        <div class="calc__result" id="cResult" hidden aria-live="polite"><!-- gerado pelo script --></div>
+      </div>
+    </section>
+
+    <!-- ================= OFERTA + FECHO humano (Fase 12) ================= -->
+    <section class="act oferta" data-act="governar" id="oferta">
+      <div class="oferta__intro">
+        <p class="eyebrow" data-rise>O caminho contigo</p>
+        <h2 class="gov__title" data-rise>Escolhe por onde começar</h2>
+        <p class="gov__lead" data-rise>A transformação não acontece por acaso; acontece por escolha. O seu processo de destrave tem diferentes portas de entrada. Escolhe o seu ponto de partida.</p>
+      </div>
+
+      <div class="ladder">
+        <article class="tier" data-rise>
+          <p class="tier__tag">Entrada · Grátis</p>
+          <h3 class="tier__name">O E-book</h3>
+          <p class="tier__desc">«O Caminho para a Liberdade Emocional.» O mapa das quatro etapas para quem quer dar o primeiro passo sem risco e começar a identificar as próprias correntes.</p>
+          <button class="btn btn--gold" type="button" data-form="ebook" data-cursor="hover">Quero o e-book</button>
+        </article>
+        <article class="tier" data-rise>
+          <p class="tier__tag">Evento · Grupo</p>
+          <h3 class="tier__name">A Imersão · O Jogo das Emoções</h3>
+          <p class="tier__desc">Um dia intensivo e de forte impacto emocional, em grupo. Não vai para aprender teoria: sai com as ferramentas práticas e com a decisão de ruptura tomada.</p>
+          <a class="btn btn--gold" href="jogo-das-emocoes.html" data-cursor="hover">Saber da próxima</a>
+        </article>
+        <article class="tier tier--feat" data-rise>
+          <p class="tier__tag">Programa · Individual + grupo</p>
+          <h3 class="tier__name">Mentoria Destravar</h3>
+          <p class="tier__desc">O acompanhamento mais profundo, directo à raiz. Sessões individuais ou em grupo, com quem te chama à responsabilidade com amor; mas sem rodeios. Para quem se cansou de tentar sozinho.</p>
+          <button class="btn btn--gold" type="button" data-form="mentoria" data-cursor="hover">Candidatar-me</button>
+        </article>
+        <article class="tier" data-rise>
+          <p class="tier__tag">Empresas & eventos</p>
+          <h3 class="tier__name">Palestras/Workshops</h3>
+          <p class="tier__desc">Levar o método Destravar para activação de liderança à tua equipa, empresa ou palco. Conteúdo de impacto imediato que muda a cultura do negócio.</p>
+          <button class="btn btn--gold" type="button" data-form="b2b" data-cursor="hover">Convidar o Mário</button>
+        </article>
+      </div>
+
+      <div class="ttl">
+        <p class="eyebrow" data-rise>O que acontece</p>
+        <h2 class="gov__title" data-rise>Os primeiros seis meses</h2>
+        <div class="ttl__flow">
+          <div class="ttl__step" data-rise><span class="ttl__when">Dia 1</span><p>A sessão de diagnóstico. Vês a raiz, talvez pela primeira vez.</p></div>
+          <div class="ttl__step" data-rise><span class="ttl__when">Semana 1</span><p>O primeiro «não» real, dito sem carregares o peso da culpa.</p></div>
+          <div class="ttl__step" data-rise><span class="ttl__when">Mês 1</span><p>Os rituais de governo instalados. A pausa entre o estímulo e a resposta.</p></div>
+          <div class="ttl__step" data-rise><span class="ttl__when">Mês 3</span><p>Os padrões antigos de autossabotagem perdem força. As tuas decisões mudam finalmente de dono.</p></div>
+          <div class="ttl__step" data-rise><span class="ttl__when">Mês 6</span><p>Governas. A liberdade emocional deixa de ser um objectivo distante, passa a ser o teu normal de todos os dias.</p></div>
+        </div>
+      </div>
+
+      <div class="fecho">
+        <p class="fecho__line" data-rise>Não é um curso gravado. Não é uma palestra motivacional de dois dias. É um processo de destrave, guiado.</p>
+        <p class="fecho__sub" data-rise>O meu programa é o teu próximo lugar. E não precisas de caminhar sozinho.</p>
+        <button class="btn btn--gold fecho__cta" type="button" data-form="mentoria" data-rise data-cursor="hover">Marcar a minha sessão de diagnóstico</button>
+      </div>
+    </section>
+
+    <!-- ================= MANIFESTO + VALORES (Fase 13) ================= -->
+    <section class="act mani" data-act="governar" id="manifesto">
+      <div class="mani__intro">
+        <p class="eyebrow" data-rise>O manifesto</p>
+        <h2 class="gov__title" data-rise>Em que acreditamos</h2>
+      </div>
+
+      <div class="creed">
+        <div class="creed__no">
+          <p class="creed__line creed__line--no" data-rise>Não acreditamos que a força de vontade seja suficiente.</p>
+          <p class="creed__line creed__line--no" data-rise>Não acreditamos que a motivação barata cure feridas reais.</p>
+          <p class="creed__line creed__line--no" data-rise>Não acreditamos que o tempo, sozinho, resolva.</p>
+          <p class="creed__line creed__line--no" data-rise>Não acreditamos em atalhos, nem em frases bonitas de fim de semana.</p>
+        </div>
+        <div class="creed__yes">
+          <p class="creed__line creed__line--yes" data-rise>Acreditamos que ninguém governa aquilo que nunca teve a coragem de enxergar.</p>
+          <p class="creed__line creed__line--yes" data-rise>Acreditamos que toda a transformação começa quando o inconsciente se torna consciente.</p>
+          <p class="creed__line creed__line--yes" data-rise>Acreditamos que ninguém nasce livre. A liberdade emocional é uma conquista diária.</p>
+          <p class="creed__line creed__line--yes" data-rise>Acreditamos que o teu passado é o ponto de partida, nunca a sentença.</p>
+        </div>
+      </div>
+
+      <div class="values">
+        <p class="eyebrow" data-rise>Os nossos princípios</p>
+        <div class="values__grid">
+          <div class="value" data-rise><h3>Raiz, não sintomas.</h3><p>Tratamos a causa. Apagar o fumo sem desligar o fogo nunca resolveu nada.</p></div>
+          <div class="value" data-rise><h3>Verdade antes de conforto.</h3><p>A liberdade não se alcança na zona de conforto. Alcança-se com a coragem de olhar para a verdade.</p></div>
+          <div class="value" data-rise><h3>Processo, não motivação.</h3><p>O pico de fim de semana morre à segunda-feira. Construímos o que sustenta.</p></div>
+          <div class="value" data-rise><h3>Governo, não controlo.</h3><p>Controlar é tentar segurar tudo, à exaustão. Governar é escolher o que carregas, e soltar o que já não te pertence.</p></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= CONHECIMENTO · biblioteca + processo (Fase 14A) ================= -->
+    <section class="act biblio" data-act="governar" id="conhecimento">
+      <div class="biblio__intro">
+        <p class="eyebrow" data-rise>Conhecimento</p>
+        <h2 class="gov__title" data-rise>Para continuares a aprender</h2>
+        <p class="gov__lead" data-rise>Vídeos, conversas e reflexões sobre reprogramação mental e governo emocional.</p>
+      </div>
+
+      <div class="lib__filters" id="libFilters" role="group" aria-label="Filtrar conteúdo">
+        <button class="lib__filter is-active" type="button" data-f="all" aria-pressed="true" data-cursor="hover">Tudo</button>
+        <button class="lib__filter" type="button" data-f="video" aria-pressed="false" data-cursor="hover">Vídeos</button>
+        <button class="lib__filter" type="button" data-f="podcast" aria-pressed="false" data-cursor="hover">Podcasts</button>
+        <button class="lib__filter" type="button" data-f="artigo" aria-pressed="false" data-cursor="hover">Artigos</button>
+        <button class="lib__filter" type="button" data-f="reflexao" aria-pressed="false" data-cursor="hover">Reflexões</button>
+      </div>
+
+      <div class="lib__grid" id="libGrid">
+        <article class="libcard" data-type="video"><span class="libcard__badge">Vídeo</span><h3>A prisão invisível</h3><p>Porque a porta está aberta, e mesmo assim não sais.</p></article>
+        <article class="libcard" data-type="video"><span class="libcard__badge">Vídeo</span><h3>A pausa que te liberta</h3><p>O espaço entre o estímulo e a resposta.</p></article>
+        <article class="libcard" data-type="podcast"><span class="libcard__badge">Podcast</span><h3>Do porão ao governo</h3><p>A história por trás da história.</p></article>
+        <article class="libcard" data-type="podcast"><span class="libcard__badge">Podcast</span><h3>Limites sem culpa</h3><p>A palavra mais libertadora do dicionário.</p></article>
+        <article class="libcard" data-type="artigo"><span class="libcard__badge">Artigo</span><h3>Não é destino, é programação</h3><p>E tudo o que foi programado pode ser reescrito.</p></article>
+        <article class="libcard" data-type="artigo"><span class="libcard__badge">Artigo</span><h3>O ganho invisível</h3><p>A vantagem oculta de ficares onde estás.</p></article>
+        <article class="libcard" data-type="reflexao"><span class="libcard__badge">Reflexão</span><h3>Onde ainda cantas baixinho?</h3><p>A voz que suprimes por medo de um julgamento.</p></article>
+        <article class="libcard" data-type="reflexao"><span class="libcard__badge">Reflexão</span><h3>O prato de comida</h3><p>A memória de infância que governa as tuas finanças.</p></article>
+      </div>
+      <p class="lib__note" data-rise>Espaço reservado para o conteúdo real do Mário, cada item ligará ao vídeo, podcast ou artigo correspondente.</p>
+
+      <div class="proc">
+        <p class="eyebrow" data-rise>Como funciona</p>
+        <h2 class="gov__title" data-rise>Do primeiro contacto à comunidade</h2>
+        <ol class="proc__flow">
+          <li class="proc__step" data-rise><span>01</span>Pedido<small>Fazes a tua candidatura na página.</small></li>
+          <li class="proc__step" data-rise><span>02</span>Diagnóstico<small>Analisamos o teu perfil e as tuas respostas, com honestidade.</small></li>
+          <li class="proc__step" data-rise><span>03</span>Selecção<small>Validamos se estás preparado para o nível de entrega que exigimos.</small></li>
+          <li class="proc__step" data-rise><span>04</span>Sessão<small>O primeiro encontro individual de alinhamento.</small></li>
+          <li class="proc__step" data-rise><span>05</span>Plano<small>Traçamos o teu plano de mentoria.</small></li>
+          <li class="proc__step" data-rise><span>06</span>Mentoria<small>Entramos em campo: sessões individuais e de grupo.</small></li>
+          <li class="proc__step" data-rise><span>07</span>Resultados<small>Colhes os frutos do novo posicionamento emocional e de liderança.</small></li>
+          <li class="proc__step" data-rise><span>08</span>Comunidade<small>Passas a fazer parte de um grupo restrito de governantes que se apoiam.</small></li>
+        </ol>
+      </div>
+    </section>
+
+    <!-- ================= PERGUNTAS INTELIGENTES (Fase 14B) ================= -->
+    <section class="act faq" data-act="governar" id="perguntas">
+      <div class="faq__intro">
+        <p class="eyebrow" data-rise>As perguntas que importam</p>
+        <h2 class="gov__title" data-rise>O que costumas perguntar-te</h2>
+      </div>
+      <div class="acc" id="acc">
+        <div class="acc__item">
+          <button class="acc__q" type="button" aria-expanded="false" data-cursor="hover">Como sei se estou pronto?<span class="acc__ic" aria-hidden="true"></span></button>
+          <div class="acc__a"><div class="acc__a-in"><p>Se sentes um cansaço profundo de tentar as mesmas estratégias e colher os mesmos resultados, já estás pronto. A prontidão não é a ausência de medo. É a presença do «Basta!».</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__q" type="button" aria-expanded="false" data-cursor="hover">O que acontece se eu desistir a meio?<span class="acc__ic" aria-hidden="true"></span></button>
+          <div class="acc__a"><div class="acc__a-in"><p>O processo exige compromisso mútuo. Se desistires, estarás apenas a validar o teu antigo padrão. Estaremos cá para te chamar à responsabilidade, mas a decisão de caminhar será sempre tua.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__q" type="button" aria-expanded="false" data-cursor="hover">Porque é que algumas pessoas mudam e outras não?<span class="acc__ic" aria-hidden="true"></span></button>
+          <div class="acc__a"><div class="acc__a-in"><p>Porque umas pessoas procuram informação, que dá conforto intelectual, e outras procuram transformação, que exige a coragem de romper. Aqui não vendemos informação: guiamos a transformação.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__q" type="button" aria-expanded="false" data-cursor="hover">E se eu já tentei tudo?<span class="acc__ic" aria-hidden="true"></span></button>
+          <div class="acc__a"><div class="acc__a-in"><p>Não tentaste tudo. Provavelmente tentaste mudar apenas as tuas acções, à força de vontade. Aqui não mexemos só no que fazes. Reconfiguramos quem acreditas que és, na raiz mais profunda.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__q" type="button" aria-expanded="false" data-cursor="hover">Isto é terapia?<span class="acc__ic" aria-hidden="true"></span></button>
+          <div class="acc__a"><div class="acc__a-in"><p>Não. Usamos ferramentas de inteligência emocional focadas em resultados práticos, governo e liderança: o passado serve para destravar as tuas acções de hoje. E não substitui acompanhamento psicológico ou psiquiátrico, se precisares dele, digo-te com clareza para o procurares.</p></div></div>
+        </div>
+        <div class="acc__item">
+          <button class="acc__q" type="button" aria-expanded="false" data-cursor="hover">Quanto tempo até ver resultados?<span class="acc__ic" aria-hidden="true"></span></button>
+          <div class="acc__a"><div class="acc__a-in"><p>O alívio e a clareza da raiz chegam logo na primeira sessão de diagnóstico. A mudança dos comportamentos automáticos consolida-se nos primeiros 30 a 90 dias de prática dos rituais.</p></div></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ================= O CONVITE FINAL ================= -->
+    <section class="act final" data-act="governar" id="fecho-final">
+      <div class="final__inner">
+        <p class="eyebrow" data-rise>O convite</p>
+        <h2 class="final__title" data-rise>A porta da cela está aberta.</h2>
+        <p class="final__sub" data-rise>Eu já estou do outro lado da travessia, à tua espera. Não precisas de caminhar sozinho.</p>
+        <button class="btn btn--gold final__cta" type="button" data-form="mentoria" data-rise data-cursor="hover">Marcar a minha sessão</button>
+      </div>
+    </section>
+
+    <!-- ================= RODAPÉ ================= -->
+    <footer class="foot" data-act="governar">
+      <div class="foot__inner">
+        <div class="foot__brand">
+          <p class="foot__name">Mário Solundo</p>
+          <p class="foot__tag">Master Coach · Reprogramação mental · Grainc</p>
+          <p class="foot__line">A sua linhagem está à espera da sua decisão.</p>
+        </div>
+        <nav class="foot__links" aria-label="Ligações">
+          <a class="foot__wa" data-wa="Olá Mário! Quero falar consigo." data-cursor="hover">WhatsApp</a>
+        </nav>
+      </div>
+      <p class="foot__copy">© 2026 Mário Solundo · Grainc. Todos os direitos reservados.</p>
+    </footer>
+  </main>
+
+  <!-- ================= FORMULÁRIO DE CAPTAÇÃO (modal) ================= -->
+  <div id="lead" class="lead" hidden role="dialog" aria-modal="true" aria-labelledby="leadTitle">
+    <div class="lead__bg" data-lead-close></div>
+    <div class="lead__card">
+      <button class="lead__x" type="button" data-lead-close aria-label="Fechar">×</button>
+      <p class="lead__k" id="leadKicker">O primeiro passo</p>
+      <h3 class="lead__t" id="leadTitle"></h3>
+      <p class="lead__s" id="leadSub"></p>
+      <div id="leadBody"></div>
+    </div>
+  </div>
+
+<!-- Motor (Fase 3): scroll suave + animação. Carrega do CDN; a página degrada com elegância se falhar. -->
+<script src="https://cdn.jsdelivr.net/npm/lenis@1.1.20/dist/lenis.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+<script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+
+<script>
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const $ = s => document.querySelector(s);
+  const pre = $('#preloader'), preFill = $('#preFill'), prePct = $('#prePct');
+  const abertura = $('#abertura'), stage = $('#stage'), skipBtn = $('#skip');
+  const app = $('#app'), muteBtn = $('#mute');
+  let revealed = false, preDone = false;
+  const wait = ms => new Promise(r => setTimeout(r, ms));
+
+  /* ============ MOTOR DE ÁUDIO (Web Audio, sem ficheiros) ============
+     Apenas sons pontuais — toque de hover, clique, e o impacto da rutura.
+     Sem drones nem ambientes contínuos. Desligado por omissão; criado só
+     no primeiro gesto (política de autoplay). */
+  const audio = (() => {
+    let ctx, master, on = false;
+    function ensure(){
+      if (ctx) return;
+      const AC = window.AudioContext || window.webkitAudioContext;
+      if (!AC) return;
+      ctx = new AC();
+      master = ctx.createGain(); master.gain.value = 0; master.connect(ctx.destination);
+    }
+    const ramp = v => { if (master){ const t = ctx.currentTime; master.gain.cancelScheduledValues(t); master.gain.linearRampToValueAtTime(v, t + 0.4); } };
+    function blip(freq, vol, dur){
+      if (!on || !ctx) return;
+      const o = ctx.createOscillator(), g = ctx.createGain(), t = ctx.currentTime;
+      o.type = 'sine'; o.frequency.value = freq; o.connect(g); g.connect(master);
+      g.gain.setValueAtTime(0, t); g.gain.linearRampToValueAtTime(vol, t + 0.006); g.gain.exponentialRampToValueAtTime(0.0001, t + dur);
+      o.start(t); o.stop(t + dur + 0.02);
+    }
+    function tick(){ blip(880, 0.05, 0.10); }
+    function cue(){ blip(1320, 0.02, 0.07); }
+    function toggle(){
+      if (!muteBtn) return;
+      ensure();
+      if (ctx && ctx.state === 'suspended') ctx.resume();
+      on = !on; ramp(on ? 0.9 : 0);
+      muteBtn.classList.toggle('is-on', on);
+      muteBtn.setAttribute('aria-pressed', String(on));
+      muteBtn.setAttribute('aria-label', on ? 'Desativar som' : 'Ativar som');
+      if (on) tick();
+    }
+    function impact(){
+      if (!on || !ctx) return;
+      const t = ctx.currentTime;
+      const o = ctx.createOscillator(), g = ctx.createGain();
+      o.type = 'sine'; o.frequency.setValueAtTime(120, t); o.frequency.exponentialRampToValueAtTime(40, t + 0.5);
+      g.gain.setValueAtTime(0.0001, t); g.gain.linearRampToValueAtTime(0.6, t + 0.02); g.gain.exponentialRampToValueAtTime(0.0001, t + 0.7);
+      o.connect(g); g.connect(master); o.start(t); o.stop(t + 0.75);
+      const buf = ctx.createBuffer(1, Math.floor(ctx.sampleRate * 0.3), ctx.sampleRate);
+      const d = buf.getChannelData(0); for (let i = 0; i < d.length; i++) d[i] = (Math.random()*2-1) * (1 - i/d.length);
+      const ns = ctx.createBufferSource(); ns.buffer = buf;
+      const nf = ctx.createBiquadFilter(); nf.type = 'lowpass'; nf.frequency.value = 900;
+      const ng = ctx.createGain(); ng.gain.value = 0.3;
+      ns.connect(nf); nf.connect(ng); ng.connect(master); ns.start(t);
+    }
+    document.addEventListener('rupture', impact);
+    window.__audio = { tick, cue, isOn: () => on };
+    return { toggle, tick, isOn: () => on };
+  })();
+  if (muteBtn) muteBtn.addEventListener('click', audio.toggle);
+
+  /* ============ PRELOADER (progresso real) ============ */
+  // Manifesto de assets — FASE 3 empurra o vídeo/poster do hero para aqui.
+  const ASSETS = [ /* { src:'...' } */ ];
+  const MIN = 700; const t0 = performance.now();
+  let target = 0, shown = 0, finished = false;
+  const setTarget = t => { target = Math.min(1, Math.max(target, t)); };
+
+  function preloadAssets(onStep){
+    const total = ASSETS.length + 1; let done = 0;
+    const step = () => { done++; onStep(done / total); };
+    const jobs = [ (document.fonts ? document.fonts.ready : Promise.resolve()).then(step).catch(step) ];
+    ASSETS.forEach(a => jobs.push(new Promise(res => {
+      const img = new Image(); img.onload = img.onerror = () => { step(); res(); }; img.src = a.src;
+    })));
+    return Promise.all(jobs);
+  }
+
+  function barLoop(){
+    shown += (target - shown) * 0.08;
+    if (target - shown < 0.002) shown = target;
+    preFill.style.transform = `scaleX(${shown})`;
+    prePct.textContent = String(Math.min(100, Math.round(shown * 100))).padStart(2, '0');
+    if (finished && shown >= 0.999){ endPreloader(); return; }
+    requestAnimationFrame(barLoop);
+  }
+
+  function endPreloader(){
+    if (preDone) return; preDone = true;
+    pre.classList.add('is-hidden');
+    const go = () => { if (!pre.hidden){ pre.hidden = true; startAbertura(); } };
+    pre.addEventListener('transitionend', go, { once: true });
+    setTimeout(go, 800); // rede de segurança
+  }
+
+  preloadAssets(p => setTarget(p * 0.9)).then(() => {
+    const rest = Math.max(0, MIN - (performance.now() - t0));
+    setTimeout(() => { finished = true; setTarget(1); }, rest);
+  });
+  requestAnimationFrame(barLoop);
+
+  /* ============ ABERTURA ============ */
+  const LINES = [
+    { t: 'A mente decide antes de ti.', name: false },
+    { t: 'Talvez o problema nunca tenha sido a tua falta de força.', name: false },
+    { t: 'Talvez estejas apenas a obedecer a uma programação antiga.', name: false },
+    { t: 'MÁRIO SOLUNDO', name: true },
+  ];
+  const makeLine = l => {
+    const d = document.createElement('div');
+    d.className = 'line ' + (l.name ? 'line--name' : 'line--voice');
+    d.textContent = l.t; return d;
+  };
+  const anim = (node, frames, opts) => new Promise(res => {
+    const a = node.animate(frames, opts); a.onfinish = res; a.oncancel = res;
+  });
+
+  function startAbertura(){
+    if (reduce){
+      const n = makeLine({ t: 'MÁRIO SOLUNDO', name: true }); n.classList.add('is-on');
+      stage.appendChild(n); setTimeout(reveal, 1400); return;
+    }
+    runSequence();
+  }
+
+  async function runSequence(){
+    for (const l of LINES){
+      if (revealed) return;
+      const node = makeLine(l);
+      stage.appendChild(node);
+      await anim(node,
+        [ { opacity:0, filter:'blur(8px)', transform:'translateY(14px)' },
+          { opacity:1, filter:'blur(0px)', transform:'translateY(0)' } ],
+        { duration: l.name ? 1000 : 850, easing:'cubic-bezier(.16,1,.3,1)', fill:'forwards' });
+      if (revealed) return;
+      await wait(l.name ? 1500 : 1600);            // hold — tempo de leitura mais lento (pedido do cliente)
+      if (l.name) break;                            // o nome fica; revelamos por cima
+      await anim(node,
+        [ { opacity:1, filter:'blur(0px)' }, { opacity:0, filter:'blur(8px)' } ],
+        { duration:700, easing:'cubic-bezier(.65,0,.35,1)', fill:'forwards' });
+      node.remove();
+    }
+    await wait(400);
+    reveal();
+  }
+
+  /* ============ REVEAL (handoff para o Hero — Fase 3) ============ */
+  function reveal(){
+    if (revealed) return; revealed = true;
+    abertura.classList.add('is-hidden');
+    document.body.classList.remove('is-loading');
+    app.hidden = false;
+    requestAnimationFrame(() => app.classList.add('is-on'));
+    const hide = () => { abertura.hidden = true; };
+    abertura.addEventListener('transitionend', hide, { once: true });
+    setTimeout(hide, 1000);
+    app.focus({ preventScroll: true });
+    document.dispatchEvent(new CustomEvent('abertura:done')); // hook p/ fases seguintes
+  }
+
+  skipBtn.addEventListener('click', reveal);
+  addEventListener('keydown', e => {
+    if (!revealed && preDone && (e.key === 'Enter' || e.key === 'Escape')) reveal();
+  });
+  addEventListener('wheel', () => { if (!revealed && preDone) reveal(); }, { once:true, passive:true });
+  addEventListener('touchstart', () => { if (!revealed && preDone) reveal(); }, { once:true, passive:true });
+})();
+</script>
+
+<script>
+/* ================= FASE 3 · Hero: scroll · espinha · cursor · partículas ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine   = matchMedia('(pointer:fine)').matches;
+  const root   = document.documentElement;
+  let lenis = null;
+
+  /* ---- Progresso do scroll → espinha + consciência (nativo, robusto) ---- */
+  const spineFill = document.getElementById('spineFill');
+  const spineMark = document.getElementById('spineMark');
+  const railFill  = document.getElementById('railFill');
+  function onScroll(){
+    const max = document.documentElement.scrollHeight - innerHeight;
+    const p = max > 0 ? Math.min(1, Math.max(0, scrollY / max)) : 0;
+    root.style.setProperty('--consciousness', p.toFixed(3));
+    if (spineFill) spineFill.style.transform = 'scaleY(' + p + ')';
+    if (spineMark) spineMark.style.top = (p * 100) + '%';
+    if (railFill)  railFill.style.transform = 'scaleX(' + p + ')';
+  }
+  addEventListener('scroll', onScroll, { passive:true });
+  addEventListener('resize', onScroll);
+  onScroll();
+
+  /* ---- CTAs: data-goto navega · data-video abre o modal ---- */
+  document.querySelectorAll('[data-goto]').forEach(b => b.addEventListener('click', () => {
+    const t = document.querySelector(b.dataset.goto); if (!t) return;
+    if (lenis) lenis.scrollTo(t); else t.scrollIntoView({ behavior:'smooth' });
+  }));
+  document.querySelectorAll('[data-video]').forEach(b => b.addEventListener('click', () => {
+    if (window.openVideo) window.openVideo(b.dataset.video);
+  }));
+
+  /* ---- Scroll suave (Lenis) — inicia após a abertura, ligado ao ScrollTrigger ---- */
+  function initScrollEngine(){
+    if (reduce || !window.Lenis || lenis) return;
+    lenis = new Lenis({ lerp:0.14 }); window.__lenis = lenis;
+    (function raf(t){ lenis.raf(t); requestAnimationFrame(raf); })();
+    lenis.on('scroll', onScroll);
+    if (window.gsap && window.ScrollTrigger){
+      gsap.registerPlugin(ScrollTrigger);
+      lenis.on('scroll', ScrollTrigger.update);
+      gsap.ticker.lagSmoothing(0);
+    }
+  }
+  document.addEventListener('abertura:done', initScrollEngine);
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) initScrollEngine(); }, 15000);
+
+  /* ---- Cursor: nativo (o cursor personalizado foi desativado a pedido) ---- */
+  if (false){
+    const cursor = document.getElementById('cursor');
+    const dot  = cursor.querySelector('.cursor__dot');
+    const ring = cursor.querySelector('.cursor__ring');
+    const play = cursor.querySelector('.cursor__play');
+    document.body.classList.add('cursor-on');
+    let mx = innerWidth/2, my = innerHeight/2, dx = mx, dy = my, rx = mx, ry = my;
+    addEventListener('pointermove', e => { mx = e.clientX; my = e.clientY; }, { passive:true });
+    (function tick(){
+      dx = mx; dy = my; rx += (mx-rx)*0.3; ry += (my-ry)*0.3;
+      dot.style.transform  = 'translate(' + dx + 'px,' + dy + 'px) translate(-50%,-50%)';
+      ring.style.transform = 'translate(' + rx + 'px,' + ry + 'px) translate(-50%,-50%)';
+      play.style.transform = 'translate(' + rx + 'px,' + ry + 'px) translate(-50%,-50%)';
+      requestAnimationFrame(tick);
+    })();
+    addEventListener('pointerover', e => {
+      const t = e.target.closest ? e.target.closest('[data-cursor]') : null;
+      root.setAttribute('data-cursor', t ? t.getAttribute('data-cursor') : '');
+    });
+    document.addEventListener('mouseleave', () => cursor.style.opacity = '0');
+    document.addEventListener('mouseenter', () => cursor.style.opacity = '1');
+  }
+
+  /* ---- Partículas (Canvas 2D · deriva lenta ascendente) ---- */
+  const canvas = document.getElementById('fx');
+  if (canvas && canvas.getContext && !reduce){
+    const ctx = canvas.getContext('2d');
+    let w, h, dpr, parts = [], running = true, rafId = 0;
+    const COUNT = Math.min(70, Math.round(innerWidth * innerHeight / 26000));
+    function resize(){
+      dpr = Math.min(2, devicePixelRatio || 1);
+      w = canvas.width = innerWidth * dpr; h = canvas.height = innerHeight * dpr;
+      canvas.style.width = innerWidth + 'px'; canvas.style.height = innerHeight + 'px';
+    }
+    function seed(){
+      parts = [];
+      for (let i=0;i<COUNT;i++) parts.push({
+        x:Math.random()*w, y:Math.random()*h, r:(Math.random()*1.4+0.4)*dpr,
+        vx:(Math.random()-0.5)*0.05*dpr, vy:(-Math.random()*0.12-0.02)*dpr, a:Math.random()*0.4+0.1
+      });
+    }
+    function frame(){
+      if (!running) return;
+      ctx.clearRect(0,0,w,h);
+      const c = parseFloat(getComputedStyle(root).getPropertyValue('--consciousness')) || 0;
+      const ptr = window.__pointer;
+      for (const p of parts){
+        if (ptr){ const ax = p.x - ptr.x*dpr, ay = p.y - ptr.y*dpr, d2 = ax*ax + ay*ay, R = 120*dpr; if (d2 > 1 && d2 < R*R){ const inv = 1/Math.sqrt(d2), f = (1 - Math.sqrt(d2)/R) * 0.7*dpr; p.x += ax*inv*f; p.y += ay*inv*f; } }
+        p.x += p.vx; p.y += p.vy;
+        if (p.y < -10){ p.y = h + 10; p.x = Math.random()*w; }
+        if (p.x < -10) p.x = w + 10; else if (p.x > w + 10) p.x = -10;
+        ctx.beginPath();
+        ctx.fillStyle = 'rgba(216,185,104,' + (p.a * (0.5 + c*0.6)).toFixed(3) + ')';
+        ctx.arc(p.x, p.y, p.r, 0, Math.PI*2); ctx.fill();
+      }
+      rafId = requestAnimationFrame(frame);
+    }
+    resize(); seed(); if (COUNT) frame();
+    addEventListener('resize', () => { resize(); seed(); });
+    document.addEventListener('visibilitychange', () => {
+      running = !document.hidden; if (running){ cancelAnimationFrame(rafId); frame(); }
+    });
+  }
+})();
+</script>
+
+<script>
+/* ================= FASE 4 · ATO I — ENXERGAR ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+  let done = false;
+
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger)) return;   // sem GSAP → conteúdo fica visível, estático
+    gsap.registerPlugin(ScrollTrigger);
+
+    /* troca de ato conforme o scroll — fundação para todos os atos */
+    const setAct = a => { if (document.body.dataset.act !== a){ document.body.dataset.act = a; document.dispatchEvent(new CustomEvent('act:change', { detail:a })); } };
+    document.querySelectorAll('section[data-act]').forEach(sec => {
+      ScrollTrigger.create({ trigger:sec, start:'top center', end:'bottom center',
+        onEnter:() => setAct(sec.dataset.act), onEnterBack:() => setAct(sec.dataset.act) });
+    });
+
+    if (!reduce){
+      /* o ambiente escurece ao longo de Enxergar */
+      ScrollTrigger.create({ trigger:'#enxergar', start:'top 75%', end:'bottom 45%', scrub:true,
+        onUpdate:self => { if (window.__broken) return; root.style.setProperty('--enx', self.progress.toFixed(3)); } });
+      /* documentário: cada linha revela ao entrar */
+      gsap.utils.toArray('#enxergar [data-doc]').forEach(el => {
+        gsap.from(el, { opacity:0, y:16, filter:'blur(8px)', duration:0.7, ease:'power2.out',
+          scrollTrigger:{ trigger:el, start:'top 84%' } });
+      });
+      /* bloqueios: um a um */
+      gsap.from('#enxergar [data-block]', { opacity:0, y:20, filter:'blur(6px)', stagger:0.12, duration:0.6, ease:'power2.out',
+        scrollTrigger:{ trigger:'.blocks__wall', start:'top 80%' } });
+    }
+    ScrollTrigger.refresh();
+  }
+
+  document.addEventListener('abertura:done', () => setTimeout(setup, 60));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 15200);
+})();
+</script>
+
+<script>
+/* ================= FASE 5 · ATO II — ACESSAR ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root = document.documentElement;
+  let done = false;
+
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger)) return;
+    gsap.registerPlugin(ScrollTrigger);
+    if (reduce){ ScrollTrigger.refresh(); return; }
+
+    /* Acessar: a sombra recua enquanto a luz da mente aparece */
+    ScrollTrigger.create({ trigger:'#acessar', start:'top 70%', end:'bottom 60%', scrub:true,
+      onUpdate:self => { if (window.__broken) return; root.style.setProperty('--enx', (1 - self.progress * 0.65).toFixed(3)); } });
+
+    /* cadeia de memória: item a item */
+    gsap.from('#acessar [data-mem]', { opacity:0, y:14, filter:'blur(6px)', stagger:0.1, duration:0.55, ease:'power2.out',
+      scrollTrigger:{ trigger:'.chain__flow', start:'top 82%' } });
+
+    /* intro + fecho */
+    gsap.utils.toArray('#acessar [data-rise]').forEach(el => {
+      gsap.from(el, { opacity:0, y:18, filter:'blur(8px)', duration:0.7, ease:'power2.out',
+        scrollTrigger:{ trigger:el, start:'top 85%' } });
+    });
+
+    ScrollTrigger.refresh();
+  }
+
+  document.addEventListener('abertura:done', () => setTimeout(setup, 80));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 15400);
+})();
+</script>
+
+<script>
+/* ================= FASE 6 · ATO III — ROMPER ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const root  = document.documentElement;
+  const app   = document.getElementById('app');
+  const flash = document.getElementById('flash');
+  let broken = false, done = false;
+
+  function rupture(){
+    if (broken) return; broken = true; window.__broken = true;
+    const sec = document.getElementById('romper');
+    const free = document.getElementById('rmpFree');
+    if (sec) sec.classList.add('is-broken');
+    if (free) free.setAttribute('aria-hidden', 'false');
+    root.style.setProperty('--enx', '0');               // a sombra do passado desaparece — para sempre
+    document.dispatchEvent(new CustomEvent('rupture'));  // som de impacto (se o som estiver ligado)
+    if (!reduce && flash){ flash.classList.remove('fire'); void flash.offsetWidth; flash.classList.add('fire'); }
+    if (window.__lenis) window.__lenis.options.lerp = 0.2;   // o scroll liberta-se
+  }
+
+  /* gatilho por decisão — o Momento Irreversível */
+  const btn = document.getElementById('bastaBtn');
+  if (btn) btn.addEventListener('click', rupture);
+
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger)) return;
+    gsap.registerPlugin(ScrollTrigger);
+    /* rede de segurança: se descer sem decidir, a rutura acontece na mesma */
+    const bound = document.getElementById('rmpBound');
+    if (bound) ScrollTrigger.create({ trigger:bound, start:'bottom 60%', once:true, onEnter:rupture });
+    if (!reduce){
+      gsap.utils.toArray('#romper .rmp__bound [data-rise]').forEach(el => {
+        gsap.from(el, { opacity:0, y:18, filter:'blur(8px)', duration:0.7, ease:'power2.out',
+          scrollTrigger:{ trigger:el, start:'top 85%' } });
+      });
+    }
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 90));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 15600);
+})();
+</script>
+
+<script>
+/* ================= FASE 7 · ATO IV — GOVERNAR ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let done = false;
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger)) return;
+    gsap.registerPlugin(ScrollTrigger);
+    if (!reduce){
+      gsap.utils.toArray('#governar [data-rise]').forEach(el => {
+        gsap.from(el, { opacity:0, y:20, filter:'blur(8px)', duration:0.85, ease:'power2.out',
+          scrollTrigger:{ trigger:el, start:'top 86%' } });
+      });
+      gsap.from('#governar .guard', { opacity:0, y:26, duration:0.8, ease:'power2.out', stagger:0.12,
+        scrollTrigger:{ trigger:'.guards', start:'top 82%' } });
+    }
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 100));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 15800);
+})();
+</script>
+
+<script>
+/* ================= FASE 8 · PROVA — Antes/Depois + Números ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let done = false;
+
+  const rowsEl = () => Array.prototype.slice.call(document.querySelectorAll('#baRows .ba__row'));
+  function crossAll(){ rowsEl().forEach(r => r.classList.add('is-crossed')); const f = document.getElementById('baFill'); if (f) f.style.transform = 'scaleY(1)'; }
+  function startCounts(){
+    const fmt = n => String(n).replace(/\B(?=(\d{3})+(?!\d))/g, '.');
+    document.querySelectorAll('#stats .stat__num').forEach(el => {
+      const target = +el.dataset.count, pre = el.dataset.prefix || '', suf = el.dataset.suffix || '';
+      if (reduce){ el.textContent = pre + fmt(target) + suf; return; }
+      const dur = 1600, t0 = performance.now();
+      (function step(now){
+        const p = Math.min(1, (now - t0) / dur), eased = 1 - Math.pow(1 - p, 3);
+        el.textContent = pre + fmt(Math.round(eased * target)) + suf;
+        if (p < 1) requestAnimationFrame(step);
+      })(performance.now());
+    });
+  }
+
+  function setup(){
+    if (done) return; done = true;
+
+    /* contadores — IntersectionObserver (robusto, sem GSAP) */
+    const stats = document.getElementById('stats');
+    if (stats && 'IntersectionObserver' in window){
+      const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ startCounts(); io.disconnect(); } }), { threshold:0.4 });
+      io.observe(stats);
+    } else startCounts();
+
+    if (!(window.gsap && window.ScrollTrigger)){ crossAll(); return; }   // sem GSAP → travessia completa, estática
+    gsap.registerPlugin(ScrollTrigger);
+    if (reduce){ crossAll(); ScrollTrigger.refresh(); return; }
+
+    /* a linha atravessa com o scroll; cada par ilumina ao ser cruzado */
+    const fill = document.getElementById('baFill'), rows = rowsEl();
+    if (fill && rows.length){
+      ScrollTrigger.create({ trigger:'#baRows', start:'top 72%', end:'bottom 62%', scrub:true,
+        onUpdate:self => {
+          fill.style.transform = 'scaleY(' + self.progress.toFixed(3) + ')';
+          const passed = Math.floor(self.progress * rows.length + 0.001);
+          rows.forEach((r,i) => r.classList.toggle('is-crossed', i < passed));
+        }});
+    }
+    gsap.utils.toArray('#prova [data-rise]').forEach(el => {
+      gsap.from(el, { opacity:0, y:18, filter:'blur(8px)', duration:0.8, ease:'power2.out',
+        scrollTrigger:{ trigger:el, start:'top 86%' } });
+    });
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 110));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 16000);
+})();
+</script>
+
+<script>
+/* ================= FASE 9 · HISTÓRIA + MUSEU ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let done = false;
+
+  /* museu — interativo, sem depender de GSAP */
+  (function museu(){
+    const pieces = document.getElementById('museuPieces');
+    const detail = document.getElementById('museuDetail');
+    if (!pieces || !detail) return;
+    const CASES = [
+      { name:"Glória", sub:"17 anos", stages:[
+        ["Problema","Chegou de rastos, a autoestima destruída, convencida de que a dor não tinha saída."],
+        ["Raiz","Não era o bullying dos colegas. Era o silêncio de um pai que nunca a validou, e a conclusão de que não merecia ser vista."],
+        ["Processo","Ao aceder à raiz, viu sem filtros: a ausência dele era uma limitação dele, não um veredicto sobre ela. E escolheu perdoar, por si."],
+        ["Resultado","Escolheu a vida. Hoje tem uma voz forte, sem pedir desculpa por existir, e está a escrever o seu próprio livro."]
+      ]},
+      { name:"O líder", sub:"Fato, gravata, e um vazio", stages:[
+        ["Problema","Salário dos sonhos, equipa a cargo. E, por dentro, o corpo a pedir para parar."],
+        ["Raiz","Sabia gerir tudo, menos a si mesmo. Reagia à pressão em vez de a governar."],
+        ["Processo","Desceu à raiz, instalou os rituais de governo e treinou a pausa entre o estímulo e a resposta."],
+        ["Resultado","Voltou a liderar, desta vez a partir de dentro. Sem o colapso no fim da linha."]
+      ]},
+      { name:"A empreendedora", sub:"Trabalhava mais, construía menos", stages:[
+        ["Problema","Esforço a dobrar, resultados a meio. Cada avanço parecia sabotado por dentro."],
+        ["Raiz","Uma crença antiga: «não mereço prosperar enquanto os meus sofrem». O ganho invisível de se manter na luta."],
+        ["Processo","Enxergou o padrão, rompeu com a lealdade à escassez e decretou uma nova identidade."],
+        ["Resultado","Parou de se sabotar. O negócio cresceu, e a culpa deixou de pagar as contas."]
+      ]}
+    ];
+    const btns = Array.prototype.slice.call(pieces.querySelectorAll('.piece'));
+    function render(i){
+      const c = CASES[i]; if (!c) return;
+      detail.innerHTML = '<h3 class="museu__name">' + c.name + ' <span>' + c.sub + '</span></h3><div class="museu__stages">' +
+        c.stages.map(s => '<div class="museu__stage"><span class="museu__stage-l">' + s[0] + '</span><p>' + s[1] + '</p></div>').join('') + '</div>';
+    }
+    function select(i){
+      btns.forEach((b, j) => { b.classList.toggle('is-active', j === i); b.setAttribute('aria-selected', String(j === i)); });
+      render(i);
+    }
+    btns.forEach((b, i) => b.addEventListener('click', () => select(i)));
+    render(0);
+  })();
+
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger)) return;
+    gsap.registerPlugin(ScrollTrigger);
+    if (reduce){ ScrollTrigger.refresh(); return; }
+    gsap.utils.toArray('#museu [data-rise]').forEach(el => {
+      gsap.from(el, { opacity:0, y:18, filter:'blur(8px)', duration:0.8, ease:'power2.out', scrollTrigger:{ trigger:el, start:'top 86%' } });
+    });
+    gsap.utils.toArray('#museu [data-tl]').forEach(el => {
+      gsap.from(el, { opacity:0, x:-16, duration:0.6, ease:'power2.out', scrollTrigger:{ trigger:el, start:'top 88%' } });
+    });
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 120));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 16200);
+})();
+</script>
+
+<script>
+/* ================= FASE 10 · DIAGNÓSTICO interativo ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const quiz = document.getElementById('quiz');
+
+  /* ↓↓↓ SUBSTITUIR pelo número de WhatsApp real do Mário (formato internacional, sem +) ↓↓↓ */
+  const WA = "244925207579"; window.MARIO_WA = WA;
+
+  /* Sem teste de personalidade nem rótulos automáticos: o diagnóstico profundo é do mentor. Aqui, apontas onde dói. */
+  const Q = [
+    { q:"Em que área da sua vida sente que o fluxo está totalmente travado?",
+      sub:"Onde é que, por mais que se esforce, bate sempre contra uma parede invisível? Escolhe a área que mais lhe incomoda, hoje.",
+      a:[
+        ["Vida profissional & carreira","Sinto-me estagnado, sem energia ou perdido sobre o próximo passo"],
+        ["Finanças","Trabalho muito, mas o dinheiro desaparece ou não passa de um certo tecto"],
+        ["Relacionamento conjugal","Distanciamento, falta de conexão ou discussões repetitivas"],
+        ["Relacionamento contigo mesmo","Falta de autoestima, autocobrança excessiva, vazio interno"],
+        ["Relacionamento com familiares","Mágoas do passado, conflitos ou desgaste familiar"],
+        ["Saúde & energia","Cansaço extremo, insónia, corpo pesado e sem vitalidade"],
+        ["Outra","Diz, por palavras tuas, onde bate a parede","other"] ]},
+    { q:"Com que frequência sentes que «perdes o controlo» do teu dia, ou das tuas reacções?",
+      sub:null,
+      a:[
+        ["Quase nunca","Sinto-me focado e em paz na maior parte do tempo"],
+        ["Às vezes","Consigo controlar-me, mas desgasto-me muito a tentar não explodir ou não desanimar"],
+        ["Frequentemente","Pequenos problemas estragam o meu dia, reajo por impulso, com raiva ou isolamento, ou sinto-me constantemente exausto"] ]}
+  ];
+
+  let step = 0; const answers = [null, null];
+  const esc = s => { const t = document.createElement('div'); t.textContent = s; return t.innerHTML; };
+
+  function renderQ(showOther){
+    const item = Q[step], labels = item.a.map(o => o[0]);
+    const isOther = !!answers[step] && labels.indexOf(answers[step]) === -1;
+    quiz.innerHTML =
+      '<div class="quiz__prog"><span>' + (step + 1) + ' / ' + Q.length + '</span><span class="quiz__bar"><i style="transform:scaleX(' + (step / Q.length) + ')"></i></span></div>' +
+      '<h3 class="quiz__q">' + item.q + '</h3>' +
+      (item.sub ? '<p class="quiz__sub">' + item.sub + '</p>' : '') +
+      '<div class="quiz__opts">' + item.a.map((o, i) => {
+        const on = o[2] === 'other' ? (isOther || showOther === true) : answers[step] === o[0];
+        return '<button class="quiz__opt' + (on ? ' quiz__opt--on' : '') + '" type="button" data-i="' + i + '" data-cursor="hover"><strong>' + o[0] + '</strong>' + (o[1] ? '<span>' + o[1] + '</span>' : '') + '</button>';
+      }).join('') + '</div>' +
+      (showOther === true ? '<div class="quiz__other"><input type="text" id="quizOther" maxlength="80" placeholder="Ex.: a minha relação com o tempo…"><button class="btn btn--gold" type="button" id="quizOtherGo" data-cursor="hover">Continuar</button></div>' : '') +
+      '<div class="quiz__nav">' + (step > 0 ? '<button class="quiz__back" type="button" data-cursor="hover">← Voltar</button>' : '<span class="quiz__hint">Podes voltar atrás e mudar qualquer resposta.</span>') + '</div>';
+
+    quiz.querySelectorAll('.quiz__opt').forEach(b => b.addEventListener('click', () => {
+      const o = item.a[+b.dataset.i];
+      if (o[2] === 'other'){ renderQ(true); const f = quiz.querySelector('#quizOther'); if (f){ if (isOther) f.value = answers[step]; f.focus(); } return; }
+      answers[step] = o[0]; step++;
+      (step < Q.length) ? renderQ() : renderEnd();
+    }));
+    const back = quiz.querySelector('.quiz__back');
+    if (back) back.addEventListener('click', () => { step--; renderQ(); });
+    const go = quiz.querySelector('#quizOtherGo'), fld = quiz.querySelector('#quizOther');
+    if (go && fld){
+      const confirmOther = () => { const v = fld.value.trim(); if (!v){ fld.focus(); return; } answers[step] = v; step++; (step < Q.length) ? renderQ() : renderEnd(); };
+      go.addEventListener('click', confirmOther);
+      fld.addEventListener('keydown', ev => { if (ev.key === 'Enter') confirmOther(); });
+    }
+  }
+
+  function renderEnd(){
+    window.__area = answers[0]; window.__freq = answers[1];
+    const f = answers[1] === 'Frequentemente' ? 'Os teus dias têm-te governado mais do que tu a eles.' :
+              answers[1] === 'Às vezes' ? 'Aguentas, mas a um custo que também conta.' :
+              'Raramente perdes o controlo, e mesmo assim algo te trouxe até aqui.';
+    quiz.innerHTML =
+      '<div class="quiz__result">' +
+        '<p class="quiz__result-k">Onde dói</p>' +
+        '<h3 class="quiz__result-t">' + esc(answers[0]) + '</h3>' +
+        '<p class="quiz__result-d">' + f + ' Aqui não recebes um rótulo: o diagnóstico profundo é trabalho do mentor. O teu era apontar onde dói, e acabaste de o fazer.</p>' +
+        '<p class="quiz__result-note">Agora vê, em números, o que ficar igual te está a custar.</p>' +
+        '<div class="quiz__result-cta">' +
+          '<button class="btn btn--gold" type="button" id="quizToCost" data-cursor="hover">Ver o custo de ficar igual ↓</button>' +
+          '<button class="quiz__redo" type="button" data-cursor="hover">← Voltar e mudar</button>' +
+        '</div>' +
+      '</div>';
+    const to = quiz.querySelector('#quizToCost');
+    if (to) to.addEventListener('click', () => { const c = document.getElementById('calculadora'); if (c) c.scrollIntoView({ behavior: reduce ? 'auto' : 'smooth' }); });
+    const redo = quiz.querySelector('.quiz__redo');
+    if (redo) redo.addEventListener('click', () => { step = Q.length - 1; renderQ(); });
+  }
+
+  if (quiz) renderQ();
+
+  /* revelações da intro (opcional) */
+  let done = false;
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger) || reduce) return;
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.utils.toArray('#diagnostico [data-rise]').forEach(el => {
+      gsap.from(el, { opacity:0, y:18, filter:'blur(8px)', duration:0.8, ease:'power2.out', scrollTrigger:{ trigger:el, start:'top 86%' } });
+    });
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 130));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 16400);
+})();
+</script>
+
+<script>
+/* ================= FASE 11 · CALCULADORA — o custo de ficar igual ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const WA = window.MARIO_WA || "244925207579";
+  const anos = document.getElementById('cAnos'), energia = document.getElementById('cEnergia'), auto = document.getElementById('cAuto');
+  const anosOut = document.getElementById('cAnosOut'), energiaOut = document.getElementById('cEnergiaOut'), autoOut = document.getElementById('cAutoOut');
+  const calcBtn = document.getElementById('cCalc'), result = document.getElementById('cResult');
+
+  if (anos && calcBtn && result){
+    const upd = () => {
+      anosOut.textContent = anos.value + (anos.value === '1' ? ' ano' : ' anos');
+      energiaOut.textContent = energia.value + ' de 10';
+      autoOut.textContent = auto.value + ' de 7';
+    };
+    [anos, energia, auto].forEach(s => s.addEventListener('input', upd));
+    upd();
+
+    calcBtn.addEventListener('click', () => {
+      const y = +anos.value, e = +energia.value, d = +auto.value;
+      window.__cost = y;
+      const esc = s => { const t = document.createElement('div'); t.textContent = s; return t.innerHTML; };
+      const areaTxt = window.__area ? ' na área que escolheste: <b>' + esc(window.__area) + '</b>' : ' na área que mais te dói';
+      const dreno =
+        e >= 7 ? 'Estás a viver quase no limite da tua capacidade emocional. A energia que devias usar para criar, facturar e amar está a ser gasta a manter a máscara de que «está tudo bem».' :
+        e >= 4 ? 'Uma fatia séria da tua energia diária vai para segurar o bloqueio, em vez de ir para criar, facturar e amar.' :
+                 'O desgaste ainda é baixo. E é exactamente agora, antes de crescer, que a raiz se trata com menos dor.';
+      const dias =
+        d >= 4 ? 'Estás a entregar mais de metade da tua semana à deriva, a viver para apagar fogos, em vez de governares o teu destino.' :
+        d >= 1 ? 'Ainda não é a semana inteira. Mas cada dia entregue à deriva é um dia em que o programa antigo decide por ti.' :
+                 'Nenhum dia em modo sobrevivência: sinal de força. A pergunta que fica: estás a governar, ou apenas a aguentar?';
+      const msg = encodeURIComponent('Olá Mário! Vi o meu diagnóstico de desgaste' + (window.__area ? ' na área «' + window.__area + '»' : '') + ': ' + y + (y === 1 ? ' ano' : ' anos') + ' de bloqueio, desgaste ' + e + ' de 10, ' + d + ' de 7 dias em sobrevivência. Quero destravar a minha vida.');
+      result.innerHTML =
+        '<p class="calc__diag-k">O teu diagnóstico de desgaste</p>' +
+        '<div class="calc__diag">' +
+          '<div class="calc__diag-item"><h4>O roubo de anos de vida</h4><p>Já aceitaste viver <b>' + y + (y === 1 ? ' ano' : ' anos') + '</b> abaixo do teu potencial' + areaTxt + '. Se não mudares a programação interna agora, onde achas que essa mesma área estará daqui a 5 anos? O tempo vai passar de qualquer forma.</p></div>' +
+          '<div class="calc__diag-item"><h4>A drenagem invisível</h4><p>Avaliaste o teu desgaste em <b>' + e + ' de 10</b>. ' + dreno + '</p></div>' +
+          '<div class="calc__diag-item"><h4>Sobrevivência vs. governo</h4><p>Terminas <b>' + d + ' dos 7 dias</b> da semana em frustração ou mera sobrevivência. ' + dias + '</p></div>' +
+        '</div>' +
+        '<a class="btn btn--gold" href="https://wa.me/' + WA + '?text=' + msg + '" target="_blank" rel="noopener" data-cursor="hover">Quero destravar a minha vida</a>';
+      result.hidden = false;
+      if (!reduce) result.scrollIntoView({ behavior:'smooth', block:'nearest' });
+    });
+  }
+
+  let done = false;
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger) || reduce) return;
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.utils.toArray('#calculadora [data-rise]').forEach(el => {
+      gsap.from(el, { opacity:0, y:18, filter:'blur(8px)', duration:0.8, ease:'power2.out', scrollTrigger:{ trigger:el, start:'top 86%' } });
+    });
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 140));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 16600);
+})();
+</script>
+
+<script>
+/* ================= FASE 12 · OFERTA + FECHO humano ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const WA = window.MARIO_WA || "244925207579";
+
+  /* constrói os links de WhatsApp a partir do número central (window.MARIO_WA) */
+  document.querySelectorAll('#oferta [data-wa]').forEach(a => {
+    a.setAttribute('href', 'https://wa.me/' + WA + '?text=' + encodeURIComponent(a.dataset.wa));
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener');
+  });
+
+  let done = false;
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger) || reduce) return;
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.utils.toArray('#oferta [data-rise]').forEach(el => {
+      gsap.from(el, { opacity:0, y:18, filter:'blur(8px)', duration:0.8, ease:'power2.out', scrollTrigger:{ trigger:el, start:'top 88%' } });
+    });
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 150));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 16800);
+})();
+</script>
+
+<script>
+/* ================= FASE 13 · MANIFESTO + VALORES ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  let done = false;
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger) || reduce) return;
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.utils.toArray('#manifesto [data-rise]').forEach(el => {
+      gsap.from(el, { opacity:0, y:16, filter:'blur(8px)', duration:0.75, ease:'power2.out', scrollTrigger:{ trigger:el, start:'top 88%' } });
+    });
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 160));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 17000);
+})();
+</script>
+
+<script>
+/* ================= FASE 14A · CONHECIMENTO — biblioteca + processo ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+
+  /* filtros da biblioteca — vanilla (funciona sempre) */
+  (function lib(){
+    const filters = document.getElementById('libFilters');
+    const grid = document.getElementById('libGrid');
+    if (!filters || !grid) return;
+    const cards = Array.prototype.slice.call(grid.querySelectorAll('.libcard'));
+    filters.querySelectorAll('.lib__filter').forEach(btn => btn.addEventListener('click', () => {
+      filters.querySelectorAll('.lib__filter').forEach(b => { const on = b === btn; b.classList.toggle('is-active', on); b.setAttribute('aria-pressed', String(on)); });
+      const f = btn.dataset.f;
+      cards.forEach(c => { c.hidden = (f !== 'all' && c.dataset.type !== f); });
+    }));
+  })();
+
+  let done = false;
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger) || reduce) return;
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.utils.toArray('#conhecimento [data-rise]').forEach(el => {
+      gsap.from(el, { opacity:0, y:16, filter:'blur(8px)', duration:0.75, ease:'power2.out', scrollTrigger:{ trigger:el, start:'top 88%' } });
+    });
+    gsap.from('#conhecimento .libcard', { opacity:0, y:20, duration:0.6, ease:'power2.out', stagger:0.06, scrollTrigger:{ trigger:'#libGrid', start:'top 82%' } });
+    gsap.from('#conhecimento .proc__step', { opacity:0, y:12, duration:0.5, ease:'power2.out', stagger:0.05, scrollTrigger:{ trigger:'.proc__flow', start:'top 85%' } });
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 170));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 17200);
+})();
+</script>
+
+<script>
+/* ================= FASE 14B · PERGUNTAS + CONVITE FINAL + RODAPÉ ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const WA = window.MARIO_WA || "244925207579";
+
+  /* acordeão — vanilla */
+  document.querySelectorAll('#perguntas .acc__item').forEach(item => {
+    const btn = item.querySelector('.acc__q');
+    if (!btn) return;
+    btn.addEventListener('click', () => {
+      const open = item.classList.toggle('is-open');
+      btn.setAttribute('aria-expanded', String(open));
+    });
+  });
+
+  /* links de WhatsApp do convite final + rodapé */
+  document.querySelectorAll('#fecho-final [data-wa], .foot [data-wa]').forEach(a => {
+    a.setAttribute('href', 'https://wa.me/' + WA + '?text=' + encodeURIComponent(a.dataset.wa));
+    a.setAttribute('target', '_blank');
+    a.setAttribute('rel', 'noopener');
+  });
+
+  let done = false;
+  function setup(){
+    if (done) return; done = true;
+    if (!(window.gsap && window.ScrollTrigger) || reduce) return;
+    gsap.registerPlugin(ScrollTrigger);
+    gsap.utils.toArray('#perguntas [data-rise], #fecho-final [data-rise]').forEach(el => {
+      gsap.from(el, { opacity:0, y:16, filter:'blur(8px)', duration:0.75, ease:'power2.out', scrollTrigger:{ trigger:el, start:'top 88%' } });
+    });
+    ScrollTrigger.refresh();
+  }
+  document.addEventListener('abertura:done', () => setTimeout(setup, 180));
+  setTimeout(() => { const a = document.getElementById('abertura'); if (!a || a.hidden) setup(); }, 17400);
+})();
+</script>
+
+<script>
+/* ================= FASE 15 · som por ato · micro-interações · a mente responde ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const fine = matchMedia('(pointer:fine)').matches;
+
+  /* rastro do ponteiro — partículas e luz respondem ao movimento */
+  window.__pointer = null;
+  const glow = document.querySelector('.glow');
+  let gx = innerWidth / 2, gy = innerHeight / 2, tx = gx, ty = gy;
+  addEventListener('pointermove', e => { window.__pointer = { x:e.clientX, y:e.clientY }; tx = e.clientX; ty = e.clientY; }, { passive:true });
+  addEventListener('pointerout', e => { if (!e.relatedTarget) window.__pointer = null; });
+  if (fine && glow && !reduce){
+    (function follow(){ gx += (tx - gx) * 0.08; gy += (ty - gy) * 0.08; glow.style.transform = 'translate(' + gx.toFixed(1) + 'px,' + gy.toFixed(1) + 'px)'; requestAnimationFrame(follow); })();
+  }
+
+  /* toque subtil só ao clicar (quando o som está ligado) */
+  addEventListener('click', e => {
+    const t = e.target.closest ? e.target.closest('button, a') : null;
+    if (t && window.__audio) window.__audio.tick();
+  }, { passive:true });
+
+  /* CTAs magnéticos — só ponteiro fino */
+  if (fine && !reduce){
+    document.querySelectorAll('.btn--gold').forEach(btn => {
+      btn.addEventListener('pointermove', e => {
+        const r = btn.getBoundingClientRect();
+        const mx = e.clientX - (r.left + r.width / 2), my = e.clientY - (r.top + r.height / 2);
+        btn.style.transform = 'translate(' + (mx * 0.10).toFixed(1) + 'px,' + (my * 0.14).toFixed(1) + 'px) scale(1.02)';
+      });
+      btn.addEventListener('pointerleave', () => { btn.style.transform = ''; });
+    });
+  }
+})();
+</script>
+
+<script>
+/* ================= P2 · SISTEMA DE VÍDEO UNIVERSAL ================= */
+(() => {
+  "use strict";
+  /* ↓ MANIFESTO CENTRAL — colar aqui os links reais (YouTube ou .mp4). src vazio = placeholder elegante. */
+  const V = window.MARIO_VIDEOS = {
+    hero:      { t:"A apresentação · 90s", src:"" },
+    enxergar:  { t:"Etapa 1 · Enxergar, explicada pelo Mário", src:"" },
+    acessar:   { t:"Etapa 2 · Acessar, explicada pelo Mário", src:"" },
+    romper:    { t:"Etapa 3 · Romper, explicada pelo Mário", src:"" },
+    governar:  { t:"Etapa 4 · Governar, explicada pelo Mário", src:"" },
+    travessia: { t:"A travessia: do antes ao depois", src:"" },
+    historia:  { t:"A história do Mário: do porão ao governo", src:"" },
+    convite:   { t:"O convite do Mário", src:"" }
+  };
+  const B = ["O Medo","A Culpa","A Procrastinação","A Aprovação","O Perfeccionismo","O Trauma"];
+  B.forEach((n,i) => V["b"+i] = { t:"Bloqueio · "+n+", explicado pelo Mário", src:"" });
+  for (let i=0;i<6;i++) V["q"+i]  = { t:"A resposta do Mário", src:"" };
+  V["caso"] = { t:"Este caso, contado pelo Mário", src:"" };
+
+  /* modal único */
+  const m = document.createElement('div');
+  m.className = 'vmodal'; m.setAttribute('role','dialog'); m.setAttribute('aria-modal','true');
+  m.innerHTML = '<div class="vmodal__panel"><div class="vmodal__head"><span class="vmodal__title"></span><button class="vmodal__close" type="button" aria-label="Fechar">×</button></div><div class="vmodal__body"></div></div>';
+  document.body.appendChild(m);
+  const title = m.querySelector('.vmodal__title'), body = m.querySelector('.vmodal__body');
+  function close(){ m.classList.remove('open'); body.innerHTML = ''; }
+  m.addEventListener('click', e => { if (e.target === m) close(); });
+  m.querySelector('.vmodal__close').addEventListener('click', close);
+  addEventListener('keydown', e => { if (e.key === 'Escape' && m.classList.contains('open')) close(); });
+  function open(key){
+    const v = V[key]; if (!v) return;
+    title.textContent = v.t;
+    if (v.src){
+      body.innerHTML = /youtu/.test(v.src)
+        ? '<iframe src="' + v.src.replace('watch?v=','embed/') + '?autoplay=1" allow="autoplay; fullscreen" allowfullscreen></iframe>'
+        : '<video src="' + v.src + '" controls autoplay playsinline></video>';
+    } else {
+      body.innerHTML = '<div class="vmodal__ph"><div class="ic">▶</div><b>' + v.t + '</b><p>O Mário vai gravar este vídeo, o espaço já está pronto à espera dele.</p></div>';
+    }
+    m.classList.add('open');
+    if (window.__audio) window.__audio.tick();
+  }
+  window.openVideo = open;
+
+  /* injeção automática dos botões */
+  const mk = (key, label, mini) => {
+    const b = document.createElement('button');
+    b.type = 'button'; b.className = 'vtab' + (mini ? ' vtab--mini' : '');
+    b.setAttribute('data-cursor','hover'); b.textContent = label;
+    b.addEventListener('click', ev => { ev.stopPropagation(); open(key); });
+    return b;
+  };
+  [ ['#enxergar .act__intro','enxergar','Ver o Mário explicar esta etapa'],
+    ['#acessar .act__intro','acessar','Ver o Mário explicar esta etapa'],
+    ['#romper .rmp__bound','romper','Ver o Mário explicar a ruptura'],
+    ['#governar .gov__intro','governar','Ver o Mário explicar o governo'],
+    ['#prova .ba__intro','travessia','Ver o Mário explicar a travessia'],
+    ['#fecho-final .final__inner','convite','Ouvir o convite do Mário']
+  ].forEach(([sel,key,label]) => { const el = document.querySelector(sel); if (el) el.appendChild(mk(key,label)); });
+  const tlT = document.querySelector('#museu .tl .gov__title');
+  if (tlT) tlT.insertAdjacentElement('afterend', mk('historia','Ver a história contada por ele'));
+  document.querySelectorAll('#enxergar .blocks__wall li').forEach((li,i) => li.appendChild(mk('b'+i,'Ver',true)));
+  document.querySelectorAll('#perguntas .acc__a-in').forEach((el,i) => el.appendChild(mk('q'+i,'Ver a resposta em vídeo',true)));
+  const pieces = document.getElementById('museuPieces');
+  if (pieces) pieces.insertAdjacentElement('afterend', mk('caso','Ver este caso contado pelo Mário'));
+  const hm = document.querySelector('.hero__media');
+  if (hm) hm.addEventListener('click', () => open('hero'));
+})();
+</script>
+
+<script>
+/* ================= P3 · O PAINEL DA MENTE (dashboard) ================= */
+(() => {
+  "use strict";
+  const box = document.getElementById('mDash');
+  if (!box) return;
+  const C = 2 * Math.PI * 80;
+  const segs = box.querySelectorAll('.mdash__seg');
+  let acc = 0;
+  segs.forEach(s => {
+    const p = +s.dataset.seg / 100;
+    s.style.strokeDasharray = '0 ' + C;
+    s.style.strokeDashoffset = String(-acc * C);
+    s.dataset.target = (p * C) + ' ' + (C - p * C);
+    acc += p;
+  });
+  const show = () => { segs.forEach((s, i) => setTimeout(() => { s.style.strokeDasharray = s.dataset.target; }, 250 + i * 260)); box.classList.add('is-in'); };
+  if ('IntersectionObserver' in window){
+    const io = new IntersectionObserver(es => es.forEach(e => { if (e.isIntersecting){ io.disconnect(); show(); } }), { threshold: .35 });
+    io.observe(box);
+  } else show();
+})();
+</script>
+
+<script>
+/* ================= P5 · O COMPANHEIRO ================= */
+(() => {
+  "use strict";
+  const MSGS = {
+    enxergar:    "Se chegaste até aqui, algo em ti já reconheceu a prisão. Ver é o primeiro poder.",
+    acessar:     "Estás a demorar nesta parte? É normal. É aqui que a raiz vive.",
+    romper:      "A decisão não fica mais fácil amanhã. Fica apenas mais adiada.",
+    governar:    "Repara na calma desta parte. É assim que a tua mente pode funcionar.",
+    prova:       "Cada um destes números foi uma pessoa como tu, antes de decidir.",
+    museu:       "A Glória tinha 17 anos e menos recursos que tu. A diferença foi a decisão.",
+    diagnostico: "Três da manhã de honestidade valem mais que anos de fingimento. Responde a sério.",
+    calculadora: "O tempo que estás a medir aqui… já está a contar.",
+    oferta:      "Não escolhas o maior. Escolhe o próximo passo que consegues dar hoje.",
+    perguntas:   "A pergunta que mais evitas é, normalmente, a tua resposta.",
+    "fecho-final":"A porta está aberta. Uma mensagem, é só isso que falta."
+  };
+  const el = document.createElement('aside');
+  el.className = 'coach'; el.setAttribute('role','status'); el.setAttribute('aria-live','polite');
+  el.innerHTML = '<span class="coach__m">M</span><p class="coach__t"><b>Mário</b><span></span></p><button class="coach__x" type="button" aria-label="Dispensar">×</button>';
+  document.body.appendChild(el);
+  const txt = el.querySelector('.coach__t span');
+  let hideT = 0;
+  function show(m){
+    txt.textContent = m; el.classList.add('on');
+    clearTimeout(hideT); hideT = setTimeout(() => el.classList.remove('on'), 9000);
+    if (window.__audio) window.__audio.cue && window.__audio.cue();
+  }
+  el.querySelector('.coach__x').addEventListener('click', () => { clearTimeout(hideT); el.classList.remove('on'); });
+  window.__coach = show;
+
+  const shown = {}, t0 = performance.now();
+  let current = null, enteredAt = 0, lastToast = 0, total = 0;
+  const secs = Object.keys(MSGS).map(id => document.getElementById(id)).filter(Boolean);
+  if ('IntersectionObserver' in window && secs.length){
+    new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting){ current = e.target.id; enteredAt = performance.now(); }
+      else if (current === e.target.id) current = null;
+    }), { threshold:.35 }).observe && secs.forEach(s => {
+      new IntersectionObserver(es => es.forEach(e => {
+        if (e.isIntersecting){ current = e.target.id; enteredAt = performance.now(); }
+        else if (current === e.target.id) current = null;
+      }), { threshold:.35 }).observe(s);
+    });
+    setInterval(() => {
+      const now = performance.now();
+      if (now - t0 < 20000 || total >= 6 || !current || shown[current]) return;   // silêncio inicial · máx 6
+      if (now - enteredAt > 14000 && now - lastToast > 30000){                    // 14s na secção · 30s entre toasts
+        shown[current] = true; lastToast = now; total++;
+        let m = MSGS[current];
+        if (window.__area && current === 'oferta') m = "Apontaste «" + window.__area + "». " + m;
+        show(m);
+      }
+    }, 1500);
+  }
+})();
+</script>
+
+<script>
+/* ================= P6 · ESPELHO + WHATSAPP flutuante ================= */
+(() => {
+  "use strict";
+  /* o espelho: levar a escrita consigo (privado, nunca enviado) */
+  const keep = document.getElementById('mirrorKeep'), field = document.getElementById('mirrorTxt');
+  if (keep && field) keep.addEventListener('click', () => {
+    const v = field.value.trim(); if (!v){ field.focus(); return; }
+    const blob = new Blob(["O que me trava, escrito por mim.\n\n" + v + "\n\nO primeiro passo é ver. Já começaste."], { type:'text/plain' });
+    const a = document.createElement('a'); a.href = URL.createObjectURL(blob); a.download = 'o-que-me-trava.txt';
+    document.body.appendChild(a); a.click(); a.remove();
+  });
+  /* o WhatsApp flutuante — só nasce depois do Romper */
+  const WA = window.MARIO_WA || "244925207579";
+  const f = document.createElement('a');
+  f.className = 'wafab'; f.target = '_blank'; f.rel = 'noopener'; f.setAttribute('data-cursor','hover');
+  f.href = 'https://wa.me/' + WA + '?text=' + encodeURIComponent('Olá Mário! Estive na tua página e quero dar o próximo passo.');
+  f.innerHTML = '<svg viewBox="0 0 24 24" fill="currentColor" aria-hidden="true"><path d="M12 2a10 10 0 0 0-8.6 15.1L2 22l5.1-1.3A10 10 0 1 0 12 2zm5.3 14.1c-.2.6-1.3 1.2-1.8 1.2-.5.1-1 .2-3.4-.7-2.9-1.2-4.7-4.1-4.9-4.3-.1-.2-1.1-1.5-1.1-2.9s.7-2 1-2.3c.2-.3.5-.3.7-.3h.5c.2 0 .4 0 .6.5s.8 1.9.8 2c.1.1.1.3 0 .5l-.4.6c-.2.2-.3.4-.1.7.2.3.8 1.3 1.7 2.1 1.2 1.1 2.2 1.4 2.5 1.5.3.1.5.1.7-.1l.9-1c.2-.3.4-.2.7-.1l1.8.9c.3.1.5.2.5.3.1.1.1.7-.2 1.4z"/></svg><span>Falar com o Mário</span>';
+  document.body.appendChild(f);
+  document.addEventListener('rupture', () => setTimeout(() => f.classList.add('on'), 2200));
+})();
+</script>
+
+<script>
+/* ================= N1 · O PULSO — envelhecimento + o tempo fala ================= */
+(() => {
+  "use strict";
+  const B = document.body;
+  setTimeout(() => B.classList.add('age-1'), 3 * 60000);
+  setTimeout(() => B.classList.add('age-2'), 6 * 60000);
+  setTimeout(() => B.classList.add('age-3'), 10 * 60000);
+  setTimeout(() => { if (window.__coach) window.__coach('Estás aqui há cinco minutos. Ninguém fica tanto tempo por acaso.'); }, 5 * 60000);
+  setTimeout(() => { if (window.__coach) window.__coach('Dez minutos. Isso já é uma resposta, só falta a decisão.'); }, 10 * 60000 + 8000);
+})();
+</script>
+
+<script>
+/* ================= N2 · O SUBCONSCIENTE ================= */
+(() => {
+  "use strict";
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches) return;
+  const THOUGHTS = [
+    "Será mesmo?",
+    "E se o problema nunca foi o dinheiro?",
+    "Quem eras antes do medo?",
+    "Há quanto tempo cantas baixinho?",
+    "O que ganhas em ficar como estás?",
+    "A porta sempre esteve aberta."
+  ];
+  const ECHO_BY_ACT = { prisao:"programado", acessar:"raiz", romper:"basta.", governar:"governas" };
+  let shown = 0, ti = 0, turn = 0;
+  function spawn(cls, text){
+    const el = document.createElement('span');
+    el.className = cls; el.textContent = text; el.setAttribute('aria-hidden','true');
+    el.style.left = (8 + Math.random() * 58) + 'vw';
+    el.style.top  = (18 + Math.random() * 54) + 'vh';
+    document.body.appendChild(el);
+    setTimeout(() => el.remove(), 9000);
+  }
+  function tick(){
+    if (shown >= 8) return;
+    schedule();
+    if (document.hidden) return;
+    shown++;
+    if (turn++ % 2 === 0){ spawn('thought', THOUGHTS[ti++ % THOUGHTS.length]); }
+    else { const w = ECHO_BY_ACT[document.body.dataset.act] || "vê."; spawn('echo', w); }
+  }
+  function schedule(){ setTimeout(tick, 50000 + Math.random() * 35000); }
+  setTimeout(tick, 45000);   // o primeiro pensamento só aos 45s — o silêncio primeiro
+})();
+</script>
+
+<script>
+/* ================= N3 · OS PADRÕES INVISÍVEIS ================= */
+(() => {
+  "use strict";
+  const HOSTS = ['hero','enxergar','acessar','romper','governar','prova','museu','diagnostico','calculadora','oferta','manifesto','conhecimento','perguntas','fecho-final'];
+  const motifs = [];
+  HOSTS.forEach(id => {
+    const h = document.getElementById(id); if (!h) return;
+    const m = document.createElement('span');
+    m.className = 'motif'; m.setAttribute('aria-hidden','true');
+    h.appendChild(m); motifs.push(m);
+  });
+  /* na rutura, o padrão quebra-se: cada motivo liberta-se com forma própria — e nunca mais se repete */
+  document.addEventListener('rupture', () => {
+    document.body.classList.add('freed');
+    motifs.forEach(m => {
+      const r = (Math.random() * 300 - 150) | 0;
+      const x = (Math.random() * 44 - 22) | 0, y = (Math.random() * 32 - 16) | 0;
+      m.style.transform = 'translate(' + x + 'px,' + y + 'px) rotate(' + r + 'deg)';
+      if (Math.random() < .4) m.style.borderRadius = '50%';
+    });
+  });
+})();
+</script>
+
+<script>
+/* ================= N4 · O HUMOR — a página decide ================= */
+(() => {
+  "use strict";
+  /* estados de entrada: ?m=dinheiro | voz | relacoes | lider (para anúncios/UTMs) */
+  const MOODS = {
+    dinheiro: { t:'O dinheiro foge-te.<br>O buraco não está <em>na conta</em>.', l:'Está numa decisão que tomaste em criança, e que ainda governa as tuas finanças. Hoje vais vê-la. E o que se vê, destrava-se.' },
+    voz:      { t:'Sabes o que dizer.<br>E calas <em>na mesma</em>.', l:'Não é timidez. É um programa antigo a proteger-te de um julgamento que já não existe. Hoje devolves a voz ao dono.' },
+    relacoes: { t:'Dás tudo.<br>E aceitas <em>migalhas</em>.', l:'Não é falta de amor. É um limite que nunca aprendeste a impor, e que hoje começas a construir.' },
+    lider:    { t:'Lideras equipas.<br>Mas quem te <em>governa</em>?', l:'Gerir os outros sem te governares a ti é construir em areia. Hoje assumes primeiro o teu próprio trono.' }
+  };
+  const PATHS = {
+    dinheiro: ['#calculadora', 'Faz as contas ao que isto já te custou →'],
+    voz:      ['#museu',       'A Glória também calava. Vê o caso dela →'],
+    relacoes: ['#diagnostico', 'Aponta onde te dói, em duas perguntas →'],
+    lider:    ['#museu',       'Vê primeiro quem já passou por isto →']
+  };
+  const p = new URLSearchParams(location.search).get('m');
+  const mood = MOODS[p];
+  if (mood){
+    const t = document.querySelector('.hero__title'), l = document.querySelector('.hero__lead');
+    if (t) t.innerHTML = mood.t;
+    if (l) l.textContent = mood.l;
+    window.__mood = p;
+  }
+  /* caminhos não-lineares: o Companheiro sugere o salto certo para o perfil */
+  function suggest(msg, label, sel){
+    if (!window.__coach) return;
+    window.__coach(msg);
+    const box = document.querySelector('.coach__t');
+    if (!box || box.querySelector('.coach__go')) return;
+    const b = document.createElement('button');
+    b.className = 'coach__go'; b.type = 'button'; b.textContent = label;
+    b.addEventListener('click', () => { const el = document.querySelector(sel); if (!el) return;
+      window.__lenis ? window.__lenis.scrollTo(el) : el.scrollIntoView({ behavior:'smooth' }); });
+    box.appendChild(b);
+    setTimeout(() => b.remove(), 9500);
+  }
+  if (mood && PATHS[p]) setTimeout(() => suggest('Não precisas de seguir a ordem. O teu caminho pode começar noutro sítio.', PATHS[p][1], PATHS[p][0]), 35000);
+  window.__suggest = suggest; window.__paths = PATHS;
+
+  /* memória entre visitas (com fallback seguro se o armazenamento não existir) */
+  const store = (() => { try { const k='__ms_t'; localStorage.setItem(k,'1'); localStorage.removeItem(k); return localStorage; } catch(e){ return null; } })();
+  if (store){
+    setInterval(() => {
+      if (window.__area) store.setItem('ms_area', window.__area);
+      if (document.body.classList.contains('freed')) store.setItem('ms_freed','1');
+    }, 5000);
+    const back = store.getItem('ms_area');
+    if (back) setTimeout(() => { if (window.__coach) window.__coach('Bem-vindo de volta. Da última vez, apontaste «' + back + '». Ainda dói aí?'); }, 25000);
+  }
+})();
+</script>
+
+<script>
+/* ================= N5 · A IA ESCREVE O FINAL ================= */
+(() => {
+  "use strict";
+  const reduce = matchMedia('(prefers-reduced-motion: reduce)').matches;
+  const t0 = performance.now();
+
+  /* fix ① — o mood colore os bloqueios: a dor de entrada aparece primeiro */
+  const MOODBLOCK = { dinheiro:'Medo', voz:'Necessidade de aprovação', relacoes:'Culpa', lider:'Perfeccionismo' };
+  if (window.__mood && MOODBLOCK[window.__mood]){
+    const wall = document.querySelector('.blocks__wall');
+    if (wall){ const li = Array.prototype.find.call(wall.children, x => x.textContent.trim().startsWith(MOODBLOCK[window.__mood].split(' ')[0]));
+      if (li) wall.prepend(li); }
+  }
+  /* fix ② — quem volta aterra num hero que fala com o seu padrão */
+  const store = (() => { try { return localStorage; } catch(e){ return null; } })();
+  const back = store && store.getItem('ms_area');
+  if (back && !window.__mood){
+    const l = document.querySelector('.hero__lead');
+    if (l) l.textContent = 'Da última vez, apontaste onde dói: ' + back + '. A pergunta de hoje é outra: o que fizeste com isso?';
+  }
+  /* fix ③ — segunda chance do caminho, na zona da oferta */
+  const oferta = document.getElementById('oferta');
+  if (oferta && 'IntersectionObserver' in window){
+    let done1 = false;
+    new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting && !done1 && window.__mood && window.__paths && window.__suggest){
+        done1 = true;
+        const pth = window.__paths[window.__mood];
+        if (pth) window.__suggest('Antes de escolheres, há uma coisa que devias ver.', pth[1], pth[0]);
+      }
+    }), { threshold:.3 }).observe(oferta);
+  }
+
+  /* o final escrito ao vivo — nenhum visitante vê o mesmo fecho */
+  const fin = document.getElementById('fecho-final');
+  if (!fin || !('IntersectionObserver' in window)) return;
+  let written = false;
+  new IntersectionObserver(es => es.forEach(e => {
+    if (!e.isIntersecting || written) return;
+    written = true;
+    const pat = window.__area, cost = window.__cost, mood = window.__mood;
+    const mirror = document.getElementById('mirrorTxt');
+    const min = Math.round((performance.now() - t0) / 60000);
+    if (!pat && !cost && !mood) { addPS(); return; }   // sem dados → fecho original
+    const bits = [];
+    if (pat)  bits.push('Apontaste onde dói: ' + pat + '. E agora já sabes o que isso te custa.');
+    if (cost) bits.push('Fizeste as contas: ' + cost + (cost === 1 ? ' ano' : ' anos') + ' abaixo do teu potencial.');
+    if (mirror && mirror.value.trim().length > 10) bits.push('E aquilo que escreveste no espelho, só tu sabes o peso que tem.');
+    if (min >= 8) bits.push('Estás aqui há ' + min + ' minutos. Isso não é curiosidade. É decisão à procura de coragem.');
+    bits.push('O próximo passo não é meu. É teu.');
+    const title = fin.querySelector('.final__title'), sub = fin.querySelector('.final__sub');
+    if (title) title.innerHTML = 'Isto não foi uma página.<br>Foi um espelho.';
+    if (sub){
+      const words = bits.join(' ').split(' ');
+      if (reduce){ sub.textContent = words.join(' '); }
+      else { sub.textContent = ''; let i = 0;
+        (function w(){ if (i < words.length){ sub.textContent += (i ? ' ' : '') + words[i++]; setTimeout(w, 90); } })(); }
+    }
+    addPS();
+  }), { threshold:.35 }).observe(fin);
+
+  /* P.S. removido a pedido do cliente */
+  function addPS(){}
+})();
+</script>
+
+<script>
+/* ================= N6 · O CÉREBRO NO CANTO ================= */
+(() => {
+  "use strict";
+  const box = document.createElement('aside');
+  box.className = 'brainmap'; box.setAttribute('aria-hidden','true');
+  box.innerHTML =
+    '<svg viewBox="0 0 100 80">' +
+      '<path class="bm__out" d="M20 48 C12 40 12 26 22 20 C26 10 40 6 50 10 C62 4 78 10 82 22 C92 28 92 42 84 48 C84 56 76 62 68 60 L64 66 L58 60 C46 64 30 60 20 48 Z"/>' +
+      '<circle class="bm__r" data-r="0" cx="29" cy="27" r="7"/>' +
+      '<circle class="bm__r" data-r="1" cx="49" cy="40" r="7"/>' +
+      '<circle class="bm__r" data-r="2" cx="52" cy="18" r="6.4"/>' +
+      '<circle class="bm__r" data-r="3" cx="74" cy="30" r="6.6"/>' +
+      '<circle class="bm__r" data-r="4" cx="69" cy="53" r="5.6"/>' +
+    '</svg><span class="bm__label">Vês</span>';
+  document.body.appendChild(box);
+  const regs = box.querySelectorAll('.bm__r'), label = box.querySelector('.bm__label');
+  const STAGE = { prisao:[1,'Vês'], acessar:[2,'Entras'], romper:[3,'Rompes'], governar:[4,'Governas'] };
+  function set(act){
+    const s = STAGE[act] || STAGE.prisao;
+    regs.forEach((r,i) => r.classList.toggle('lit', i < s[0]));
+    label.textContent = s[1];
+  }
+  document.addEventListener('act:change', e => { if (!box.classList.contains('full')) set(e.detail); });
+  set(document.body.dataset.act || 'prisao');
+  /* no fim, o cérebro inteiro acende — livre */
+  const fin = document.getElementById('fecho-final');
+  if (fin && 'IntersectionObserver' in window){
+    new IntersectionObserver(es => es.forEach(e => {
+      if (e.isIntersecting){ box.classList.add('full'); regs.forEach(r => r.classList.add('lit')); label.textContent = 'Livre'; }
+    }), { threshold:.3 }).observe(fin);
+  }
+})();
+</script>
+<script>
+/* ================= FASE 14 · FORMULÁRIO DE CAPTAÇÃO — a base de dados ================= */
+(() => {
+  "use strict";
+  const WA_COM = window.MARIO_WA || "244925207579";           /* equipa comercial */
+  const API = window.LEAD_API || "/api/lead";                  /* função serverless (ver GUIA-SERVIDOR.md) */
+  const modal = document.getElementById('lead');
+  if (!modal) return;
+  const kick = document.getElementById('leadKicker'), title = document.getElementById('leadTitle'), sub = document.getElementById('leadSub'), body = document.getElementById('leadBody');
+
+  const AREAS = ["Vida profissional & carreira","Finanças","Relacionamento conjugal","Relacionamento contigo mesmo","Relacionamento com familiares","Saúde & energia","Outra"];
+  const NOME = { k:'nome', l:'Nome completo', t:'text', req:1 };
+  const WHA  = { k:'whatsapp', l:'WhatsApp (com indicativo)', t:'tel', ph:'ex.: 244 9xx xxx xxx', req:1 };
+  const MAIL = { k:'email', l:'E-mail', t:'email', req:1 };
+  const OCUP = { k:'ocupacao', l:'Qual é a tua ocupação actual?', t:'select', o:["Empresário / dono de negócio","Líder ou gestor","Funcionário / profissional","Freelancer / independente","Estudante","Outro"], req:1 };
+  const AREA = { k:'area_dor', l:'Em que área da vida te sentes mais travado hoje?', t:'select', o:AREAS, req:1 };
+  const TEMPO = { k:'tempo_bloqueio', l:'Há quanto tempo sentes este bloqueio?', t:'select', o:["Menos de 1 ano","1–3 anos","3–5 anos","5–10 anos","Mais de 10 anos"], req:1 };
+  const TENTOU = { k:'ja_tentou', l:'O que já tentaste para resolver?', t:'select', o:["Livros e cursos","Terapia","Coaching ou mentoria","Fé / acompanhamento espiritual","Ainda nada","Outro"], req:1 };
+  const TRAVA = { k:'descricao_trava', l:'Descreve, por palavras tuas, o que mais te trava hoje.', t:'textarea', req:1 };
+  const DEC = { k:'decisao', l:'De 0 a 10, quão decidido estás a investir na tua transformação agora?', t:'range', min:0, max:10, v:8 };
+  const AGORA = { k:'porque_agora', l:'Porquê agora? O que mudou para procurares isto neste momento?', t:'textarea', req:0 };
+  const CARGO = { k:'cargo', l:'Cargo', t:'text', req:1 };
+  const EMP = { k:'empresa', l:'Empresa / organização', t:'text', req:1 };
+  const TAM = { k:'tamanho_equipa', l:'Tamanho da equipa', t:'select', o:["1–10","11–50","51–200","Mais de 200"], req:1 };
+  const TIPO = { k:'tipo_pedido', l:'O que procuras?', t:'select', o:["Palestra","Formação corporativa","Imersão para a equipa"], req:1 };
+  const DESAF = { k:'desafio_equipa', l:'Qual é o principal desafio da equipa hoje?', t:'textarea', req:1 };
+  const DATA = { k:'data_evento', l:'Data prevista do evento (se já existir)', t:'text', ph:'ex.: Setembro de 2026', req:0 };
+
+  const FORMS = {
+    ebook:   { k:'O e-book gratuito', t:'«O Caminho para a Liberdade Emocional»', s:'Diz-nos onde o enviar, e onde bate a tua parede.', cta:'Quero receber o e-book',
+               f:[NOME, WHA, MAIL, OCUP, AREA],
+               wa: v => 'Olá! Pedi o e-book «O Caminho para a Liberdade Emocional» no site. Sou ' + v.nome + ' e a área que mais me trava é: ' + v.area_dor + '.' },
+    mentoria:{ k:'A Mentoria Destravar', t:'A tua candidatura', s:'Responde com verdade. É daqui que nasce o teu diagnóstico com o mentor.', cta:'Enviar a candidatura',
+               f:[NOME, WHA, MAIL, OCUP, AREA, TEMPO, TENTOU, TRAVA, DEC, AGORA],
+               wa: v => 'Olá! Enviei a minha candidatura à Mentoria Destravar. Sou ' + v.nome + '. O que mais me trava: ' + (v.descricao_trava || v.area_dor).slice(0,120) + ' (decisão ' + (v.decisao || 'N/D') + '/10).' },
+    b2b:     { k:'Empresas & eventos', t:'Levar o Mário à tua equipa', s:'Conta-nos o essencial e a equipa comercial devolve uma proposta.', cta:'Enviar o pedido',
+               f:[NOME, CARGO, EMP, WHA, MAIL, TAM, TIPO, DESAF, DATA],
+               wa: v => 'Olá! Quero levar o Mário à ' + v.empresa + ' (' + v.tipo_pedido + '). Sou ' + v.nome + ', ' + v.cargo + '.' }
+  };
+
+  const esc = s => { const d = document.createElement('div'); d.textContent = s == null ? '' : String(s); return d.innerHTML; };
+  let current = null, lastFocus = null;
+
+  function field(f){
+    const req = f.req ? ' required' : '';
+    let inp;
+    if (f.t === 'select'){
+      let opts = f.o.slice(), pre = '';
+      if (f.k === 'area_dor' && window.__area){ if (opts.indexOf(window.__area) === -1) opts.unshift(window.__area); pre = window.__area; }
+      inp = '<select name="' + f.k + '"' + req + '><option value="" disabled' + (pre ? '' : ' selected') + '>Escolhe…</option>' +
+        opts.map(o => '<option' + (o === pre ? ' selected' : '') + '>' + esc(o) + '</option>').join('') + '</select>';
+    }
+    else if (f.t === 'textarea') inp = '<textarea name="' + f.k + '"' + req + ' maxlength="1200"></textarea>';
+    else if (f.t === 'range') inp = '<input type="range" name="' + f.k + '" min="' + f.min + '" max="' + f.max + '" value="' + f.v + '" oninput="this.nextElementSibling.value=this.value"><output>' + f.v + '</output>';
+    else inp = '<input type="' + f.t + '" name="' + f.k + '"' + (f.ph ? ' placeholder="' + f.ph + '"' : '') + req + ' maxlength="160">';
+    return '<div class="lead__field" data-k="' + f.k + '"><label>' + f.l + '</label>' + inp + '<span class="lead__err">Preenche este campo para continuar.</span></div>';
+  }
+
+  function openForm(id){
+    const F = FORMS[id]; if (!F) return;
+    current = id; lastFocus = document.activeElement;
+    kick.textContent = F.k; title.textContent = F.t; sub.textContent = F.s;
+    body.innerHTML = F.f.map(field).join('') +
+      '<button class="btn btn--gold lead__send" type="button" data-cursor="hover">' + F.cta + '</button>' +
+      '<p class="lead__note">Os teus dados ficam com a equipa do Mário, servem apenas para te acompanhar. Nada é publicado.</p>';
+    body.querySelector('.lead__send').addEventListener('click', submit);
+    modal.hidden = false; document.body.classList.add('lead-open');
+    const first = body.querySelector('input,select,textarea'); if (first) first.focus();
+  }
+
+  function closeForm(){
+    modal.hidden = true; document.body.classList.remove('lead-open');
+    if (lastFocus && lastFocus.focus) lastFocus.focus();
+  }
+
+  function values(){
+    const v = {};
+    body.querySelectorAll('[name]').forEach(el => { v[el.name] = el.value.trim(); });
+    return v;
+  }
+
+  function validate(){
+    let ok = true;
+    body.querySelectorAll('.lead__field').forEach(w => {
+      const el = w.querySelector('[name]');
+      const bad = el && el.hasAttribute('required') && !el.value.trim();
+      w.classList.toggle('lead__field--err', !!bad);
+      if (bad && ok){ ok = false; el.focus(); }
+    });
+    return ok;
+  }
+
+  function payload(v){
+    const m = new URLSearchParams(location.search).get('m');
+    return Object.assign({}, v, {
+      produto: current,
+      campanha: m || '',
+      area_espelho: window.__area || '',
+      freq_controlo: window.__freq || '',
+      anos_bloqueio_calc: window.__cost != null ? String(window.__cost) : '',
+      pagina: location.href
+    });
+  }
+
+  async function submit(){
+    if (!validate()) return;
+    const btn = body.querySelector('.lead__send');
+    btn.disabled = true; btn.textContent = 'A enviar…';
+    const v = values(), data = payload(v), F = FORMS[current];
+    let saved = false;
+    try {
+      const ctl = new AbortController(); const t = setTimeout(() => ctl.abort(), 6000);
+      const r = await fetch(API, { method:'POST', headers:{ 'Content-Type':'application/json' }, body: JSON.stringify(data), signal: ctl.signal });
+      clearTimeout(t); saved = r.ok;
+    } catch(e){ saved = false; }
+    if (!saved){
+      try { const q = JSON.parse(localStorage.getItem('ms_leads_pending') || '[]'); q.push(Object.assign({ ts: Date.now() }, data)); localStorage.setItem('ms_leads_pending', JSON.stringify(q)); } catch(e){}
+    }
+    const wa = 'https://wa.me/' + WA_COM + '?text=' + encodeURIComponent(F.wa(v));
+    body.innerHTML =
+      '<div class="lead__ok">' +
+        '<p class="lead__k">Recebido</p>' +
+        '<h3 class="lead__t">' + esc(v.nome ? v.nome.split(' ')[0] + ', falta um passo.' : 'Falta um passo.') + '</h3>' +
+        '<p class="lead__s">Confirma no WhatsApp da equipa para fecharmos o círculo' + (saved ? '' : ', é por lá que o teu pedido segue') + '.</p>' +
+        '<a class="btn btn--gold" href="' + wa + '" target="_blank" rel="noopener" data-cursor="hover">Continuar no WhatsApp →</a>' +
+      '</div>';
+  }
+
+  document.querySelectorAll('[data-form]').forEach(b => b.addEventListener('click', () => openForm(b.dataset.form)));
+  modal.querySelectorAll('[data-lead-close]').forEach(b => b.addEventListener('click', closeForm));
+  document.addEventListener('keydown', e => { if (e.key === 'Escape' && !modal.hidden) closeForm(); });
+})();
+</script>
+<script>
+/* ================= FASE 15 · FRASES DO PRELOADER ================= */
+(() => {
+  "use strict";
+  const el = document.getElementById('prePhrase'), pre = document.getElementById('preloader');
+  if (!el || !pre) return;
+  const PH = ['Não estás quebrado.', 'Estás programado.', 'E o que foi programado…', '…pode ser reescrito.'];
+  let i = 0, runs = 0;
+  el.textContent = PH[0]; requestAnimationFrame(() => { el.style.opacity = 1; });
+  const iv = setInterval(() => {
+    const cs = getComputedStyle(pre);
+    if (pre.hidden || cs.display === 'none' || +cs.opacity === 0 || ++runs > 24){ clearInterval(iv); return; }
+    el.style.opacity = 0;
+    setTimeout(() => { i = (i + 1) % PH.length; el.textContent = PH[i]; el.style.opacity = 1; }, 200);
+  }, 700);
+})();
+</script>
+<script>
+/* ================= FASE 16 · REVEALS AO SCROLL (estilo apple) ================= */
+(() => {
+  "use strict";
+  if (matchMedia('(prefers-reduced-motion: reduce)').matches || !('IntersectionObserver' in window)) return;
+  const SEL = '.tier, .ttl__step, .value, .creed__line, .stat, .acc__item, .proc__step, .piece, .mdash__donut, .mdash__legend, .mdash__note, .chain__close, .blocks__lead, .blocks__close, .blocks__bridge, .mirror, .quiz, .calc__card, .lib__item, .rmp__free-cta, .foot__name, .foot__tag, .foot__line';
+  const els = [];
+  document.querySelectorAll(SEL).forEach(el => {
+    if (el.closest('#lead') || el.hasAttribute('data-rise') || el.hasAttribute('data-doc') || el.hasAttribute('data-block') || el.hasAttribute('data-mem') || el.hasAttribute('data-tl')) return;
+    els.push(el);
+  });
+  const byParent = new Map();
+  els.forEach(el => {
+    const p = el.parentElement, i = byParent.get(p) || 0;
+    el.style.setProperty('--rvd', Math.min(i * 0.09, 0.6).toFixed(2) + 's');
+    byParent.set(p, i + 1);
+    el.classList.add('rv');
+  });
+  const io = new IntersectionObserver(es => es.forEach(e => {
+    if (e.isIntersecting){ e.target.classList.add('rv-in'); io.unobserve(e.target); }
+  }), { threshold: 0.16, rootMargin: '0px 0px -6% 0px' });
+  els.forEach(el => io.observe(el));
+})();
+</script>
+</body>
+</html>
